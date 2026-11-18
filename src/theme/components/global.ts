@@ -42,10 +42,7 @@ const checkboxRadioControlSize = {
   h: "1.375rem",
   w: "1.375rem",
 };
-// Used in `Radio`.
-const checkboxRadioHelperErrorTextStyles = {
-  mt: "6px", // TODO: Replace with v5.inputShared.helperText.marginTop
-};
+
 // General hover styles for Checkbox and Radio
 const checkboxRadioHoverStyles = {
   _hover: {
@@ -153,7 +150,6 @@ const responsiveSpacing = {
 export {
   activeFocus,
   checkboxRadioControlSize,
-  checkboxRadioHelperErrorTextStyles,
   checkboxRadioHoverStyles,
   checkboxRadioLabelStyles,
   customFocusColor,

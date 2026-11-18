@@ -4,7 +4,6 @@ import {
   activeFocus,
   checkboxRadioLabelStyles,
   checkboxRadioControlSize,
-  checkboxRadioHelperErrorTextStyles,
   screenreaderOnly,
   checkboxRadioHoverStyles,
 } from "./global";
@@ -28,7 +27,7 @@ const baseStyle = {
     transitionDuration: "normal",
     border: "2px solid",
     borderRadius: "round",
-    borderColor: "ui.gray.dark",
+    borderColor: "v5.radio.border.default",
     backgroundColor: "ui.gray.xx-light-cool",
     color: "ui.white",
     outline: "none",
@@ -127,7 +126,9 @@ const radioBaseStyle = definePartsStyle({
   label: checkboxRadioLabelStyles(true),
   container: {},
   // Custom element in the DS Radio component.
-  helperErrorText: checkboxRadioHelperErrorTextStyles,
+  helperErrorText: {
+    marginTop: "v5.inputShared.helperText.marginTop",
+  },
   hiddenLabel: screenreaderOnly(),
 });
 

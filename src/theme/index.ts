@@ -112,7 +112,6 @@ const theme: any = {
     ...spacing,
     v5: v5Space,
   },
-  ...typography,
   fonts: {
     ...typography.fonts,
     v5: v5Typography.fonts,
