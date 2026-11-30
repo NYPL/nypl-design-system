@@ -69,10 +69,10 @@ export const WithControls: Story = {
       isFullWidth={args["isFullWidth"]}
       textContent={
         <div>
-          <Heading level="h2" mb="s" overline="Featured">
+          <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
             Spotlight on the Public Domain
           </Heading>
-          <Text mb="s">
+          <Text mb="v5.featuredContent.gap">
             The New York Public Library recently enhanced access to all public
             domain items in Digital Collections so that everyone has the freedom
             to enjoy and reuse these materials in almost limitless ways.
@@ -104,10 +104,10 @@ export const LayoutVariations: Story = {
         isFullWidth={true}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               Full Width
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               The New York Public Library recently enhanced access to all public
               domain items in Digital Collections so that everyone has the
               freedom to enjoy and reuse these materials in almost limitless
@@ -127,10 +127,10 @@ export const LayoutVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               Default Width
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               The New York Public Library recently enhanced access to all public
               domain items in Digital Collections so that everyone has the
               freedom to enjoy and reuse these materials in almost limitless
@@ -157,10 +157,10 @@ export const ImagePositionVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               Image Start Position
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -178,10 +178,10 @@ export const ImagePositionVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               Image End Position
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -206,10 +206,10 @@ export const imageWidthVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               oneQuarter Image Width
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -227,10 +227,10 @@ export const imageWidthVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               oneThird Image Width
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -248,10 +248,10 @@ export const imageWidthVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               oneHalf Image Width (Default)
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -269,10 +269,10 @@ export const imageWidthVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               twoThirds Image Width
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -290,10 +290,10 @@ export const imageWidthVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" overline="Featured">
+            <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
               three Quarters Image Width
             </Heading>
-            <Text mb="s">
+            <Text mb="v5.featuredContent.gap">
               Vestibulum id ligula porta felis euismod semper. Nulla vitae elit
               libero, a pharetra augue.
             </Text>
@@ -336,7 +336,7 @@ export const textContentVariations: Story = {
         isFullWidth={false}
         textContent={
           <div>
-            <Heading level="h2" mb="s" size="heading5">
+            <Heading level="h2" mb="v5.featuredContent.gap" size="heading5">
               Not recommended
             </Heading>
             <Text>This does not fill the space and could use more.</Text>

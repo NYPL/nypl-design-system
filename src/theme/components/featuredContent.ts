@@ -36,18 +36,17 @@ const FeaturedContent = defineMultiStyleConfig({
       }
       return {
         base: {
-          bgColor: "ui.bg.default",
+          bgColor: "v5.surface.subtle.neutral.muted",
           left: full ? "50%" : "auto",
           marginLeft: full ? "-50vw" : "auto",
           marginRight: full ? "-50vw" : "auto",
           position: "relative",
           right: full ? "50%" : "auto",
           width: full ? "100vw" : "100%",
-          _dark: {
-            bgColor: "dark.ui.bg.default",
-          },
           img: screenreaderOnly(),
           containerType: "inline-size",
+          borderRadius: full ? 0 : "v5.softer",
+          overflow: "hidden", // for borderRadius
           ...setContainerStyles({
             breakpoint: "base",
             styles: {
@@ -87,15 +86,16 @@ const FeaturedContent = defineMultiStyleConfig({
           ...wrapperStyles,
           alignItems: "stretch",
           display: "flex",
-          maxWidth: full ? "1280px" : "100%",
-          minHeight: "320px",
+          maxWidth: full ? "v5.container.maxWidth.desktop" : "100%",
+          minHeight: "v5.featuredContent.minHeight",
         },
         text: {
           display: "flex",
           flex: 1,
           flexDirection: "column",
           justifyContent: "center",
-          padding: "l",
+          paddingX: "v5.featuredContent.paddingX",
+          paddingY: "v5.featuredContent.paddingY",
         },
         imgWrapper: {
           backgroundPosition: "center",
