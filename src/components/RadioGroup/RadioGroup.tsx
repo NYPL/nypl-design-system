@@ -12,7 +12,6 @@ import React, { forwardRef, useMemo } from "react";
 import HelperErrorText, {
   HelperErrorTextType,
 } from "../HelperErrorText/HelperErrorText";
-import { space } from "../../theme/generated/space";
 import { LayoutTypes } from "../../helpers/types";
 import { RadioGroupContext } from "./RadioGroupContext";
 
@@ -90,11 +89,6 @@ export const RadioGroup: ChakraComponent<
       const footnote: HelperErrorTextType = isInvalid
         ? invalidText
         : helperText;
-      const spacingProp =
-        layout === "column"
-          ? space.radioGroup.gap.column
-          : space.radioGroup.gap.row;
-      // Get the Chakra-based styles for the custom elements in this component.
       const styles = useMultiStyleConfig("RadioGroup", {
         isFullWidth,
         isLegendHidden: !showLabel,
@@ -131,7 +125,11 @@ export const RadioGroup: ChakraComponent<
             <Stack
               className="ds-radioGroup-stack"
               direction={[layout]}
-              spacing={spacingProp}
+              spacing={
+                layout === "column"
+                  ? "v5.radioGroup.gap.column"
+                  : "v5.radioGroup.gap.row"
+              }
             >
               <RadioGroupContext.Provider value={radioGroupContextValue}>
                 {children}
