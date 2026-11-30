@@ -7,7 +7,7 @@ exports[`ProgressIndicator Renders the UI snapshot correctly 1`] = `
   id="linearBasic"
 >
   <label
-    className="css-e3ddnr"
+    className="css-ehyovq"
     data-testid="ds-label"
     htmlFor="linearBasic-progress"
     id="linearBasic-label"
@@ -185,7 +185,7 @@ exports[`ProgressIndicator Renders the UI snapshot correctly 5`] = `
   id="linearIndeterminate"
 >
   <label
-    className="css-e3ddnr"
+    className="css-ehyovq"
     data-testid="ds-label"
     htmlFor="linearIndeterminate-progress"
     id="linearIndeterminate-label"
@@ -274,7 +274,7 @@ exports[`ProgressIndicator Renders the UI snapshot correctly 7`] = `
   id="chakra"
 >
   <label
-    className="css-e3ddnr"
+    className="css-ehyovq"
     data-testid="ds-label"
     htmlFor="chakra-progress"
     id="chakra-label"
@@ -319,7 +319,7 @@ exports[`ProgressIndicator Renders the UI snapshot correctly 8`] = `
   id="props"
 >
   <label
-    className="css-e3ddnr"
+    className="css-ehyovq"
     data-testid="ds-label"
     htmlFor="props-progress"
     id="props-label"
