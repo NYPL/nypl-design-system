@@ -21,6 +21,7 @@ import ComponentDocsHeader from "../../utils/components/ComponentDocsHeader";
 
 - [Overview](#overview)
 - [Component props](#component-props)
+- [Accessibility](#accessibility)
 - [Heading and description](#heading-and-description)
 - [Invalid state](#invalid-state)
 - [Hidden helper text](#hidden-helper-text)
@@ -34,16 +35,19 @@ System (DS) use. It gives components such as `Checkbox`, `Select`, `TextInput`,
 and `SearchBar` a consistent DOM structure: an optional heading, an optional
 description, the wrapped children, and a `HelperErrorText` component.
 
-The `HelperErrorText` container always renders, even when no helper or invalid
-text is passed. This guarantees `aria-describedby` references never point to an
-element that does not exist and that dynamic text updates are announced.
-
 ## Component props
 
 `ComponentWrapper` composes a Chakra `Box` component, so you may pass any Chakra
 `Box` props, as well as the props below.
 
 <ArgTypes of={ComponentWrapperStories.WithControls} />
+
+## Accessibility
+
+The `HelperErrorText` container always renders, even when no helper or invalid
+text is passed. This guarantees `aria-describedby` references never point to an
+element that does not exist and that dynamic text updates are announced.
+
 
 ## Heading and description
 
