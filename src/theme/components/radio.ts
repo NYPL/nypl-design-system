@@ -66,7 +66,7 @@ const baseStyle = {
       bg: "v5.radio.bg.disabled",
     },
     _focus: {
-      ...activeFocus(),
+      ...activeFocus,
       boxShadow: "outline",
     },
     _invalid: {
