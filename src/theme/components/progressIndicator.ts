@@ -115,6 +115,7 @@ const ProgressIndicator = defineMultiStyleConfig({
         },
         linearLabel: {
           color: "v5.text.label",
+          mb: "v5.density.tight",
         },
         linearPercentage: {
           flex: 1,
