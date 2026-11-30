@@ -2887,7 +2887,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 2`] = `
       </div>
     </fieldset>
     <div
-      className="chakra-stack css-hi4ls"
+      className="chakra-stack css-qz06pj"
       data-testid="ds-buttonGroup"
     >
       <button
@@ -4353,7 +4353,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 3`] = `
       </div>
     </fieldset>
     <div
-      className="chakra-stack css-hi4ls"
+      className="chakra-stack css-qz06pj"
       data-testid="ds-buttonGroup"
     >
       <button
@@ -5819,7 +5819,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 4`] = `
       </div>
     </fieldset>
     <div
-      className="chakra-stack css-hi4ls"
+      className="chakra-stack css-qz06pj"
       data-testid="ds-buttonGroup"
     >
       <button

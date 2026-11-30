@@ -2,7 +2,7 @@
 
 exports[`ButtonGroup Snapshot renders the UI snapshot correctly 1`] = `
 <div
-  className="chakra-stack css-hi4ls"
+  className="chakra-stack css-qz06pj"
   data-testid="ds-buttonGroup"
 >
   <button
@@ -26,7 +26,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 1`] = `
 
 exports[`ButtonGroup Snapshot renders the UI snapshot correctly 2`] = `
 <div
-  className="chakra-stack css-hi4ls"
+  className="chakra-stack css-qz06pj"
   data-testid="ds-buttonGroup"
 >
   <button
@@ -50,7 +50,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 2`] = `
 
 exports[`ButtonGroup Snapshot renders the UI snapshot correctly 3`] = `
 <div
-  className="chakra-stack css-9fmh9x"
+  className="chakra-stack css-10w6vqp"
   data-testid="ds-buttonGroup"
 >
   <button
@@ -74,7 +74,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 3`] = `
 
 exports[`ButtonGroup Snapshot renders the UI snapshot correctly 4`] = `
 <div
-  className="chakra-stack css-1wg9cj4"
+  className="chakra-stack css-u4q6xc"
   data-testid="ds-buttonGroup"
 >
   <button
@@ -98,7 +98,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 4`] = `
 
 exports[`ButtonGroup Snapshot renders the UI snapshot correctly 5`] = `
 <div
-  className="chakra-stack css-hi4ls"
+  className="chakra-stack css-qz06pj"
   data-testid="testid"
 >
   <button
