@@ -3,7 +3,6 @@ import { defineStyleConfig } from "@chakra-ui/react";
 import {
   activeFocus,
   checkboxRadioLabelStyles,
-  checkboxRadioControlSize,
   screenreaderOnly,
   checkboxRadioHoverStyles,
 } from "./global";
@@ -26,29 +25,28 @@ const baseStyle = {
     transitionProperty: "box-shadow",
     transitionDuration: "normal",
     border: "2px solid",
-    borderRadius: "round",
+    borderRadius: "v5.round",
     borderColor: "v5.radio.border.default",
-    backgroundColor: "ui.gray.xx-light-cool",
-    color: "ui.white",
+    backgroundColor: "v5.radio.bg.default",
     outline: "none",
     _checked: {
-      bg: "ui.gray.xx-light-cool",
-      borderColor: "ui.focus",
-      color: "ui.white",
+      bg: "v5.radio.bg.selected",
+      borderColor: "v5.radio.border.selected",
       _disabled: {
-        borderColor: "ui.disabled.primary",
-        bg: "ui.gray.xx-light-cool",
+        borderColor: "v5.radio.border.disabled",
+        bg: "v5.radio.bg.selected.disabled",
         _before: {
-          bg: "ui.disabled.primary",
+          bg: "v5.radio.icon.disabled",
         },
       },
       _invalid: {
         _hover: {
-          borderColor: "ui.error.primary",
+          bg: "v5.bg.selected.error",
+          borderColor: "v5.radio.border.error",
         },
         _before: {
-          borderColor: "ui.error.primary",
-          bg: "ui.error.primary",
+          bg: "v5.bg.selected.error",
+          borderColor: "v5.radio.border.error",
         },
       },
       _hover: {
@@ -57,63 +55,23 @@ const baseStyle = {
       _before: {
         content: `""`,
         display: "block",
-        w: "3",
-        h: "3",
-        borderRadius: "round",
-        bg: "ui.focus",
+        w: "v5.radio",
+        h: "v5.radio",
+        borderRadius: "v5.round",
+        bg: "v5.radio.icon.default",
       },
     },
     _disabled: {
-      borderColor: "ui.disabled.primary",
-      bg: "ui.gray.xx-light-cool",
+      borderColor: "v5.radio.border.disabled",
+      bg: "v5.radio.bg.disabled",
     },
     _focus: {
       ...activeFocus(),
       boxShadow: "outline",
     },
     _invalid: {
-      borderColor: "ui.error.primary",
-    },
-    _dark: {
-      borderColor: "dark.ui.border.default",
-      backgroundColor: "dark.ui.bg.default",
-
-      _checked: {
-        borderColor: "dark.ui.focus",
-
-        _disabled: {
-          borderColor: "dark.ui.disabled.secondary",
-          _before: {
-            bg: "dark.ui.disabled.secondary",
-          },
-        },
-
-        _invalid: {
-          borderColor: "dark.ui.error.primary",
-          _before: {
-            borderColor: "dark.ui.error.primary",
-            bg: "dark.ui.error.primary",
-          },
-        },
-      },
-
-      _disabled: {
-        borderColor: "dark.ui.disabled.secondary",
-        _before: {
-          bg: "dark.ui.disabled.secondary",
-        },
-      },
-
-      _focus: {
-        boxShadow: "none",
-      },
-
-      _invalid: {
-        borderColor: "dark.ui.error.primary",
-      },
-      _before: {
-        bg: "dark.ui.focus",
-      },
+      borderColor: "v5.radio.border.error",
+      bg: "v5.radio.bg.error",
     },
   },
 };
@@ -136,7 +94,8 @@ const radioBaseStyle = definePartsStyle({
 const sizes = {
   md: {
     control: {
-      ...checkboxRadioControlSize,
+      w: "v5.radio",
+      h: "v5.radio",
     },
     label: { fontSize: "desktop.label.label1" },
   },
