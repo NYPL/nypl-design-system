@@ -131,6 +131,7 @@ export const ProgressIndicator: ChakraComponent<
               <Label
                 id={`${mainId}-label`}
                 htmlFor={`${mainId}-progress`}
+                variant={size === "default" ? "tertiary" : "quaternary"}
                 sx={styles.circularLabel}
               >
                 {labelText}
@@ -146,6 +147,7 @@ export const ProgressIndicator: ChakraComponent<
             <Label
               id={`${mainId}-label`}
               htmlFor={`${mainId}-progress`}
+              variant="tertiary"
               mb="v5.density.tight"
               sx={styles.linearLabel}
             >
