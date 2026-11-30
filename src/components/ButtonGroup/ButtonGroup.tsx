@@ -55,7 +55,7 @@ export const ButtonGroup: ChakraComponent<
           id={id}
           ref={ref}
           // Always set the spacing to "8px".
-          spacing="v5.xs"
+          spacing="v5.buttonGroup.gap"
           sx={styles}
           {...rest}
         >
