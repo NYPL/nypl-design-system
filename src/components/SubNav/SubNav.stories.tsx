@@ -367,6 +367,80 @@ export const CustomColors: Story = {
   ),
 };
 
+export const WithCustomComponents: Story = {
+  render: () => {
+    return (
+      <SubNav
+        actionBackgroundColor="section.research.primary-05"
+        highlightColor="section.research.secondary"
+        primaryActions={
+          <>
+            <SubNavButton
+              id="subnav-with-menu-primary-action-1"
+              screenreaderOnlyText="for the NYPL Research Catalog"
+              onClick={() => console.log("Search clicked")}
+            >
+              <Icon name="search" size="medium" />
+              Search
+            </SubNavButton>
+            <SubNavLink
+              id="subnav-with-menu-primary-action-2"
+              screenreaderOnlyText="for the NYPL Research Catalog"
+              href="#browse"
+            >
+              Browse
+            </SubNavLink>
+            <SubNavButton
+              id="subnav-with-menu-primary-action-3"
+              screenreaderOnlyText="for the NYPL Research Catalog"
+              onClick={() => console.log("Advanced Search clicked")}
+            >
+              Advanced Search
+            </SubNavButton>
+            <li>
+              <Menu
+                showLabel={false}
+                id="subnav-menu-filter"
+                labelText="Filters"
+                listItemsData={defaultListItems}
+              />
+            </li>
+          </>
+        }
+        secondaryActions={
+          <>
+            <li>
+              <a
+                aria-label="User guide"
+                href="https://libguides.nypl.org/researchcatalog/"
+                id="subnav-user-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  color: "#006166",
+                  display: "inline-flex",
+                  position: "relative",
+                }}
+              >
+                <Icon name="actionLightbulb" size="medium" fill="#006166" />
+                User guide
+              </a>
+            </li>
+            <SubNavButton
+              id="subnav-with-menu-secondary-action-1"
+              screenreaderOnlyText="for NYPL.org"
+              onClick={() => console.log("My account clicked")}
+              isOutlined
+            >
+              <Icon name="actionIdentityFilled" size="medium" />
+            </SubNavButton>
+          </>
+        }
+      />
+    );
+  },
+};
+
 export const HorizontalScrolling: Story = {
   render: () => (
     <>
@@ -544,80 +618,6 @@ export const Placement: Story = {
       </VStack>
     </>
   ),
-};
-
-export const WithMenuChild: Story = {
-  render: () => {
-    return (
-      <SubNav
-        actionBackgroundColor="section.research.primary-05"
-        highlightColor="section.research.secondary"
-        primaryActions={
-          <>
-            <SubNavButton
-              id="subnav-with-menu-primary-action-1"
-              screenreaderOnlyText="for the NYPL Research Catalog"
-              onClick={() => console.log("Search clicked")}
-            >
-              <Icon name="search" size="medium" />
-              Search
-            </SubNavButton>
-            <SubNavLink
-              id="subnav-with-menu-primary-action-2"
-              screenreaderOnlyText="for the NYPL Research Catalog"
-              href="#browse"
-            >
-              Browse
-            </SubNavLink>
-            <SubNavButton
-              id="subnav-with-menu-primary-action-3"
-              screenreaderOnlyText="for the NYPL Research Catalog"
-              onClick={() => console.log("Advanced Search clicked")}
-            >
-              Advanced Search
-            </SubNavButton>
-            <li>
-              <Menu
-                showLabel={false}
-                id="subnav-menu-filter"
-                labelText="Filters"
-                listItemsData={defaultListItems}
-              />
-            </li>
-          </>
-        }
-        secondaryActions={
-          <>
-            <li>
-              <a
-                aria-label="User guide"
-                href="https://libguides.nypl.org/researchcatalog/"
-                id="subnav-user-guide"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  color: "#006166",
-                  display: "inline-flex",
-                  position: "relative",
-                }}
-              >
-                <Icon name="actionLightbulb" size="medium" fill="#006166" />
-                User guide
-              </a>
-            </li>
-            <SubNavButton
-              id="subnav-with-menu-secondary-action-1"
-              screenreaderOnlyText="for NYPL.org"
-              onClick={() => console.log("My account clicked")}
-              isOutlined
-            >
-              <Icon name="actionIdentityFilled" size="medium" />
-            </SubNavButton>
-          </>
-        }
-      />
-    );
-  },
 };
 
 export default meta;

@@ -184,6 +184,7 @@ const SubNav = subNavDefineMultiStyleConfig({
           width: "100%",
         },
         scrollableList: {
+          alignItems: "center",
           display: "flex",
           overflowX: "auto",
           whiteSpace: "nowrap",
@@ -209,6 +210,7 @@ const SubNav = subNavDefineMultiStyleConfig({
           },
         },
         secondaryActions: {
+          alignItems: "center",
           ...ulStyles,
           width: "fit-content",
           whiteSpace: "nowrap",
@@ -243,6 +245,7 @@ const SubNav = subNavDefineMultiStyleConfig({
           },
         },
         primaryList: {
+          alignItems: "center",
           position: "relative",
           display: "flex",
           width: "100%",
