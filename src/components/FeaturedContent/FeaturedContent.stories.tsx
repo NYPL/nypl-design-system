@@ -95,10 +95,10 @@ export const WithControls: Story = {
 
 export const LayoutVariations: Story = {
   render: () => (
-    <SimpleGrid columns={1} maxWidth="1280px" margin="auto">
+    <SimpleGrid columns={1} maxWidth="1360px" margin="auto">
       <Text>
         The examples below are within a container with the max-width set to
-        1280px.
+        1360px.
       </Text>
       <FeaturedContent
         isFullWidth={true}

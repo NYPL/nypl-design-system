@@ -46,7 +46,8 @@ const FeaturedContent = defineMultiStyleConfig({
           img: screenreaderOnly(),
           containerType: "inline-size",
           borderRadius: full ? 0 : "v5.softer",
-          overflow: "hidden", // for borderRadius
+          // for borderRadius
+          overflow: "hidden",
           ...setContainerStyles({
             breakpoint: "base",
             styles: {
