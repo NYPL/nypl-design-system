@@ -43,26 +43,7 @@ const checkboxRadioControlSize = {
 // const checkboxRadioHelperErrorTextStyles = {
 //   mt: "v5.inputShared.helperText.marginTop",
 // };
-/** TODO: remove checkboxRadioHoverStyles once Radio has been updated to v5 styles */
-// General hover styles for Checkbox and Radio
-const checkboxRadioHoverStyles = {
-  _hover: {
-    span: {
-      _first: {
-        borderColor: "ui.black",
-      },
-      _checked: {
-        borderColor: "ui.focus",
-      },
-      _disabled: {
-        borderColor: "ui.disabled.primary",
-      },
-      _invalid: {
-        borderColor: "ui.error.primary",
-      },
-    },
-  },
-};
+
 // const checkboxRadioGroupStyles = (isFullWidth = false) => ({
 //   helperErrorText: {
 //     mt: "v5.inputShared.helperText.marginTop",
@@ -150,7 +131,6 @@ const responsiveSpacing = {
 export {
   activeFocus,
   checkboxRadioControlSize,
-  checkboxRadioHoverStyles,
   checkboxRadioLabelStyles,
   customFocusColor,
   defaultElementSizes,
