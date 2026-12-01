@@ -7,7 +7,7 @@ exports[`Checkbox renders the UI snapshot correctly 1`] = `
   id="inputID-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     onClick={[Function]}
   >
     <input
@@ -62,7 +62,11 @@ exports[`Checkbox renders the UI snapshot correctly 1`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -74,7 +78,7 @@ exports[`Checkbox renders the UI snapshot correctly 2`] = `
   id="checkbox-checked-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     data-checked=""
     onClick={[Function]}
   >
@@ -119,10 +123,10 @@ exports[`Checkbox renders the UI snapshot correctly 2`] = `
       <svg
         aria-hidden={true}
         className="chakra-icon css-12vjkgh"
-        data-file-name="SvgUtilityCheck"
+        data-file-name="SvgCheck"
         focusable={false}
         role="img"
-        title="utilityCheck icon"
+        title="check icon"
       />
     </span>
     <span
@@ -141,7 +145,11 @@ exports[`Checkbox renders the UI snapshot correctly 2`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -153,7 +161,7 @@ exports[`Checkbox renders the UI snapshot correctly 3`] = `
   id="checkbox-checked-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     data-checked=""
     onClick={[Function]}
   >
@@ -242,7 +250,11 @@ exports[`Checkbox renders the UI snapshot correctly 3`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -254,7 +266,7 @@ exports[`Checkbox renders the UI snapshot correctly 4`] = `
   id="checkbox-required-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     onClick={[Function]}
   >
     <input
@@ -309,7 +321,11 @@ exports[`Checkbox renders the UI snapshot correctly 4`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -321,7 +337,7 @@ exports[`Checkbox renders the UI snapshot correctly 5`] = `
   id="checkbox-invalid-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     data-invalid=""
     onClick={[Function]}
   >
@@ -378,8 +394,24 @@ exports[`Checkbox renders the UI snapshot correctly 5`] = `
     id="checkbox-invalid-helperErrorText"
   >
     <div
+      className="css-98d3g4"
+    >
+      <svg
+        aria-hidden={true}
+        className="chakra-icon css-3u73el"
+        data-file-name="SvgErrorFilled"
+        focusable={false}
+        role="img"
+        title="errorFilled icon"
+      />
+    </div>
+    <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -391,7 +423,7 @@ exports[`Checkbox renders the UI snapshot correctly 6`] = `
   id="checkbox-disabled-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     data-disabled=""
     onClick={[Function]}
   >
@@ -449,7 +481,11 @@ exports[`Checkbox renders the UI snapshot correctly 6`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -461,7 +497,7 @@ exports[`Checkbox renders the UI snapshot correctly 7`] = `
   id="jsxLabel-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     onClick={[Function]}
   >
     <input
@@ -529,7 +565,11 @@ exports[`Checkbox renders the UI snapshot correctly 7`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -541,7 +581,7 @@ exports[`Checkbox renders the UI snapshot correctly 8`] = `
   id="checkbox-chakra-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     onClick={[Function]}
   >
     <input
@@ -596,7 +636,11 @@ exports[`Checkbox renders the UI snapshot correctly 8`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
@@ -608,7 +652,7 @@ exports[`Checkbox renders the UI snapshot correctly 9`] = `
   id="checkbox-props-componentWrapper"
 >
   <label
-    className="chakra-checkbox css-0"
+    className="chakra-checkbox css-1elxtiq"
     onClick={[Function]}
   >
     <input
@@ -663,7 +707,11 @@ exports[`Checkbox renders the UI snapshot correctly 9`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;

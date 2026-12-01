@@ -74,7 +74,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
               className="css-p6aqpp"
             >
               <fieldset
-                className="css-1u8qly9"
+                className="css-11ksel3"
                 data-testid="ds-checkboxGroup"
                 id="multiselect-test-id-checkboxGroup"
               >
@@ -92,7 +92,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="dogs-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -151,7 +151,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -160,7 +164,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="cats-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -219,7 +223,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -228,7 +236,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="cars-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-disabled=""
                       onClick={[Function]}
                     >
@@ -290,7 +298,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -299,7 +311,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="colors-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -358,7 +370,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -367,7 +383,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="red-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -426,7 +442,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -435,7 +455,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="blue-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -494,7 +514,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -503,7 +527,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="plants-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -562,7 +586,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -571,7 +599,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     id="furniture-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -630,7 +658,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -642,7 +674,11 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
                 >
                   <div
                     className="css-0"
-                  />
+                  >
+                    <div
+                      className="css-0"
+                    />
+                  </div>
                 </div>
               </fieldset>
             </div>
@@ -728,7 +764,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
               className="css-p6aqpp"
             >
               <fieldset
-                className="css-1u8qly9"
+                className="css-11ksel3"
                 data-testid="ds-checkboxGroup"
                 id="multiselect-test-id-checkboxGroup"
               >
@@ -746,7 +782,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="dogs-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -805,7 +841,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -814,7 +854,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="cats-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -873,7 +913,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -882,7 +926,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="cars-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-disabled=""
                       onClick={[Function]}
                     >
@@ -944,7 +988,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -953,7 +1001,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="colors-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1012,7 +1060,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1021,7 +1073,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="red-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1080,7 +1132,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1089,7 +1145,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="blue-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1148,7 +1204,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1157,7 +1217,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="plants-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1216,7 +1276,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1225,7 +1289,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     id="furniture-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1284,7 +1348,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -1296,7 +1364,11 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
                 >
                   <div
                     className="css-0"
-                  />
+                  >
+                    <div
+                      className="css-0"
+                    />
+                  </div>
                 </div>
               </fieldset>
             </div>
@@ -1382,7 +1454,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
               className="css-p6aqpp"
             >
               <fieldset
-                className="css-1u8qly9"
+                className="css-11ksel3"
                 data-testid="ds-checkboxGroup"
                 id="multiselect-test-id-checkboxGroup"
               >
@@ -1400,7 +1472,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="dogs-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1459,7 +1531,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1468,7 +1544,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="cats-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1527,7 +1603,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1536,7 +1616,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="cars-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-disabled=""
                       onClick={[Function]}
                     >
@@ -1598,7 +1678,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1607,7 +1691,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="colors-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1697,7 +1781,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1706,7 +1794,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="red-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-checked=""
                       onClick={[Function]}
                     >
@@ -1751,10 +1839,10 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                         <svg
                           aria-hidden={true}
                           className="chakra-icon css-12vjkgh"
-                          data-file-name="SvgUtilityCheck"
+                          data-file-name="SvgCheck"
                           focusable={false}
                           role="img"
-                          title="utilityCheck icon"
+                          title="check icon"
                         />
                       </span>
                       <span
@@ -1777,7 +1865,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1786,7 +1878,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="blue-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1845,7 +1937,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1854,7 +1950,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="plants-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1913,7 +2009,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -1922,7 +2022,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     id="furniture-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -1981,7 +2081,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -1993,7 +2097,11 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
                 >
                   <div
                     className="css-0"
-                  />
+                  >
+                    <div
+                      className="css-0"
+                    />
+                  </div>
                 </div>
               </fieldset>
             </div>
@@ -2098,7 +2206,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
               className="css-p6aqpp"
             >
               <fieldset
-                className="css-1u8qly9"
+                className="css-11ksel3"
                 data-testid="ds-checkboxGroup"
                 id="multiselect-test-id-checkboxGroup"
               >
@@ -2116,7 +2224,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="dogs-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -2175,7 +2283,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2184,7 +2296,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="cats-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -2243,7 +2355,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2252,7 +2368,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="cars-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-disabled=""
                       onClick={[Function]}
                     >
@@ -2314,7 +2430,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2323,7 +2443,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="colors-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-checked=""
                       onClick={[Function]}
                     >
@@ -2368,10 +2488,10 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                         <svg
                           aria-hidden={true}
                           className="chakra-icon css-12vjkgh"
-                          data-file-name="SvgUtilityCheck"
+                          data-file-name="SvgCheck"
                           focusable={false}
                           role="img"
-                          title="utilityCheck icon"
+                          title="check icon"
                         />
                       </span>
                       <span
@@ -2394,7 +2514,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2403,7 +2527,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="red-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-checked=""
                       onClick={[Function]}
                     >
@@ -2448,10 +2572,10 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                         <svg
                           aria-hidden={true}
                           className="chakra-icon css-12vjkgh"
-                          data-file-name="SvgUtilityCheck"
+                          data-file-name="SvgCheck"
                           focusable={false}
                           role="img"
-                          title="utilityCheck icon"
+                          title="check icon"
                         />
                       </span>
                       <span
@@ -2474,7 +2598,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2483,7 +2611,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="blue-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       data-checked=""
                       onClick={[Function]}
                     >
@@ -2528,10 +2656,10 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                         <svg
                           aria-hidden={true}
                           className="chakra-icon css-12vjkgh"
-                          data-file-name="SvgUtilityCheck"
+                          data-file-name="SvgCheck"
                           focusable={false}
                           role="img"
-                          title="utilityCheck icon"
+                          title="check icon"
                         />
                       </span>
                       <span
@@ -2554,7 +2682,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2563,7 +2695,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="plants-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -2622,7 +2754,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                   <div
@@ -2631,7 +2767,7 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     id="furniture-componentWrapper"
                   >
                     <label
-                      className="chakra-checkbox css-0"
+                      className="chakra-checkbox css-1elxtiq"
                       onClick={[Function]}
                     >
                       <input
@@ -2690,7 +2826,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                     >
                       <div
                         className="css-0"
-                      />
+                      >
+                        <div
+                          className="css-0"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -2702,7 +2842,11 @@ exports[`MultiSelect should render the UI snapshot correctly 4`] = `
                 >
                   <div
                     className="css-0"
-                  />
+                  >
+                    <div
+                      className="css-0"
+                    />
+                  </div>
                 </div>
               </fieldset>
             </div>
