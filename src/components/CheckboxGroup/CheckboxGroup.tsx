@@ -95,13 +95,8 @@ export const CheckboxGroup: ChakraComponent<
 
       if (defaultValue.length > 0) {
         checkboxProps["defaultValue"] = defaultValue;
-      }
-
-      if (onChange) {
+      } else if (onChange) {
         checkboxProps["onChange"] = onChange;
-      }
-
-      if (value) {
         checkboxProps["value"] = value;
       }
 
