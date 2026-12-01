@@ -13,7 +13,6 @@ import HelperErrorText, {
   HelperErrorTextType,
 } from "../HelperErrorText/HelperErrorText";
 import { LayoutTypes } from "../../helpers/types";
-import { space } from "../../theme/generated/space";
 import { useSafeId } from "../../hooks/useSafeId";
 import { CheckboxGroupContext } from "./CheckboxGroupContext";
 
@@ -91,10 +90,7 @@ export const CheckboxGroup: ChakraComponent<
       } = props;
       const mainId = useSafeId(id);
       const footnote = isInvalid ? invalidText : helperText;
-      const spacingProp =
-        layout === "column"
-          ? space.checkboxGroup.gap.column
-          : space.checkboxGroup.gap.row;
+
       const checkboxProps = {};
 
       if (defaultValue.length > 0) {
@@ -139,7 +135,11 @@ export const CheckboxGroup: ChakraComponent<
               id={`${mainId}-stack`}
               data-testid="checkbox-group"
               direction={[layout]}
-              spacing={spacingProp}
+              spacing={
+                layout === "column"
+                  ? "v5.checkboxGroup.gap.column"
+                  : "v5.checkboxGroup.gap.row"
+              }
               ref={ref}
             >
               <CheckboxGroupContext.Provider value={checkboxGroupContextValue}>
