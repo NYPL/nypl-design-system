@@ -13,7 +13,6 @@ const { definePartsStyle, defineMultiStyleConfig } =
     "label",
     "control",
     "container",
-    "helperErrorText",
     "hiddenLabel",
   ]);
 
@@ -39,12 +38,14 @@ const baseStyle = {
         },
       },
       _invalid: {
+        bg: "v5.radio.bg.selected.error",
+        borderColor: "v5.radio.border.error",
         _hover: {
           bg: "v5.radio.bg.selected.error",
           borderColor: "v5.radio.border.error",
         },
         _before: {
-          bg: "v5.radio.bg.selected.error",
+          bg: "v5.radio.icon.error",
           borderColor: "v5.radio.border.error",
         },
       },
@@ -83,10 +84,6 @@ const radioBaseStyle = definePartsStyle({
   // existing always-full-width behavior for now.
   label: checkboxRadioLabelStyles(true),
   container: {},
-  // Custom element in the DS Radio component.
-  helperErrorText: {
-    marginTop: "v5.inputShared.helperText.marginTop",
-  },
   hiddenLabel: screenreaderOnly(),
 });
 
@@ -97,7 +94,7 @@ const sizes = {
       w: "v5.radio",
       h: "v5.radio",
     },
-    label: { fontSize: "desktop.label.label1" },
+    label: { fontSize: "v5.body" },
   },
 };
 

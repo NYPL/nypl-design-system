@@ -39,20 +39,7 @@ const checkboxRadioControlSize = {
   h: "1.375rem",
   w: "1.375rem",
 };
-// Used in `Checkbox` and `Radio`.
-// const checkboxRadioHelperErrorTextStyles = {
-//   mt: "v5.inputShared.helperText.marginTop",
-// };
 
-// const checkboxRadioGroupStyles = (isFullWidth = false) => ({
-//   helperErrorText: {
-//     mt: "v5.inputShared.helperText.marginTop",
-//   },
-//   label: {
-//     display: "flex",
-//     width: isFullWidth ? "100%" : "fit-content",
-//   },
-// });
 // Default sizes used throughout the codebase.
 const defaultElementSizes = {
   mobileFieldHeight: "44px",

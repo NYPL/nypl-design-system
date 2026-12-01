@@ -93,7 +93,6 @@ export const Radio: ChakraComponent<
       <ComponentWrapper
         data-testid="ds-radio"
         helperText={helperText}
-        helperTextStyles={styles.helperErrorText}
         id={mainId}
         invalidText={invalidText}
         isInvalid={isInvalid}
