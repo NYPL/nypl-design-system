@@ -29,6 +29,7 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 - Updates the global styles and the `useResponsiveSpacing` hook to use v5 design tokens. [ISW-6333](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6333)
 - Updates `HelperErrorText` and `ComponentWrapper` styles to align with v5 designs. [ISW-6252](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6252)
 - Updates `RadioGroup` styles to align with v5 designs. [ISW-6256](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6256)
+- Updates `ButtonGroup` styles to align with v5 designs. [ISW-6221](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6221)
 
 ### Fixes
 
