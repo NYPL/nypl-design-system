@@ -18,7 +18,7 @@ exports[`RadioGroup renders the UI snapshot correctly 1`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -197,7 +197,7 @@ exports[`RadioGroup renders the UI snapshot correctly 2`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-1478f2b"
+      className="chakra-stack ds-radioGroup-stack css-15erpul"
     >
       <div
         className="css-1u8qly9"
@@ -376,7 +376,7 @@ exports[`RadioGroup renders the UI snapshot correctly 3`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -555,7 +555,7 @@ exports[`RadioGroup renders the UI snapshot correctly 4`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -739,7 +739,7 @@ exports[`RadioGroup renders the UI snapshot correctly 5`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -918,7 +918,7 @@ exports[`RadioGroup renders the UI snapshot correctly 6`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -1102,7 +1102,7 @@ exports[`RadioGroup renders the UI snapshot correctly 7`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -1283,7 +1283,7 @@ exports[`RadioGroup renders the UI snapshot correctly 8`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -1482,7 +1482,7 @@ exports[`RadioGroup renders the UI snapshot correctly 9`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -1669,7 +1669,7 @@ exports[`RadioGroup renders the UI snapshot correctly 10`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -1872,7 +1872,7 @@ exports[`RadioGroup renders the UI snapshot correctly 11`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"
@@ -2051,7 +2051,7 @@ exports[`RadioGroup renders the UI snapshot correctly 12`] = `
     role="radiogroup"
   >
     <div
-      className="chakra-stack ds-radioGroup-stack css-19s3t1h"
+      className="chakra-stack ds-radioGroup-stack css-ae07mw"
     >
       <div
         className="css-1u8qly9"

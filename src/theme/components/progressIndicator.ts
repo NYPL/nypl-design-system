@@ -83,12 +83,6 @@ const ProgressIndicator = defineMultiStyleConfig({
         },
         circularLabel: {
           color: "v5.text.label",
-          fontSize:
-            size === "default" ? "v5.label.primary" : "v5.label.secondary",
-          fontWeight:
-            size === "default" ? "v5.label.primary" : "v5.label.secondary",
-          lineHeight:
-            size === "default" ? "v5.label.primary" : "v5.label.secondary",
         },
         circularPercentage: {
           fontSize: "v5.progressIndicator.percentage.circular",
@@ -121,9 +115,7 @@ const ProgressIndicator = defineMultiStyleConfig({
         },
         linearLabel: {
           color: "v5.text.label",
-          fontSize: "v5.label.primary",
-          lineHeight: "v5.label.primary",
-          fontWeight: "v5.label.primary",
+          mb: "v5.density.tight",
         },
         linearPercentage: {
           flex: 1,
