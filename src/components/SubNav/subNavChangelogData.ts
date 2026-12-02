@@ -10,6 +10,15 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 
 export const changelogData: ChangelogData[] = [
   {
+    date: "2026-12-02",
+    version: "4.6.1",
+    type: "Update",
+    affects: ["Styles"],
+    notes: [
+      "Scopes `SubNavLink` and `SubNavButton` styles so other children elements and components are not affected.",
+    ],
+  },
+  {
     date: "2025-10-08",
     version: "4.0.3",
     type: "Update",

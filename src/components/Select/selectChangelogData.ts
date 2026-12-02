@@ -10,6 +10,15 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 
 export const changelogData: ChangelogData[] = [
   {
+    date: "2026-12-02",
+    version: "4.6.1",
+    type: "New Feature",
+    affects: ["Functionality"],
+    notes: [
+      "Added the `prependText` prop to prepend a string to the label of the currently selected option.",
+    ],
+  },
+  {
     date: "2026-06-09",
     version: "4.2.0",
     type: "Update",
