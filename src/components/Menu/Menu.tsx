@@ -315,7 +315,16 @@ export const Menu: ChakraComponent<
             placement={
               listAlignment === "right" ? "bottom-end" : "bottom-start"
             }
-            flip={false}
+            modifiers={[
+              {
+                name: "flip",
+                options: {
+                  fallbackPlacements: [
+                    listAlignment === "right" ? "top-end" : "top-start",
+                  ],
+                },
+              },
+            ]}
             preventOverflow={false}
           >
             {({ isOpen }) => (
