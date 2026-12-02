@@ -110,9 +110,15 @@ export const BrowserStates: Story = {
           defaultChecked={true}
           id="error-default"
           isInvalid={true}
+          helperText="There was an error"
           labelText="On"
         />
-        <Toggle id="error2" isInvalid={true} labelText="Off" />
+        <Toggle
+          id="error2"
+          isInvalid={true}
+          helperText="There was an error"
+          labelText="Off"
+        />
       </VStack>
     </SimpleGrid>
   ),
