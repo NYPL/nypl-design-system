@@ -319,11 +319,7 @@ export const Menu: ChakraComponent<
             preventOverflow={false}
           >
             {({ isOpen }) => (
-              <Flex
-              // flexDirection={
-              //   listAlignment === "right" ? "row-reverse" : "row"
-              // }
-              >
+              <Flex>
                 {getButton(isOpen)}
                 <MenuList data-testid="menuList" sx={styles.menuList}>
                   {getMenuElements(listItemsData)}
