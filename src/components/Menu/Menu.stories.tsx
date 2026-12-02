@@ -593,11 +593,7 @@ export const MenuContent: Story = {
         listItemsData={reallyLongListItems}
       />
       <Menu labelText={"I have max width"} listItemsData={wideListItems} />
-      <Menu
-        listAlignment="left"
-        labelText={"I have disabled items"}
-        listItemsData={disabledItems}
-      />
+      <Menu labelText={"I have disabled items"} listItemsData={disabledItems} />
     </HStack>
   ),
   parameters: {
