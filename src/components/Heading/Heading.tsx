@@ -19,8 +19,6 @@ export const headingSizesArray = [
   "heading4",
   "heading5",
   "heading6",
-  "heading7",
-  "heading8",
 ] as const;
 export const headingLevelsArray = ["h1", "h2", "h3", "h4", "h5", "h6"] as const;
 

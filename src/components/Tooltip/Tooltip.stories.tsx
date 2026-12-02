@@ -105,7 +105,7 @@ export const OnFormElements: Story = {
 export const OnImageComponents: Story = {
   render: () => (
     <VStack align="stretch" spacing="l">
-      <Heading level="h4" size="heading7" subtitle="Don't do this!">
+      <Heading level="h4" size="heading6" subtitle="Don't do this!">
         aspectRatio with shouldWrapChildren
       </Heading>
       <SimpleGrid>
@@ -152,7 +152,7 @@ export const OnImageComponents: Story = {
           </Link>
         </Tooltip>
       </SimpleGrid>
-      <Heading level="h4" size="heading7" subtitle="Do this!">
+      <Heading level="h4" size="heading6" subtitle="Do this!">
         aspectRatio without shouldWrapChildren
       </Heading>
       <SimpleGrid>

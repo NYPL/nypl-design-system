@@ -16,15 +16,13 @@ const fontSizeValues = {
   "3": "1.75rem",
   "4": "2.25rem",
   desktop: {
-    display1: "4.25rem", // 68px
+    display: "4.25rem", // 68px
     heading1: "3.375rem", // 54px
     heading2: "2.625rem", // 42px
     heading3: "2rem", // 32px
     heading4: "1.625rem", // 26px
     heading5: "1.375rem", // 22px
     heading6: "1.25rem", // 20px
-    heading7: "1.125rem", // 18px
-    heading8: "1rem", // 16px
     subtitle1: "1.125rem", // 18px
     subtitle2: "1rem", // 16px
     overline1: "0.75rem", // 12px
@@ -41,15 +39,13 @@ const fontSizeValues = {
     default: "1rem", // 16px
   },
   mobile: {
-    display1: "3.25rem", // 52px
+    display: "3.25rem", // 52px
     heading1: "2.625rem", // 42px
     heading2: "2.125rem", // 34px
     heading3: "1.75rem", // 28px
     heading4: "1.5rem", // 24px
     heading5: "1.25rem", // 20px
     heading6: "1.125rem", // 18px
-    heading7: "1.0625rem", // 17px
-    heading8: "1rem", // 16px
     subtitle1: "1rem", // 16px
     subtitle2: "0.875rem", // 14px
     overline1: "0.75rem", // 12px
@@ -113,15 +109,13 @@ const typography: Typography = {
       caption: fontSizeValues.desktop["caption"],
       default: fontSizeValues.desktop["default"],
       heading: {
-        display1: fontSizeValues.desktop["display1"],
+        display: fontSizeValues.desktop["display"],
         heading1: fontSizeValues.desktop["heading1"],
         heading2: fontSizeValues.desktop["heading2"],
         heading3: fontSizeValues.desktop["heading3"],
         heading4: fontSizeValues.desktop["heading4"],
         heading5: fontSizeValues.desktop["heading5"],
         heading6: fontSizeValues.desktop["heading6"],
-        heading7: fontSizeValues.desktop["heading7"],
-        heading8: fontSizeValues.desktop["heading8"],
       },
       helper: {
         default: fontSizeValues.desktop["caption"],
@@ -158,15 +152,13 @@ const typography: Typography = {
       caption: fontSizeValues.mobile["caption"],
       default: fontSizeValues.mobile["default"],
       heading: {
-        display1: fontSizeValues.mobile["display1"],
+        display: fontSizeValues.mobile["display"],
         heading1: fontSizeValues.mobile["heading1"],
         heading2: fontSizeValues.mobile["heading2"],
         heading3: fontSizeValues.mobile["heading3"],
         heading4: fontSizeValues.mobile["heading4"],
         heading5: fontSizeValues.mobile["heading5"],
         heading6: fontSizeValues.mobile["heading6"],
-        heading7: fontSizeValues.mobile["heading7"],
-        heading8: fontSizeValues.mobile["heading8"],
       },
       helper: {
         default: fontSizeValues.mobile["caption"],
@@ -211,15 +203,13 @@ const typography: Typography = {
     caption: fontWeightValues["regular"],
     default: fontWeightValues["regular"],
     heading: {
-      display1: fontWeightValues["light"],
+      display: fontWeightValues["light"],
       heading1: fontWeightValues["light"],
       heading2: fontWeightValues["light"],
       heading3: fontWeightValues["regular"],
       heading4: fontWeightValues["medium"],
       heading5: fontWeightValues["semibold"],
       heading6: fontWeightValues["semibold"],
-      heading7: fontWeightValues["bold"],
-      heading8: fontWeightValues["bold"],
     },
     helper: {
       default: fontWeightValues["regular"],
