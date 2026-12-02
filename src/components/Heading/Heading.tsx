@@ -12,7 +12,7 @@ import Link from "../Link/Link";
 import Text from "../Text/Text";
 
 export const headingSizesArray = [
-  "display1",
+  "display",
   "heading1",
   "heading2",
   "heading3",
@@ -34,7 +34,7 @@ export interface HeadingProps extends BoxProps {
   isUppercase?: boolean;
   /** Optional prop used to show lower case text */
   isLowercase?: boolean;
-  /** Optional modifier to change only the font of the heading text; the
+  /** Optional modifier to change only the style of the heading text; the
    * overline and subtitle are not affected. */
   isAlternate?: boolean;
   /** Optional number 1-6 used to create the `<h*>` tag; if prop is not passed,
@@ -149,14 +149,10 @@ export const Heading: ChakraComponent<
       );
 
       /** The sizes of the overline and subtitle elements are based on the
-       * current heading variant. The heading variants that require the larger
-       * text styles are listed in the usesLargerTextSizes array. If the name of
-       * the current heading variant is included in that array, then the size
-       * prop of the overline and subtitle elements will be set to "overline1"
-       * and "subtitle1" respectively.
+       * current heading variant.
        */
       const usesLargerTextSizes = [
-        "display1",
+        "display",
         "heading1",
         "heading2",
         "h1",
@@ -190,8 +186,9 @@ export const Heading: ChakraComponent<
         <>
           {overline && (
             <Text
+              color="v5.text.heading.muted"
               aria-roledescription="Subtitle"
-              mb="xxs"
+              mb="v5.density.tight"
               role="paragraph"
               size={overlineSize}
             >
@@ -209,8 +206,9 @@ export const Heading: ChakraComponent<
           </ChakraHeading>
           {subtitle && (
             <Text
+              color="v5.text.heading.muted"
               aria-roledescription="Subtitle"
-              mt="xs"
+              mt="v5.density.condensed"
               role="paragraph"
               size={subtitleSize}
             >
@@ -222,6 +220,7 @@ export const Heading: ChakraComponent<
 
       /** Return the final content. If either the overline or subtitle elements
        * are included, then the heading lockup needs to be wrapped in am
+       * are included, then the heading lockup needs to bemd: wrapped in am
        * <hgroup> element for semantic and accessibility reasons. */
       return overline || subtitle ? (
         <Box

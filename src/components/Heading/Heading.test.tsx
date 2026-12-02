@@ -134,6 +134,11 @@ describe("Heading", () => {
     });
   });
 
+  it("renders the `display` size", () => {
+    render(<Heading id="h1" level="h1" size="display" text="Display" />);
+    expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
+  });
+
   it("renders overline and subtitle elements", () => {
     render(
       <Heading
@@ -270,7 +275,7 @@ describe("Heading", () => {
           overline="Overline"
           subtitle="Subtitle"
           text="Heading text"
-          variant="alternate"
+          isAlternate
         />
       </DSProvider>
     );

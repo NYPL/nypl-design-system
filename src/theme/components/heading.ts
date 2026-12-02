@@ -9,17 +9,17 @@ const { defineMultiStyleConfig, definePartsStyle } =
 
 // Heading Styles
 export const headings = {
-  display1: definePartsStyle({
+  display: definePartsStyle({
     base: {
       fontSize: {
         base: "v5.heading.display.mobile",
         md: "v5.heading.display.tablet",
+        xl: "v5.heading.display.desktop",
       },
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: {
         base: "v5.heading.display.mobile",
         md: "v5.heading.display.tablet",
+        xl: "v5.heading.display.desktop",
       },
       width: "auto",
       a: { textUnderlineOffset: "7px" },
@@ -30,12 +30,12 @@ export const headings = {
       fontSize: {
         base: "v5.heading.giant.mobile",
         md: "v5.heading.giant.tablet",
+        xl: "v5.heading.giant.desktop",
       },
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: {
         base: "v5.heading.giant.mobile",
         md: "v5.heading.giant.tablet",
+        xl: "v5.heading.giant.desktop",
       },
       width: "auto",
       a: { textUnderlineOffset: "6px" },
@@ -46,12 +46,12 @@ export const headings = {
       fontSize: {
         base: "v5.heading.large.mobile",
         md: "v5.heading.large.tablet",
+        xl: "v5.heading.large.desktop",
       },
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: {
         base: "v5.heading.large.mobile",
         md: "v5.heading.large.tablet",
+        xl: "v5.heading.large.desktop",
       },
       width: "auto",
       a: { textUnderlineOffset: "5px" },
@@ -60,8 +60,6 @@ export const headings = {
   heading3: definePartsStyle({
     base: {
       fontSize: "v5.heading.moderate",
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: "v5.heading.moderate",
       width: "auto",
       a: { textUnderlineOffset: "4px" },
@@ -70,8 +68,6 @@ export const headings = {
   heading4: definePartsStyle({
     base: {
       fontSize: "v5.heading.medium",
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: "v5.heading.medium",
       width: "auto",
       a: { textUnderlineOffset: "3px" },
@@ -80,8 +76,6 @@ export const headings = {
   heading5: definePartsStyle({
     base: {
       fontSize: "v5.heading.modest",
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: "v5.heading.modest",
       width: "auto",
     },
@@ -89,26 +83,6 @@ export const headings = {
   heading6: definePartsStyle({
     base: {
       fontSize: "v5.heading.small",
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
-      lineHeight: "v5.heading.small",
-      width: "auto",
-    },
-  }),
-  heading7: definePartsStyle({
-    base: {
-      fontSize: "v5.heading.small",
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
-      lineHeight: "v5.heading.small",
-      width: "auto",
-    },
-  }),
-  heading8: definePartsStyle({
-    base: {
-      fontSize: "v5.heading.small",
-      fontWeight: "v5.heading",
-      letterSpacing: "0",
       lineHeight: "v5.heading.small",
       width: "auto",
     },
@@ -125,26 +99,25 @@ const variants = {
   h5: headings.heading5,
   h6: headings.heading6,
   // Options for size variants
-  display1: headings.display1,
+  display: headings.display,
   heading1: headings.heading1,
   heading2: headings.heading2,
   heading3: headings.heading3,
   heading4: headings.heading4,
   heading5: headings.heading5,
   heading6: headings.heading6,
-  heading7: headings.heading7,
-  heading8: headings.heading8,
 };
 
 const Heading = defineMultiStyleConfig({
   baseStyle: definePartsStyle(
-    ({ isAlternate, isCapitalized, isUppercase, isLowercase }) => ({
+    ({ isCapitalized, isUppercase, isLowercase, isAlternate }) => ({
       base: {
         fontFamily: isAlternate ? "v5.headingAlternate" : "v5.headingDefault",
         "a:only-child": {
           ...baseLinkStyles,
           textDecoration: "none",
         },
+        fontWeight: "v5.heading",
         margin: "0",
         textTransform: isCapitalized
           ? "capitalize"
@@ -155,13 +128,13 @@ const Heading = defineMultiStyleConfig({
               : null,
       },
       defaultColorStyle: {
-        color: "ui.typography.heading",
+        color: "v5.text.heading.default",
       },
     })
   ),
   // Available variants:
   // h1, h2, h3, h4, h5, h6
-  // display1, heading1, heading2, heading3, heading4, heading5, heading6
+  // display, heading1, heading2, heading3, heading4, heading5, heading6
   variants,
   defaultProps: {
     variant: "h2",
