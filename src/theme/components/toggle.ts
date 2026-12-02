@@ -34,8 +34,11 @@ const toggleBaseStyle = toggleDefinePartsStyle(({ size }: ToggleBaseStyle) => ({
   },
   helperErrorText: {
     // TODO
-    // "v5.density.condensed" 8px + width of track
-    marginStart: size === "sm" ? "42px" : "58px",
+    // width of track + gap (v5.density.condensed/8px)
+    marginStart:
+      size === "sm"
+        ? "calc(var(--nypl-sizes-v5-toggle-width-default) + var(--nypl-space-v5-density-condensed))"
+        : "calc(var(--nypl-sizes-v5-toggle-width-lg) + var(--nypl-space-v5-density-condensed))",
   },
 }));
 const switchBaseStyle = switchDefinePartsStyle(
@@ -45,7 +48,8 @@ const switchBaseStyle = switchDefinePartsStyle(
       backgroundColor: "v5.toggle.bg.default",
       border: "1px solid",
       borderColor: "v5.toggle.border.default",
-      p: "0",
+      boxSizing: "border-box",
+      p: size === "sm" ? "2px" : "3px",
       width: size === "sm" ? "v5.toggle.width.default" : "v5.toggle.width.lg",
       height:
         size === "sm" ? "v5.toggle.height.default" : "v5.toggle.height.lg",
@@ -93,8 +97,6 @@ const switchBaseStyle = switchDefinePartsStyle(
       },
     },
     thumb: {
-      mt: size === "sm" ? "3px" : "4px",
-      ml: size === "sm" ? "1px" : "2px",
       width:
         size === "sm"
           ? "v5.toggle.icon.width.default"
@@ -137,7 +139,7 @@ const Switch = switchDefineMultiStyleConfig({
         // Chakra defaults for `sm`:
         // width: 1.375rem
         // height: 0.75rem
-        [$width.variable]: "2.25rem",
+        [$width.variable]: "2rem",
         [$height.variable]: "1rem",
       },
     }),
@@ -146,7 +148,7 @@ const Switch = switchDefineMultiStyleConfig({
         // Chakra defaults for `lg`:
         // width: 2.875rem
         // height: 1.5rem
-        [$width.variable]: "3.25rem",
+        [$width.variable]: "3rem",
         [$height.variable]: "1.5rem",
       },
     }),
