@@ -16,7 +16,7 @@ export const changelogData: ChangelogData[] = [
     affects: ["Functionality", "Styles"],
     notes: [
       "Updates styles to v5.",
-      'Adds the `isAlternate` prop with that can apply the alternate heading style to the heading text only.',
+      "Adds the `isAlternate` prop that can be used to apply the alternate heading style to the heading text only.",
     ],
   },
   {
