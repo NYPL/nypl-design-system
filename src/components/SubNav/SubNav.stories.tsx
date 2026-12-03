@@ -571,7 +571,6 @@ export const Placement: Story = {
             <li>
               <Menu
                 showLabel={false}
-
                 id="subnav-menu-filter"
                 labelText="Filters"
                 listItemsData={defaultListItems}
