@@ -77,7 +77,7 @@ const FeaturedContent = defineMultiStyleConfig({
               },
               // On mobile, we are rendering the img element. On larger screens,
               // we're hiding the img and rendering the backgroundImage instead.
-              // This ensures the mobile image does not get cropped. 
+              // This ensures the mobile image does not get cropped.
               img: screenreaderOnly(),
             },
           }),
