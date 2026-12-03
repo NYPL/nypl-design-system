@@ -14,9 +14,7 @@ export const changelogData: ChangelogData[] = [
     version: "Prerelease",
     type: "Update",
     affects: ["Styles"],
-    notes: [
-      "Removes styles that cropped the image on smaller screens.",
-    ],
+    notes: ["Removes styles that cropped the image on smaller screens."],
   },
   {
     date: "2025-08-11",
