@@ -93,11 +93,13 @@ export const CheckboxGroup: ChakraComponent<
 
       const checkboxProps = {};
 
-      if (defaultValue.length > 0) {
+      if (typeof value !== "undefined") {
+        checkboxProps["onChange"] = onChange;
+        checkboxProps["value"] = value;
+      } else if (defaultValue.length > 0) {
         checkboxProps["defaultValue"] = defaultValue;
       } else if (onChange) {
         checkboxProps["onChange"] = onChange;
-        checkboxProps["value"] = value;
       }
 
       const checkboxGroupContextValue = useMemo(
