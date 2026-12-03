@@ -46,17 +46,12 @@ const FeaturedContent = defineMultiStyleConfig({
           _dark: {
             bgColor: "dark.ui.bg.default",
           },
-          img: screenreaderOnly(),
           containerType: "inline-size",
           ...setContainerStyles({
             breakpoint: "base",
             styles: {
               "[data-wrapper]": {
                 flexDirection: imageAtEnd ? "column-reverse" : "column",
-              },
-              "[data-imagewrapper]": {
-                height: "320px",
-                width: "100%",
               },
             },
           }),
@@ -80,6 +75,7 @@ const FeaturedContent = defineMultiStyleConfig({
                  * */
                 paddingStart: full && imageAtEnd ? 0 : null,
               },
+              img: screenreaderOnly(),
             },
           }),
         },
