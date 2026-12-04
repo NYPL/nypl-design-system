@@ -26,7 +26,7 @@ exports[`RadioGroup renders the UI snapshot correctly 1`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -96,7 +96,7 @@ exports[`RadioGroup renders the UI snapshot correctly 1`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -205,7 +205,7 @@ exports[`RadioGroup renders the UI snapshot correctly 2`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -275,7 +275,7 @@ exports[`RadioGroup renders the UI snapshot correctly 2`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -384,7 +384,7 @@ exports[`RadioGroup renders the UI snapshot correctly 3`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -454,7 +454,7 @@ exports[`RadioGroup renders the UI snapshot correctly 3`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -563,7 +563,7 @@ exports[`RadioGroup renders the UI snapshot correctly 4`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -633,7 +633,7 @@ exports[`RadioGroup renders the UI snapshot correctly 4`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -747,7 +747,7 @@ exports[`RadioGroup renders the UI snapshot correctly 5`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -817,7 +817,7 @@ exports[`RadioGroup renders the UI snapshot correctly 5`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -926,7 +926,7 @@ exports[`RadioGroup renders the UI snapshot correctly 6`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             aria-required={true}
@@ -997,7 +997,7 @@ exports[`RadioGroup renders the UI snapshot correctly 6`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             aria-required={true}
@@ -1110,7 +1110,7 @@ exports[`RadioGroup renders the UI snapshot correctly 7`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             aria-required={true}
@@ -1181,7 +1181,7 @@ exports[`RadioGroup renders the UI snapshot correctly 7`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             aria-required={true}
@@ -1291,7 +1291,7 @@ exports[`RadioGroup renders the UI snapshot correctly 8`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
           data-invalid=""
         >
           <input
@@ -1365,7 +1365,7 @@ exports[`RadioGroup renders the UI snapshot correctly 8`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
           data-invalid=""
         >
           <input
@@ -1442,18 +1442,6 @@ exports[`RadioGroup renders the UI snapshot correctly 8`] = `
     id="invalid-helperErrorText"
   >
     <div
-      className="css-98d3g4"
-    >
-      <svg
-        aria-hidden={true}
-        className="chakra-icon css-3u73el"
-        data-file-name="SvgErrorFilled"
-        focusable={false}
-        role="img"
-        title="errorFilled icon"
-      />
-    </div>
-    <div
       className="css-0"
     >
       <div
@@ -1490,7 +1478,7 @@ exports[`RadioGroup renders the UI snapshot correctly 9`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
           data-disabled=""
         >
           <input
@@ -1564,7 +1552,7 @@ exports[`RadioGroup renders the UI snapshot correctly 9`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
           data-disabled=""
         >
           <input
@@ -1677,7 +1665,7 @@ exports[`RadioGroup renders the UI snapshot correctly 10`] = `
         id="arts-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -1759,7 +1747,7 @@ exports[`RadioGroup renders the UI snapshot correctly 10`] = `
         id="English-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -1880,7 +1868,7 @@ exports[`RadioGroup renders the UI snapshot correctly 11`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -1950,7 +1938,7 @@ exports[`RadioGroup renders the UI snapshot correctly 11`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -2059,7 +2047,7 @@ exports[`RadioGroup renders the UI snapshot correctly 12`] = `
         id="radio-2-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}
@@ -2129,7 +2117,7 @@ exports[`RadioGroup renders the UI snapshot correctly 12`] = `
         id="radio-3-componentWrapper"
       >
         <label
-          className="chakra-radio css-rfs4w5"
+          className="chakra-radio css-1nqw95c"
         >
           <input
             checked={false}

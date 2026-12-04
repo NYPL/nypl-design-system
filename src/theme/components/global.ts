@@ -40,30 +40,6 @@ const checkboxRadioControlSize = {
   h: "1.375rem",
   w: "1.375rem",
 };
-// Used in `Radio`.
-const checkboxRadioHelperErrorTextStyles = {
-  mt: "v5.inputShared.helperText.marginTop",
-};
-/** TODO: remove checkboxRadioHoverStyles once Radio has been updated to v5 styles */
-// General hover styles for Checkbox and Radio
-const checkboxRadioHoverStyles = {
-  _hover: {
-    span: {
-      _first: {
-        borderColor: "ui.black",
-      },
-      _checked: {
-        borderColor: "ui.focus",
-      },
-      _disabled: {
-        borderColor: "ui.disabled.primary",
-      },
-      _invalid: {
-        borderColor: "ui.error.primary",
-      },
-    },
-  },
-};
 // Default sizes used throughout the codebase.
 const defaultElementSizes = {
   mobileFieldHeight: "44px",
@@ -142,8 +118,6 @@ const responsiveSpacing = {
 export {
   activeFocus,
   checkboxRadioControlSize,
-  checkboxRadioHelperErrorTextStyles,
-  checkboxRadioHoverStyles,
   checkboxRadioLabelStyles,
   customFocusColor,
   defaultElementSizes,
