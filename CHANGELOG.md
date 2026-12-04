@@ -28,8 +28,10 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 - Updates the `Label` component to add primary, secondary, tertiary, and quaternary variants. [ISW-6335](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6335)",
 - Updates the global styles and the `useResponsiveSpacing` hook to use v5 design tokens. [ISW-6333](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6333)
 - Updates `HelperErrorText` and `ComponentWrapper` styles to align with v5 designs. [ISW-6252](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6252)
+- Updates `FeaturedContent` styles to align with v5 designs. [ISW-6249](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6249)
 - Updates `RadioGroup` styles to align with v5 designs. [ISW-6256](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6256)
 - Updates `ButtonGroup` styles to align with v5 designs. [ISW-6221](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6221)
+- Updates `Toggle` styles to align with v5 designs. [ISW-6162](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6162)
 - Updates `CheckboxGroup` styles to align with v5 designs. [ISW-6248](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6248)
 
 ### Fixes
@@ -40,7 +42,12 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ### Adds
 
-- Adds the `prependText` prop to the `Select` and `SearchBar` components.
+- Adds the `prependText` prop to the `Select` and `SearchBar` components. [ISW-6122](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6122)
+
+### Updates
+
+- Updates and scopes `SubNav` children styles so they only affect `SubNavLink` and `SubNavButton` [ISW-6162](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6162)
+- Updates the position of the `Menu`'s children menu so it doesn't get clipped by its parent. [ISW-6162](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6162)
 
 ## 4.6.0 (November 10, 2026)
 

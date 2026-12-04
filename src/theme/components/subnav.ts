@@ -184,6 +184,7 @@ const SubNav = subNavDefineMultiStyleConfig({
           width: "100%",
         },
         scrollableList: {
+          alignItems: "center",
           display: "flex",
           overflowX: "auto",
           whiteSpace: "nowrap",
@@ -193,14 +194,14 @@ const SubNav = subNavDefineMultiStyleConfig({
         primaryActions: {
           ...ulStyles,
           width: "100%",
-          button: {
+          ".ds-subNav-button": {
             color: defaultColor("light"),
             ...primaryActionsStyles,
             _dark: {
               color: defaultColor("dark"),
             },
           },
-          a: {
+          ".ds-subNav-link": {
             color: defaultColor("light"),
             ...primaryActionsStyles,
             _dark: {
@@ -209,17 +210,18 @@ const SubNav = subNavDefineMultiStyleConfig({
           },
         },
         secondaryActions: {
+          alignItems: "center",
           ...ulStyles,
           width: "fit-content",
           whiteSpace: "nowrap",
-          button: {
+          ".ds-subNav-button": {
             color: highlightOrLinkColor("light"),
             ...secondaryActionsStyles,
             _dark: {
               color: highlightOrLinkColor("dark"),
             },
           },
-          a: {
+          ".ds-subNav-link": {
             color: highlightOrLinkColor("light"),
             ...secondaryActionsStyles,
             _dark: {
@@ -243,6 +245,7 @@ const SubNav = subNavDefineMultiStyleConfig({
           },
         },
         primaryList: {
+          alignItems: "center",
           position: "relative",
           display: "flex",
           width: "100%",
