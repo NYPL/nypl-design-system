@@ -190,8 +190,6 @@ components.
   variant="recommendation"
 />
 
-###
-
 <Source
   code={`
   const onChange = (data: string[]) => {
@@ -262,10 +260,10 @@ example that also updates the selected values from outside the
 
 ### Uncontrolled Component using refs
 
-If your application uses uncontrolled components, you can pass React `ref`
-props to the `CheckboxGroup` component to get the selected value from the
-DOM. This is an alternative to `onChange`; instead of being notified every
-time a `Checkbox` value changes, you read the current value on demand (for
+You can also pass React `ref` props to the `CheckboxGroup` component to get the
+selected values from the DOM (for example, if your app uses a library that
+manages form values through refs). Rather than being notified every time a
+`Checkbox` value changes, the library reads the current value on demand (for
 example, when a form is submitted) directly through the `ref`.
 
 The following example is using the `register` React `ref` from the
