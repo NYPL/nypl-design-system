@@ -12,6 +12,7 @@ const meta: Meta<typeof Heading> = {
     isCapitalized: argsBooleanType(),
     isUppercase: argsBooleanType(),
     isLowercase: argsBooleanType(),
+    isAlternate: argsBooleanType(),
     level: {
       control: { type: "select" },
       options: headingLevelsArray,
@@ -41,6 +42,7 @@ export const WithControls: Story = {
     isCapitalized: false,
     isUppercase: false,
     isLowercase: false,
+    isAlternate: false,
     level: "h2",
     overline: undefined,
     size: undefined,
@@ -78,10 +80,10 @@ export const SizeStyles: Story = {
   render: () => (
     <VStack align="left" spacing="l">
       <Heading
-        id="heading-display1"
+        id="heading-display"
         level="h1"
-        size="display1"
-        text="(display1) Lorem ipsum dolor"
+        size="display"
+        text="(display) Lorem ipsum dolor"
       />
       <Heading
         id="heading-heading1"
@@ -119,17 +121,28 @@ export const SizeStyles: Story = {
         size="heading6"
         text="(heading6) Lorem ipsum dolor"
       />
+    </VStack>
+  ),
+};
+
+export const AlternateVariant: Story = {
+  name: "Alternate Style",
+  render: () => (
+    <VStack align="left" spacing="l">
       <Heading
-        id="heading-heading7"
+        id="heading-alternate"
         level="h1"
-        size="heading7"
-        text="(heading7) Lorem ipsum dolor"
+        size="heading1"
+        text="(alternate) Lorem ipsum dolor"
+        isAlternate={true}
       />
       <Heading
-        id="heading-heading8"
-        level="h1"
-        size="heading8"
-        text="(heading8) Lorem ipsum dolor"
+        id="heading-alternate-lockup"
+        level="h2"
+        overline="Overline stays in the default font"
+        subtitle="Subtitle stays in the default font"
+        text="(alternate) Lorem ipsum dolor"
+        isAlternate={true}
       />
     </VStack>
   ),
@@ -139,10 +152,10 @@ export const Overline: Story = {
   render: () => (
     <VStack align="left" spacing="l">
       <Heading
-        id="heading-display1"
+        id="heading-display"
         level="h1"
         overline="Overline"
-        size="display1"
+        size="display"
         text="Lorem ipsum dolor"
       />
       <Heading
@@ -185,20 +198,6 @@ export const Overline: Story = {
         level="h1"
         overline="Overline"
         size="heading6"
-        text="Lorem ipsum dolor"
-      />
-      <Heading
-        id="heading-heading7"
-        level="h1"
-        overline="Overline"
-        size="heading7"
-        text="Lorem ipsum dolor"
-      />
-      <Heading
-        id="heading-heading8"
-        level="h1"
-        overline="Overline"
-        size="heading8"
         text="Lorem ipsum dolor"
       />
     </VStack>
@@ -209,9 +208,9 @@ export const Subtitle: Story = {
   render: () => (
     <VStack align="left" spacing="l">
       <Heading
-        id="heading-display1"
+        id="heading-display"
         level="h1"
-        size="display1"
+        size="display"
         subtitle="The subtitle text sits below the main heading text"
         text="Lorem ipsum dolor"
       />
@@ -254,20 +253,6 @@ export const Subtitle: Story = {
         id="heading-heading6"
         level="h1"
         size="heading6"
-        subtitle="The subtitle text sits below the main heading text"
-        text="Lorem ipsum dolor"
-      />
-      <Heading
-        id="heading-heading7"
-        level="h1"
-        size="heading7"
-        subtitle="The subtitle text sits below the main heading text"
-        text="Lorem ipsum dolor"
-      />
-      <Heading
-        id="heading-heading8"
-        level="h1"
-        size="heading8"
         subtitle="The subtitle text sits below the main heading text"
         text="Lorem ipsum dolor"
       />
@@ -280,10 +265,10 @@ export const OverlineAndSubtitle: Story = {
   render: () => (
     <VStack align="left" spacing="l">
       <Heading
-        id="heading-display1"
+        id="heading-display"
         level="h1"
         overline="Overline"
-        size="display1"
+        size="display"
         subtitle="The subtitle text sits below the main heading text"
         text="Lorem ipsum dolor"
       />
@@ -332,22 +317,6 @@ export const OverlineAndSubtitle: Story = {
         level="h1"
         overline="Overline"
         size="heading6"
-        subtitle="The subtitle text sits below the main heading text"
-        text="Lorem ipsum dolor"
-      />
-      <Heading
-        id="heading-heading7"
-        level="h1"
-        overline="Overline"
-        size="heading7"
-        subtitle="The subtitle text sits below the main heading text"
-        text="Lorem ipsum dolor"
-      />
-      <Heading
-        id="heading-heading8"
-        level="h1"
-        overline="Overline"
-        size="heading8"
         subtitle="The subtitle text sits below the main heading text"
         text="Lorem ipsum dolor"
       />

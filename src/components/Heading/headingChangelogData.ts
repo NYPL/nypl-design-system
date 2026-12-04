@@ -10,6 +10,18 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 
 export const changelogData: ChangelogData[] = [
   {
+    date: "Prerelease",
+    version: "Prerelease",
+    type: "Update",
+    affects: ["Functionality", "Styles"],
+    notes: [
+      "Updates styles to v5.",
+      "Adds the `isAlternate` prop that can be used to apply the alternate heading style to the heading text only.",
+      "Changes `display1` styles to `display`.",
+      "Removes `heading7` and `heading8` styles.",
+    ],
+  },
+  {
     date: "2025-08-11",
     version: "4.0.0",
     type: "Update",

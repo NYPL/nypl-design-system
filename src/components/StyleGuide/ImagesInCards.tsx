@@ -24,7 +24,7 @@ export const CardExample = (props) => {
       }}
       layout="column"
     >
-      <CardHeading level="h4" size="heading7">
+      <CardHeading level="h4" size="heading6">
         {title}
       </CardHeading>
       <CardContent>{description}</CardContent>
@@ -46,7 +46,7 @@ export const cardTwoByOne = (
     }}
     layout="column"
   >
-    <CardHeading level="h4" size="heading7">
+    <CardHeading level="h4" size="heading6">
       Etiam venenatis justo
     </CardHeading>
     <CardContent>
@@ -67,7 +67,7 @@ export const cardSquare = (
     }}
     layout="column"
   >
-    <CardHeading level="h4" size="heading7">
+    <CardHeading level="h4" size="heading6">
       Etiam venenatis justo
     </CardHeading>
     <CardContent>
@@ -88,7 +88,7 @@ export const cardThreeByFour = (
     }}
     layout="column"
   >
-    <CardHeading level="h4" size="heading7">
+    <CardHeading level="h4" size="heading6">
       Etiam venenatis justo
     </CardHeading>
     <CardContent>
