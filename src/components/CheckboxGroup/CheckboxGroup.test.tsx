@@ -201,23 +201,31 @@ describe("Checkbox", () => {
   });
 
   it("sets the next value through the onChange function", async () => {
+    // The `value` + `onChange` props together are the only supported way to
+    // use CheckboxGroup as a controlled component, so this test uses a
+    // stateful wrapper to mimic how a consuming app would manage the value.
     let newValue: string[] = [];
-    const onChange = (value: string[]) => {
-      newValue = value;
-    };
-    render(
-      <CheckboxGroup
-        id="checkboxGroup"
-        labelText="Test Label"
-        name="getValue"
-        defaultValue={["4"]}
-        onChange={onChange}
-      >
-        <Checkbox id="checkbox2" value="2" labelText="Checkbox 2" />
-        <Checkbox id="checkbox3" value="3" labelText="Checkbox 3" />
-        <Checkbox id="checkbox4" value="4" labelText="Checkbox 4" />
-      </CheckboxGroup>
-    );
+    function ControlledCheckboxGroup() {
+      const [value, setValue] = React.useState<string[]>(["4"]);
+      const onChange = (nextValue: string[]) => {
+        newValue = nextValue;
+        setValue(nextValue);
+      };
+      return (
+        <CheckboxGroup
+          id="checkboxGroup"
+          labelText="Test Label"
+          name="getValue"
+          value={value}
+          onChange={onChange}
+        >
+          <Checkbox id="checkbox2" value="2" labelText="Checkbox 2" />
+          <Checkbox id="checkbox3" value="3" labelText="Checkbox 3" />
+          <Checkbox id="checkbox4" value="4" labelText="Checkbox 4" />
+        </CheckboxGroup>
+      );
+    }
+    render(<ControlledCheckboxGroup />);
 
     expect(newValue).toEqual([]);
 
@@ -325,6 +333,7 @@ describe("Checkbox", () => {
         labelText="Course Selection"
         name="courseSelection"
         value={value}
+        onChange={() => {}}
       >
         <Checkbox id="art" labelText="Art" value="art" />
         <Checkbox id="chemistry" labelText="Chemistry" value="chemistry" />

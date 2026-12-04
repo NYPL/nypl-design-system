@@ -27,6 +27,7 @@ const checkboxRadioLabelStyles = (isFullWidth = false) => ({
   width: isFullWidth ? "100%" : "fit-content",
   _disabled: {
     color: "v5.text.disabled",
+    cursor: "not-allowed",
     opacity: 1,
   },
   _invalid: {
@@ -39,7 +40,6 @@ const checkboxRadioControlSize = {
   h: "1.375rem",
   w: "1.375rem",
 };
-
 // Default sizes used throughout the codebase.
 const defaultElementSizes = {
   mobileFieldHeight: "44px",

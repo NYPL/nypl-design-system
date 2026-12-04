@@ -13,7 +13,6 @@ import HelperErrorText, {
   HelperErrorTextType,
 } from "../HelperErrorText/HelperErrorText";
 import { LayoutTypes } from "../../helpers/types";
-import { space } from "../../theme/generated/space";
 import { useSafeId } from "../../hooks/useSafeId";
 import { CheckboxGroupContext } from "./CheckboxGroupContext";
 
@@ -91,20 +90,16 @@ export const CheckboxGroup: ChakraComponent<
       } = props;
       const mainId = useSafeId(id);
       const footnote = isInvalid ? invalidText : helperText;
-      const spacingProp =
-        layout === "column"
-          ? space.checkboxGroup.gap.column
-          : space.checkboxGroup.gap.row;
-      const checkboxProps =
-        defaultValue && onChange
-          ? {
-              defaultValue,
-              onChange,
-            }
-          : {};
 
-      if (value) {
+      const checkboxProps = {};
+
+      if (typeof value !== "undefined") {
+        checkboxProps["onChange"] = onChange;
         checkboxProps["value"] = value;
+      } else if (defaultValue.length > 0) {
+        checkboxProps["defaultValue"] = defaultValue;
+      } else if (onChange) {
+        checkboxProps["onChange"] = onChange;
       }
 
       const checkboxGroupContextValue = useMemo(
@@ -137,7 +132,11 @@ export const CheckboxGroup: ChakraComponent<
               id={`${mainId}-stack`}
               data-testid="checkbox-group"
               direction={[layout]}
-              spacing={spacingProp}
+              spacing={
+                layout === "column"
+                  ? "v5.checkboxGroup.gap.column"
+                  : "v5.checkboxGroup.gap.row"
+              }
               ref={ref}
             >
               <CheckboxGroupContext.Provider value={checkboxGroupContextValue}>
