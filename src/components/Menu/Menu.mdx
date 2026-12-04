@@ -13,7 +13,7 @@ import { changelogData } from "./menuChangelogData";
   componentName="Menu"
   summary="List of interactive elements rendered in a dropdown format and used for executing actions or navigating"
   versionAdded="3.0.0"
-  versionLatest="4.6.1"
+  versionLatest="Prerelease"
 />
 
 <Canvas of={MenuStories.WithControls} />
@@ -25,6 +25,7 @@ import { changelogData } from "./menuChangelogData";
 - [Accessibility](#accessibility)
 - [Menu types](#menu-types)
 - [Menu label](#menu-label)
+- [Menu alignment](#menu-alignment)
 - [Menu content](#menu-content)
 - [Menu highlight colors](#menu-highlight-colors)
 - [Changelog](#changelog)
@@ -107,12 +108,17 @@ as in the fourth example below.
 
 <Canvas of={MenuStories.MenuLabel} />
 
+## Menu alignment
+
+The `listAlignment` prop can be used to align the dropdown element to
+the left or right. By default, the dropdown element is left aligned.
+
+<Canvas of={MenuStories.MenuAlignment} />
+
 ## Menu content
 
 Menu items can be displayed with images, icons, or just as text. They can be
 grouped with headings, dividers, or both.
-
-The menu can be aligned to the left or right by its consuming app.
 
 The maximum height of the menu list container is `320px`, or roughly eight menu
 items. Past that height, it will scroll. The maximum width is `300px`. Past that

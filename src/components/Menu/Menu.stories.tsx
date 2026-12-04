@@ -504,6 +504,28 @@ export const MenuTypes: Story = {
   },
 };
 
+export const MenuAlignment: Story = {
+  render: () => (
+    <HStack>
+      <Menu
+        labelText={"Left aligned"}
+        listAlignment="left"
+        listItemsData={defaultListItems}
+      />
+      <Menu
+        labelText={"Right aligned"}
+        listAlignment="right"
+        listItemsData={defaultListItems}
+      />
+    </HStack>
+  ),
+  parameters: {
+    docs: {
+      story: { height: "170px" },
+    },
+  },
+};
+
 export const MenuLabel: Story = {
   render: () => {
     const MenuLabelExample = () => {
