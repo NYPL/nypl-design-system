@@ -46,17 +46,12 @@ const FeaturedContent = defineMultiStyleConfig({
           _dark: {
             bgColor: "dark.ui.bg.default",
           },
-          img: screenreaderOnly(),
           containerType: "inline-size",
           ...setContainerStyles({
             breakpoint: "base",
             styles: {
               "[data-wrapper]": {
                 flexDirection: imageAtEnd ? "column-reverse" : "column",
-              },
-              "[data-imagewrapper]": {
-                height: "320px",
-                width: "100%",
               },
             },
           }),
@@ -80,6 +75,10 @@ const FeaturedContent = defineMultiStyleConfig({
                  * */
                 paddingStart: full && imageAtEnd ? 0 : null,
               },
+              // On mobile, we are rendering the img element. On larger screens,
+              // we're hiding the img and rendering the backgroundImage instead.
+              // This ensures the mobile image does not get cropped.
+              img: screenreaderOnly(),
             },
           }),
         },

@@ -8,9 +8,14 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+
 ### Updates
 
 - Enforces the `Menu` alignment so it's not flipped/shifted by the viewport. [ISW-6112](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6112)
+
+### Fixes
+
+- Fixes how the `FeaturedContent` image renders on mobile widths. [ISW-6352](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6352)
 
 ## 4.6.1 (December 2, 2026)
 
