@@ -47,7 +47,7 @@ export const HelperErrorText: ChakraComponent<
 
       return (
         <Box {...props}>
-          {isInvalid ? (
+          {isInvalid && text ? (
             <Box height="v5.helperText.icon.height">
               <Icon
                 // TO DO v5: color="inputShared.icon.error"

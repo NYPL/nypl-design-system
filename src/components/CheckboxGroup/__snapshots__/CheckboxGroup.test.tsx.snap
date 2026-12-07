@@ -1364,18 +1364,6 @@ exports[`Checkbox renders the UI snapshot correctly 8`] = `
     id="invalid-helperErrorText"
   >
     <div
-      className="css-98d3g4"
-    >
-      <svg
-        aria-hidden={true}
-        className="chakra-icon css-3u73el"
-        data-file-name="SvgErrorFilled"
-        focusable={false}
-        role="img"
-        title="errorFilled icon"
-      />
-    </div>
-    <div
       className="css-0"
     >
       <div

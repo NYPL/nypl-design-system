@@ -9,13 +9,7 @@ import { checkboxRadioLabelStyles } from "./global";
 // This function creates a set of function that helps us
 // create multipart component styles.
 const { defineMultiStyleConfig, definePartsStyle } =
-  createMultiStyleConfigHelpers([
-    "container",
-    "control",
-    "helperErrorText",
-    "icon",
-    "label",
-  ]);
+  createMultiStyleConfigHelpers(["container", "control", "icon", "label"]);
 
 // Style object for the Checkbox's visual icon.
 const baseStyleIcon = defineStyle({
@@ -122,9 +116,6 @@ const baseStyle = definePartsStyle({
     },
   },
   control: baseStyleControl,
-  helperErrorText: {
-    marginTop: "v5.inputShared.helperText.marginTop",
-  },
   icon: baseStyleIcon,
   // Controls the font-size of the label only.
   label: {
