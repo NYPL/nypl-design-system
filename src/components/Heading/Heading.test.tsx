@@ -136,7 +136,8 @@ describe("Heading", () => {
 
   it("renders the `display` size", () => {
     render(<Heading id="h1" level="h1" size="display" text="Display" />);
-    expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
+    const heading = screen.getByRole("heading", { level: 1 });
+    expect(heading).toHaveStyle({ "font-size": "3.5em" });
   });
 
   it("renders overline and subtitle elements", () => {

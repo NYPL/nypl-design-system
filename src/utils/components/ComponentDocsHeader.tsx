@@ -30,6 +30,7 @@ export const ComponentDocsHeader = ({
     >
       {
         <Heading
+          isAlternate
           level="h1"
           overline={category}
           size="display"

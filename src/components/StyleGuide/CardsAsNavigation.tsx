@@ -17,7 +17,7 @@ export const fullClickCard = (
     layout="column"
     mainActionLink="https://nypl.org"
   >
-    <CardHeading level="h4" size="display">
+    <CardHeading level="h4" size="heading4">
       Etiam venenatis justo
     </CardHeading>
     <CardContent>
@@ -40,7 +40,7 @@ export const distinctLinksCard = (
     }}
     layout="column"
   >
-    <CardHeading level="h4" size="display" url="https://nypl.org">
+    <CardHeading level="h4" size="heading4" url="https://nypl.org">
       Etiam venenatis justo
     </CardHeading>
     <CardContent>

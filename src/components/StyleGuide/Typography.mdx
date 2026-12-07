@@ -130,8 +130,8 @@ the `size` prop can be used to apply a smaller or larger font size style.
 
 |                    | JS Token                   | CSS Token                                        | Value            |
 | ------------------ | :------------------------- | :----------------------------------------------- | :--------------- |
-| **Font Size**      | `desktop.heading.display` | `var(--nypl-fontSizes-desktop-heading-display)` | `4.25rem` (68px) |
-| **Font Weight**    | `heading.display`         | `var(--nypl-fontWeights-heading-display)`       | `300` (light)    |
+| **Font Size**      | `desktop.heading.display1` | `var(--nypl-fontSizes-desktop-heading-display1)` | `4.25rem` (68px) |
+| **Font Weight**    | `heading.display1`         | `var(--nypl-fontWeights-heading-display1)`       | `300` (light)    |
 | **Line Height**    | --                         | --                                               | `1.05`           |
 | **Letter Spacing** | --                         | --                                               | `1px`            |
 
@@ -144,8 +144,8 @@ the `size` prop can be used to apply a smaller or larger font size style.
   mb="m"
   p="inset.default"
 >
-  <Heading color="ui.typography.heading" level="h3" size="display" m="0">
-    Heading Size display
+  <Heading color="ui.typography.heading" level="h3" size="display1" m="0">
+    Heading Size display1
   </Heading>
 </Box>
 }
@@ -344,6 +344,70 @@ the `size` prop can be used to apply a smaller or larger font size style.
 >
   <Heading color="ui.typography.heading" level="h3" size="heading6" m="0">
     Heading Size heading6
+  </Heading>
+</Box>
+}
+
+#### Heading 7
+
+{
+
+<List variant="ul">
+  <li>Card titles or lesser section titles.</li>
+  <li>This style MAY be used with sentence length titles.</li>
+</List>
+}
+
+|                    | JS Token                   | CSS Token                                        | Value             |
+| ------------------ | :------------------------- | :----------------------------------------------- | :---------------- |
+| **Font Size**      | `desktop.heading.heading7` | `var(--nypl-fontSizes-desktop-heading-heading7)` | `1.125rem` (18px) |
+| **Font Weight**    | `heading.heading7`         | `var(--nypl-fontWeights-heading-heading7)`       | `700` (bold)      |
+| **Line Height**    | --                         | --                                               | `1.45`            |
+| **Letter Spacing** | --                         | --                                               | `0`               |
+
+{
+
+<Box
+  border="1px"
+  borderColor="ui.border.default"
+  borderRadius="5px"
+  mb="m"
+  p="inset.default"
+>
+  <Heading color="ui.typography.heading" level="h3" size="heading7" m="0">
+    Heading Size heading7
+  </Heading>
+</Box>
+}
+
+#### Heading 8
+
+{
+
+<List variant="ul">
+  <li>Lesser section titles.</li>
+  <li>This style MAY be used with sentence length titles.</li>
+</List>
+}
+
+|                    | JS Token                   | CSS Token                                        | Value         |
+| ------------------ | :------------------------- | :----------------------------------------------- | :------------ |
+| **Font Size**      | `desktop.heading.heading8` | `var(--nypl-fontSizes-desktop-heading-heading8)` | `1rem` (16px) |
+| **Font Weight**    | `heading.heading8`         | `var(--nypl-fontWeights-heading-heading8)`       | `700` (bold)  |
+| **Line Height**    | --                         | --                                               | `1.50`        |
+| **Letter Spacing** | --                         | --                                               | `0`           |
+
+{
+
+<Box
+  border="1px"
+  borderColor="ui.border.default"
+  borderRadius="5px"
+  mb="m"
+  p="inset.default"
+>
+  <Heading color="ui.typography.heading" level="h3" size="heading8" m="0">
+    Heading Size heading8
   </Heading>
 </Box>
 }

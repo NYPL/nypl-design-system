@@ -84,6 +84,7 @@ export const Heading: ChakraComponent<
   forwardRef<HTMLHeadingElement, React.PropsWithChildren<HeadingProps>>(
     (props, ref?) => {
       const {
+        color,
         id,
         isCapitalized,
         isUppercase,
@@ -184,7 +185,7 @@ export const Heading: ChakraComponent<
         <>
           {overline && (
             <Text
-              color="v5.text.heading.muted"
+              color={color || "v5.text.heading.muted"}
               aria-roledescription="Subtitle"
               mb="v5.density.tight"
               role="paragraph"
@@ -204,7 +205,7 @@ export const Heading: ChakraComponent<
           </ChakraHeading>
           {subtitle && (
             <Text
-              color="v5.text.heading.muted"
+              color={color || "v5.text.heading.muted"}
               aria-roledescription="Subtitle"
               mt="v5.density.condensed"
               role="paragraph"
@@ -217,8 +218,7 @@ export const Heading: ChakraComponent<
       );
 
       /** Return the final content. If either the overline or subtitle elements
-       * are included, then the heading lockup needs to be wrapped in am
-       * are included, then the heading lockup needs to bemd: wrapped in am
+       * are included, then the heading lockup needs to be wrapped in an
        * <hgroup> element for semantic and accessibility reasons. */
       return overline || subtitle ? (
         <Box
@@ -235,7 +235,8 @@ export const Heading: ChakraComponent<
         <>{finalContent}</>
       );
     }
-  )
+  ),
+  { shouldForwardProp: () => true }
 );
 
 export default Heading;
