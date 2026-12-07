@@ -10,6 +10,15 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 
 export const changelogData: ChangelogData[] = [
   {
+    date: "2026-12-07",
+    version: "4.6.2",
+    type: "Update",
+    affects: ["Styles"],
+    notes: [
+      "Enforces the listAlignment so the menu isn't flipped/shifted by the viewport.",
+    ],
+  },
+  {
     date: "2026-12-02",
     version: "4.6.1",
     type: "Update",
