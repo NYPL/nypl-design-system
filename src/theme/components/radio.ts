@@ -13,6 +13,7 @@ const { definePartsStyle, defineMultiStyleConfig } =
     "label",
     "control",
     "container",
+    "helperErrorText",
     "hiddenLabel",
   ]);
 
@@ -84,6 +85,10 @@ const radioBaseStyle = definePartsStyle({
   // existing always-full-width behavior for now.
   label: checkboxRadioLabelStyles(true),
   container: {},
+  helperErrorText: {
+    // calc(16px + var(--density-condensed))
+    marginStart: "24px",
+  },
   hiddenLabel: screenreaderOnly(),
 });
 
