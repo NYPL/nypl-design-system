@@ -8,6 +8,7 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+## 4.6.2 (December 7, 2026)
 
 ### Updates
 
