@@ -21,7 +21,7 @@
     // noUnused* overlap with @typescript-eslint/no-unused-vars, can disable if duplicative
     "noUnusedLocals": false,
     "noUnusedParameters": true,
-    // use Node's module resolution algorithm, instead of the legacy TS one
+    // resolve modules the way bundlers (Vite) do, incl. package.json "exports" maps.
     "moduleResolution": "bundler",
     // transpile JSX to React.createElement
     "jsx": "react-jsx",
