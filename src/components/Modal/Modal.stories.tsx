@@ -153,7 +153,7 @@ export const useModalStory: Story = {
     closeButtonLabel: {
       control: { type: "text" },
       description:
-        "The label for the close button OR the label for the cancel button in the confirmation variant.",
+        "The label for the close button OR the label for the cancel button.",
     },
     confirmButtonLabel: {
       control: { type: "text" },
@@ -172,7 +172,7 @@ export const useModalStory: Story = {
     onClose: {
       control: false,
       description:
-        "Function to call when the modal is closed. Do not pass this prop with the confirmation variant.",
+        "Function to call when the modal is closed. If omitted on the confirmation variant, the onCancel behavior will be used.",
     },
     onConfirm: {
       control: false,
@@ -182,7 +182,7 @@ export const useModalStory: Story = {
     onCancel: {
       control: false,
       description:
-        "Function to call when the modal action is canceled. Do not pass this prop with the default variant.",
+        "Function to call when the modal action is canceled. Required for the confirmation variant, optional for the default variant. If omitted on the default variant, the onCancel behavior will be used.",
     },
     modalProps: { table: { disable: true } },
     variant: {
@@ -301,16 +301,43 @@ const confirmationProps: BaseModalProps = {
   variant: "confirmation",
 };
 
-export const ConfirmationUseModal: Story = {
-  render: () => <ConfirmationModalStory />,
-};
-
 export const ConfirmationVariant: Story = {
   render: () => (
     <ModalTrigger
       buttonText="Open confirmation modal"
       id="modal-confirmation"
       modalProps={confirmationProps}
+    />
+  ),
+};
+
+export const ConfirmationUseModal: Story = {
+  render: () => <ConfirmationModalStory />,
+};
+
+const confirmationPropsWithCustomClose: BaseModalProps = {
+  bodyContent: <Text>The action is happening</Text>,
+  closeButtonLabel: "Cancel action",
+  confirmButtonLabel: "Confirm action",
+  onCancel: () => {
+    console.log("cancel");
+  },
+  onConfirm: () => {
+    console.log("confirm");
+  },
+  onClose: () => {
+    console.log("custom close");
+  },
+  headingText: "This is an action",
+  variant: "confirmation",
+};
+
+export const ConfirmationVariantWithCustomClose: Story = {
+  render: () => (
+    <ModalTrigger
+      buttonText="Open confirmation modal with custom close"
+      id="modal-confirmation-custom-close"
+      modalProps={confirmationPropsWithCustomClose}
     />
   ),
 };

@@ -10,6 +10,16 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 
 export const changelogData: ChangelogData[] = [
   {
+    date: "TBD",
+    version: "6.6.3",
+    type: "Update",
+    affects: ["Functionality"],
+    notes: [
+      "Updates 'default' variant to accept `onCancel` as a prop.",
+      "Updates 'confirmation' variant to accept `onClose` as a prop.",
+    ],
+  },
+  {
     date: "2025-08-11",
     version: "4.0.0",
     type: "Update",

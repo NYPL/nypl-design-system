@@ -20,7 +20,7 @@ import { ModalTrigger, useModal } from "./Modal";
   componentName="Modal"
   summary="Overlay used to display important information that requires user interaction"
   versionAdded="0.1.0"
-  versionLatest="3.6.2"
+  versionLatest="4.6.3"
 />
 
 <Canvas of={ModalStories.WithControls} />
@@ -28,6 +28,7 @@ import { ModalTrigger, useModal } from "./Modal";
 ## Table of contents
 
 - [Overview](#overview)
+- [Component props](#component-props)
 - [Accessibility](#accessibility)
 - [NYPL patterns](#nypl-patterns)
 - [Best practices](#best-practices)
@@ -46,6 +47,10 @@ The `Modal` component is used to focus a user's attention on a piece of
 information or a specific task via a window that overlays the page content.
 When a modal is activated, user interactions with the page are blocked until a
 task is completed or canceled.
+
+## Component props
+
+<ArgTypes of={ModalStories.useModalStory} />
 
 ## Accessibility
 
@@ -271,8 +276,6 @@ export const ModalStory = (args) => {
 <Canvas of={ModalStories.useModalStory} />
 <Canvas of={ModalStories.ConfirmationUseModal} />
 
-<ArgTypes of={ModalStories.useModalStory} />
-
 ## Confirmation variant
 
 The "confirmation" `Modal` variant is used when the modal can confirm or revoke
@@ -280,8 +283,12 @@ the modal's content. Accordingly, there are two buttons in the footer instead
 of the one in the default modal. Each button has its own custom function
 (`onCancel`, `onConfirm`) that will close the modal.
 
-Additionally, the `onCancel` function will be called when using any of the
-other available methods for closing the modal, including clicking the "X" close
+Optionally, the `onClose` prop can be passed to handle the closing behavior when
+the modal is closed via the "X" close button, clicking outside the modal, or
+using the `ESC` key.
+
+If the `onClose` prop is not provided, the `onCancel` function will be called for all
+available methods for closing the modal, including clicking the "X" close
 button in the upper right corner of the modal, clicking anywhere outside the
 modal UI, or using the `ESC` button.
 
@@ -289,8 +296,7 @@ Notes:
 
 - The `onConfirm`, `onCancel`, and `confirmButtonLabel` props are required for
   this variant.
-- The `onClose` modal prop should NOT be passed.
-- When using the `ModalTrigger`, `onConfirm` and `onCancel` will call the
+- When using the `ModalTrigger`, `onConfirm` and `onCancel` and `onClose` will call the
   `onClose` from the `useModal` hook internally.
 - When using the `useModal` hook, as with the `onClose` prop, pass the `onClose`
   function from the hook to `onCancel` and `onConfirm`: for example,
@@ -342,6 +348,7 @@ Notes:
 See console for "Cancel"/"Confirm" messages from their respective buttons.
 
 <Canvas of={ModalStories.ConfirmationVariant} />
+<Canvas of={ModalStories.ConfirmationVariantWithCustomClose} />
 
 ## Default heading text
 
