@@ -18,7 +18,7 @@ import ComponentDocsHeader from "../../utils/components/ComponentDocsHeader";
   componentName="FeaturedContent"
   summary="A full-width container that visually emphasizes an image and text block"
   versionAdded="2.1.0"
-  versionLatest="4.0.0"
+  versionLatest="5.0.0"
 />
 
 <Canvas of={FeaturedContentStories.WithControls} />
@@ -31,6 +31,7 @@ import ComponentDocsHeader from "../../utils/components/ComponentDocsHeader";
 - [Component width variations](#component-width-variations)
 - [Image position variations](#image-position-variations)
 - [Image width variations](#image-width-variations)
+- [Text content](#text-content)
 - [Changelog](#changelog)
 
 ## Overview
@@ -75,7 +76,7 @@ Resources for image accessibility:
 `FeaturedContent`'s width is controlled using the `isFullWidth` prop. The default
 is `false`, which causes the component to fill only its parent. If `isFullWidth = true`,
 the component will break out of its container and fill the screen's width
-(max 1280px). This full layout is best viewed on a full screen, not as shown below.
+(max 1360px). This full layout is best viewed on a full screen, not as shown below.
 
 <Canvas of={FeaturedContentStories.LayoutVariations} />
 
@@ -106,6 +107,30 @@ The above example, with an overline, a heading, a short paragraph of body text,
 and a CTA button, is the recommended usage. While other configurations are
 possible, keep in mind that the minimum height of the component is `320px` and it
 is best to avoid excessive white space.
+
+For recommended spacing inside `textContent`, separate block elements in the prop
+area using spacing values of `v5.featuredContent.gap` (or `v5.density.normal` --
+both are 16px). For example:
+
+<Source
+  code={`
+  textContent={
+    <div>
+      <Heading level="h2" mb="v5.featuredContent.gap" overline="Featured">
+        Full Width
+      </Heading>
+      <Text mb="v5.featuredContent.gap">
+        The New York Public Library recently enhanced access to all public
+        domain items in Digital Collections so that everyone has the
+        freedom to enjoy and reuse these materials in almost limitless
+        ways.
+      </Text>
+      <Button id="test"> Discover more </Button>
+    </div>
+  }
+`}
+  language="tsx"
+/>
 
 <Canvas of={FeaturedContentStories.textContentVariations} />
 

@@ -47,7 +47,7 @@ export const Controls: Story = {
   parameters: {
     design: {
       type: "figma",
-      url: "https://www.figma.com/file/qShodlfNCJHb8n03IFyApM/Master?node-id=11895%3A742",
+      url: "https://www.figma.com/design/tR5I1IaS3LlmUrH4lhVDtI/Reservoir-Visual-Design-Library-v2--components?node-id=81-257&m=dev",
     },
     jest: ["Radio.test.tsx"],
   },
