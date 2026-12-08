@@ -8,6 +8,10 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+### Updates
+
+- Updates `Modal`, `ModalTrigger` and `useModal` to accept `onClose` and `onCancel` on both variants [ISW-6111](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6111)
+
 ## 4.6.1 (December 2, 2026)
 
 ### Adds
