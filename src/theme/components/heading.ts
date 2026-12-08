@@ -9,15 +9,18 @@ const { defineMultiStyleConfig, definePartsStyle } =
 
 // Heading Styles
 export const headings = {
-  display1: definePartsStyle({
+  display: definePartsStyle({
     base: {
       fontSize: {
-        base: "mobile.heading.display1",
-        md: "desktop.heading.display1",
+        base: "v5.heading.display.mobile",
+        md: "v5.heading.display.tablet",
+        xl: "v5.heading.display.desktop",
       },
-      fontWeight: "heading.display1",
-      letterSpacing: "0",
-      lineHeight: { base: "1.15", md: "1.10" },
+      lineHeight: {
+        base: "v5.heading.display.mobile",
+        md: "v5.heading.display.tablet",
+        xl: "v5.heading.display.desktop",
+      },
       width: "auto",
       a: { textUnderlineOffset: "7px" },
     },
@@ -25,12 +28,15 @@ export const headings = {
   heading1: definePartsStyle({
     base: {
       fontSize: {
-        base: "mobile.heading.heading1",
-        md: "desktop.heading.heading1",
+        base: "v5.heading.giant.mobile",
+        md: "v5.heading.giant.tablet",
+        xl: "v5.heading.giant.desktop",
       },
-      fontWeight: "heading.heading1",
-      letterSpacing: "0",
-      lineHeight: { base: "1.20", md: "1.15" },
+      lineHeight: {
+        base: "v5.heading.giant.mobile",
+        md: "v5.heading.giant.tablet",
+        xl: "v5.heading.giant.desktop",
+      },
       width: "auto",
       a: { textUnderlineOffset: "6px" },
     },
@@ -38,87 +44,46 @@ export const headings = {
   heading2: definePartsStyle({
     base: {
       fontSize: {
-        base: "mobile.heading.heading2",
-        md: "desktop.heading.heading2",
+        base: "v5.heading.large.mobile",
+        md: "v5.heading.large.tablet",
+        xl: "v5.heading.large.desktop",
       },
-      fontWeight: "heading.heading2",
-      letterSpacing: "0",
-      lineHeight: { base: "1.25", md: "1.20" },
+      lineHeight: {
+        base: "v5.heading.large.mobile",
+        md: "v5.heading.large.tablet",
+        xl: "v5.heading.large.desktop",
+      },
       width: "auto",
       a: { textUnderlineOffset: "5px" },
     },
   }),
   heading3: definePartsStyle({
     base: {
-      fontSize: {
-        base: "mobile.heading.heading3",
-        md: "desktop.heading.heading3",
-      },
-      fontWeight: "heading.heading3",
-      letterSpacing: "0",
-      lineHeight: { base: "1.30", md: "1.25" },
+      fontSize: "v5.heading.moderate",
+      lineHeight: "v5.heading.moderate",
       width: "auto",
       a: { textUnderlineOffset: "4px" },
     },
   }),
   heading4: definePartsStyle({
     base: {
-      fontSize: {
-        base: "mobile.heading.heading4",
-        md: "desktop.heading.heading4",
-      },
-      fontWeight: "heading.heading4",
-      letterSpacing: "0",
-      lineHeight: { base: "1.35", md: "1.30" },
+      fontSize: "v5.heading.medium",
+      lineHeight: "v5.heading.medium",
       width: "auto",
       a: { textUnderlineOffset: "3px" },
     },
   }),
   heading5: definePartsStyle({
     base: {
-      fontSize: {
-        base: "mobile.heading.heading5",
-        md: "desktop.heading.heading5",
-      },
-      fontWeight: "heading.heading5",
-      letterSpacing: "0",
-      lineHeight: { base: "1.40", md: "1.35" },
+      fontSize: "v5.heading.modest",
+      lineHeight: "v5.heading.modest",
       width: "auto",
     },
   }),
   heading6: definePartsStyle({
     base: {
-      fontSize: {
-        base: "mobile.heading.heading6",
-        md: "desktop.heading.heading6",
-      },
-      fontWeight: "heading.heading6",
-      letterSpacing: "0",
-      lineHeight: { base: "1.45", md: "1.40" },
-      width: "auto",
-    },
-  }),
-  heading7: definePartsStyle({
-    base: {
-      fontSize: {
-        base: "mobile.heading.heading7",
-        md: "desktop.heading.heading7",
-      },
-      fontWeight: "heading.heading7",
-      letterSpacing: "0",
-      lineHeight: { base: "1.50", md: "1.45" },
-      width: "auto",
-    },
-  }),
-  heading8: definePartsStyle({
-    base: {
-      fontSize: {
-        base: "mobile.heading.heading8",
-        md: "desktop.heading.heading8",
-      },
-      fontWeight: "heading.heading8",
-      letterSpacing: "0",
-      lineHeight: "1.50", // The lineHeight value is the same for mobile and desktop because the fontSize value is the same for mobile and desktop.
+      fontSize: "v5.heading.small",
+      lineHeight: "v5.heading.small",
       width: "auto",
     },
   }),
@@ -134,45 +99,42 @@ const variants = {
   h5: headings.heading5,
   h6: headings.heading6,
   // Options for size variants
-  display1: headings.display1,
+  display: headings.display,
   heading1: headings.heading1,
   heading2: headings.heading2,
   heading3: headings.heading3,
   heading4: headings.heading4,
   heading5: headings.heading5,
   heading6: headings.heading6,
-  heading7: headings.heading7,
-  heading8: headings.heading8,
 };
 
 const Heading = defineMultiStyleConfig({
   baseStyle: definePartsStyle(
-    ({ isCapitalized, isUppercase, isLowercase }) => ({
+    ({ isCapitalized, isUppercase, isLowercase, isAlternate }) => ({
       base: {
+        fontFamily: isAlternate ? "v5.headingAlternate" : "v5.headingDefault",
         "a:only-child": {
           ...baseLinkStyles,
           textDecoration: "none",
         },
+        fontWeight: "v5.heading",
         margin: "0",
         textTransform: isCapitalized
           ? "capitalize"
           : isUppercase
-          ? "uppercase"
-          : isLowercase
-          ? "lowercase"
-          : null,
+            ? "uppercase"
+            : isLowercase
+              ? "lowercase"
+              : null,
       },
       defaultColorStyle: {
-        color: "ui.typography.heading",
-        _dark: {
-          color: "dark.ui.typography.heading",
-        },
+        color: "v5.text.heading.default",
       },
     })
   ),
   // Available variants:
   // h1, h2, h3, h4, h5, h6
-  // display1, heading1, heading2, heading3, heading4, heading5, heading6
+  // display, heading1, heading2, heading3, heading4, heading5, heading6
   variants,
   defaultProps: {
     variant: "h2",

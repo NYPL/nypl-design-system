@@ -294,7 +294,7 @@ export const CampaignBackgroundTreatment: Story = {
   render: () => (
     <Stack spacing="l">
       <Stack spacing="s">
-        <Heading level="h3" size="heading8" text="Backdrop background color" />
+        <Heading level="h3" size="heading6" text="Backdrop background color" />
         <Hero
           backdropBackgroundColor="ui.warning.secondary"
           variant="campaign"
@@ -304,7 +304,7 @@ export const CampaignBackgroundTreatment: Story = {
         />
       </Stack>
       <Stack spacing="s">
-        <Heading level="h3" size="heading8" text="Dark background image" />
+        <Heading level="h3" size="heading6" text="Dark background image" />
         <Hero
           backgroundImageSrc={imagePropsColorful.src}
           variant="campaign"
@@ -315,7 +315,7 @@ export const CampaignBackgroundTreatment: Story = {
         />
       </Stack>
       <Stack spacing="s">
-        <Heading level="h3" size="heading8" text="Blurred background image" />
+        <Heading level="h3" size="heading6" text="Blurred background image" />
         <Hero
           backgroundImageSrc={imagePropsColorful.src}
           variant="campaign"
@@ -328,7 +328,7 @@ export const CampaignBackgroundTreatment: Story = {
       <Stack spacing="s">
         <Heading
           level="h3"
-          size="heading8"
+          size="heading6"
           text="Dark and blurred background image"
         />
         <Hero
@@ -344,7 +344,7 @@ export const CampaignBackgroundTreatment: Story = {
       <Stack spacing="s">
         <Heading
           level="h3"
-          size="heading8"
+          size="heading6"
           text="Unstyled background image (for comparison)"
         />
         <Hero

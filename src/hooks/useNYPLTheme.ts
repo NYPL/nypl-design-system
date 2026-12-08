@@ -77,7 +77,7 @@ function useNYPLTheme() {
       button: theme.fontWeights.button,
       caption: theme.fontWeights.caption,
       default: theme.fontWeights.default,
-      // display1, heading1, heading2, heading3, heading4,
+      // display, heading1, heading2, heading3, heading4,
       // heading5, heading6
       heading: theme.fontWeights.heading,
       // default
