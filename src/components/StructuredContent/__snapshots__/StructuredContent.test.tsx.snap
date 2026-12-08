@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`StructuredContent renders the UI snapshot 1`] = `
 <div
@@ -14,7 +14,7 @@ exports[`StructuredContent renders the UI snapshot 1`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withHTMLStringContent-callout"
   >
@@ -95,7 +95,7 @@ exports[`StructuredContent renders the UI snapshot 2`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withHTMLDOMContent-callout"
   >
@@ -210,7 +210,7 @@ exports[`StructuredContent renders the UI snapshot 3`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withoutAnImage-callout"
   >
@@ -241,7 +241,7 @@ exports[`StructuredContent renders the UI snapshot 4`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withImageWithoutCaptionOrCredit-callout"
   >
@@ -275,7 +275,7 @@ exports[`StructuredContent renders the UI snapshot 5`] = `
   id="withoutHeading"
 >
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withoutHeading-callout"
   >
@@ -380,7 +380,7 @@ exports[`StructuredContent renders the UI snapshot 7`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withChakraProps-callout"
   >
@@ -461,7 +461,7 @@ exports[`StructuredContent renders the UI snapshot 8`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withOtherProps-callout"
   >

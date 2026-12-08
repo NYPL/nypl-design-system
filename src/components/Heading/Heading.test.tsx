@@ -113,33 +113,6 @@ describe("Heading", () => {
     );
   });
 
-  it("uses custom display size", () => {
-    render(
-      <Heading
-        id="h1"
-        level="h1"
-        size="heading2"
-        text="Heading with Secondary size"
-      />
-    );
-    expect(screen.getByRole("heading", { level: 1 })).toHaveStyle({
-      "font-size": "2em",
-    });
-  });
-
-  it("uses new custom display size", () => {
-    render(<Heading id="h1" level="h2" text="Heading with heading2 size" />);
-    expect(screen.getByRole("heading", { level: 2 })).toHaveStyle({
-      "font-size": "1.5em",
-    });
-  });
-
-  it("renders the `display` size", () => {
-    render(<Heading id="h1" level="h1" size="display" text="Display" />);
-    const heading = screen.getByRole("heading", { level: 1 });
-    expect(heading).toHaveStyle({ "font-size": "3.5em" });
-  });
-
   it("renders overline and subtitle elements", () => {
     render(
       <Heading

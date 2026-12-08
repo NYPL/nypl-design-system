@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`FilterBarInline renders the UI snapshots correctly 1`] = `
 <div
@@ -7,7 +7,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 1`] = `
   id="defaultFilterBarNoButtons-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-zj5qnd"
     data-testid="ds-heading"
   >
     FilterBar
@@ -1383,7 +1383,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 2`] = `
   id="filterBarWithClearAllButton-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-zj5qnd"
     data-testid="ds-heading"
   >
     FilterBar
@@ -2773,7 +2773,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 3`] = `
   id="filterBarWithSubmitAllButton-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-zj5qnd"
     data-testid="ds-heading"
   >
     FilterBar
@@ -4163,7 +4163,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 4`] = `
   id="filterBarWithButtons-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-zj5qnd"
     data-testid="ds-heading"
   >
     FilterBar

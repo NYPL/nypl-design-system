@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`Heading renders the UI snapshot correctly 1`] = `
 <h1
@@ -78,7 +78,7 @@ exports[`Heading renders the UI snapshot correctly 6`] = `
 
 exports[`Heading renders the UI snapshot correctly 7`] = `
 <h2
-  className="chakra-heading css-10g9ftz"
+  className="chakra-heading css-3l5w8m"
   data-testid="ds-heading"
   id="chakra"
 >
