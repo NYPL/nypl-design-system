@@ -8,6 +8,11 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+### Updates
+
+- Updates Storybook to v10 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+- Updates Typescript to v5 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+
 ## 4.6.2 (December 7, 2026)
 
 ### Updates
