@@ -12,6 +12,16 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 - Updates `Modal`, `ModalTrigger` and `useModal` to accept `onClose` and `onCancel` on both variants [ISW-6111](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6111)
 
+## 4.6.2 (December 7, 2026)
+
+### Updates
+
+- Enforces the `Menu` alignment so it's not flipped/shifted by the viewport. [ISW-6112](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6112)
+
+### Fixes
+
+- Fixes how the `FeaturedContent` image renders on mobile widths. [ISW-6352](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6352)
+
 ## 4.6.1 (December 2, 2026)
 
 ### Adds

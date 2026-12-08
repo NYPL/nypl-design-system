@@ -310,13 +310,25 @@ export const Menu: ChakraComponent<
             // container with overflow set, e.g. SubNav's scrollable
             // `primaryActions` section.
             strategy="fixed"
+            // Needs props below, otherwise flips/shifts the list
+            // to keep it inside the viewport
+            placement={
+              listAlignment === "right" ? "bottom-end" : "bottom-start"
+            }
+            modifiers={[
+              {
+                name: "flip",
+                options: {
+                  fallbackPlacements: [
+                    listAlignment === "right" ? "top-end" : "top-start",
+                  ],
+                },
+              },
+            ]}
+            preventOverflow={false}
           >
             {({ isOpen }) => (
-              <Flex
-                flexDirection={
-                  listAlignment === "right" ? "row-reverse" : "row"
-                }
-              >
+              <Flex>
                 {getButton(isOpen)}
                 <MenuList data-testid="menuList" sx={styles.menuList}>
                   {getMenuElements(listItemsData)}
