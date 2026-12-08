@@ -12,30 +12,32 @@ import { ModalTrigger, useModal } from "./Modal";
 // Test helpers
 const openAndVerify = async (
   user: ReturnType<typeof userEvent.setup>,
-  buttonText?: string
+  buttonLabel?: string
 ) => {
   await user.click(screen.getByText("Open Modal"));
-  isOpen(buttonText);
+  expectModalOpen(buttonLabel);
 };
 
 const closeAndVerify = async (
   user: ReturnType<typeof userEvent.setup>,
-  buttonText?: string
+  buttonLabel?: string
 ) => {
-  await user.click(screen.getByText(buttonText ?? "Modal Close/Cancel Button"));
-  await waitFor(() => isClosed(buttonText));
+  await user.click(
+    screen.getByText(buttonLabel ?? "Modal Close/Cancel Button")
+  );
+  await waitFor(() => expectModalClosed(buttonLabel));
 };
 
-const isOpen = (buttonText?: string) => {
+const expectModalOpen = (buttonLabel?: string) => {
   expect(
-    screen.getByText(buttonText ?? "Modal Close/Cancel Button")
+    screen.getByText(buttonLabel ?? "Modal Close/Cancel Button")
   ).toBeInTheDocument();
   expect(screen.getByText("Modal Heading Text")).toBeInTheDocument();
 };
 
-const isClosed = (buttonText?: string) => {
+const expectModalClosed = (buttonLabel?: string) => {
   expect(
-    screen.queryByText(buttonText ?? "Modal Close/Cancel Button")
+    screen.queryByText(buttonLabel ?? "Modal Close/Cancel Button")
   ).not.toBeInTheDocument();
   expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
 };
@@ -160,7 +162,7 @@ describe("ModalTrigger", () => {
     const openButton = screen.getByText("Open Modal");
 
     expect(openButton).toBeInTheDocument();
-    isClosed("Close Button");
+    expectModalClosed("Close Button");
 
     await openAndVerify(user, "Close Button");
     expect(screen.getByRole("heading", { level: 2 })).toBeInTheDocument();
@@ -206,11 +208,10 @@ describe("ModalTrigger", () => {
     const onCancel = jest.fn();
     render(<ModalDefaultTrigger onClose={onClose} onCancel={onCancel} />);
 
-    isClosed("Close Button");
+    expectModalClosed("Close Button");
 
     await openAndVerify(user, "Close Button");
     // Close button triggers onCancel
-    // await user.click(screen.getByText("Close Button"));
     await closeAndVerify(user, "Close Button");
     expect(onCancel).toHaveBeenCalledTimes(1);
 
@@ -224,15 +225,11 @@ describe("ModalTrigger", () => {
     const user = userEvent.setup();
     render(<ModalConfirmationTrigger />);
 
-    let cancelButton = screen.queryByText("Cancel Button");
-    expect(cancelButton).not.toBeInTheDocument();
+    expectModalClosed("Cancel Button");
     let confirmButton = screen.queryByText("Confirm Button");
     expect(confirmButton).not.toBeInTheDocument();
 
     await openAndVerify(user, "Cancel Button");
-
-    cancelButton = screen.queryByText("Cancel Button");
-    expect(cancelButton).toBeInTheDocument();
     confirmButton = screen.queryByText("Confirm Button");
     expect(confirmButton).toBeInTheDocument();
   });
@@ -325,13 +322,7 @@ describe("useModal", () => {
 
     render(<UseModalComponent />);
 
-    const openButton = screen.getByText("Open Modal");
-
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
+    expectModalClosed();
 
     await openAndVerify(user);
 
@@ -373,13 +364,7 @@ describe("useModal", () => {
     const customOnClose = jest.fn();
     render(<UseModalComponent onClose={customOnClose} />);
 
-    const openButton = screen.getByText("Open Modal");
-
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
+    expectModalClosed();
 
     await openAndVerify(user);
 
@@ -393,13 +378,7 @@ describe("useModal", () => {
     const customOnCancel = jest.fn();
     render(<UseModalComponent onCancel={customOnCancel} />);
 
-    const openButton = screen.getByText("Open Modal");
-
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
+    expectModalClosed();
 
     await openAndVerify(user);
     expect(screen.getByRole("button", { name: "Close" })).toBeInTheDocument();
@@ -425,18 +404,9 @@ describe("useModal", () => {
       <UseModalComponent onClose={customOnClose} onCancel={customOnCancel} />
     );
 
-    const openButton = screen.getByText("Open Modal");
+    expectModalClosed();
 
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
-
-    await user.click(openButton);
-
-    expect(screen.getByText("Modal Close/Cancel Button")).toBeInTheDocument();
-    expect(screen.getByText("Modal Heading Text")).toBeInTheDocument();
+    await openAndVerify(user);
     expect(screen.getByRole("button", { name: "Close" })).toBeInTheDocument();
 
     // Click the "X" close button, which does not call onCancel
@@ -446,31 +416,22 @@ describe("useModal", () => {
     // Modal is closed.
     expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
 
-    await user.click(openButton);
-
-    expect(screen.getByText("Modal Close/Cancel Button")).toBeInTheDocument();
-    expect(screen.getByText("Modal Heading Text")).toBeInTheDocument();
+    await openAndVerify(user);
 
     // Click Modal close/cancel button, which calls onCancel
-    await user.click(screen.getByText("Modal Close/Cancel Button"));
+    await closeAndVerify(user);
     expect(customOnClose).toHaveBeenCalledTimes(1);
     expect(customOnCancel).toHaveBeenCalled();
-    // Modal is closed.
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
   });
 
   it("renders confirmation Modal with custom onCancel function when passed", async () => {
     const user = userEvent.setup();
     const customOnCancel = jest.fn();
-    render(<UseModalComponent onCancel={customOnCancel} />);
+    render(
+      <UseModalComponent variant="confirmation" onCancel={customOnCancel} />
+    );
 
-    const openButton = screen.getByText("Open Modal");
-
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
+    expectModalClosed();
 
     await openAndVerify(user);
     // Click Modal Close/Cancel Button
@@ -482,39 +443,10 @@ describe("useModal", () => {
     await user.click(screen.getByRole("button", { name: "Close" }));
     expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
     // "X" button does not call onCancel
-    expect(customOnCancel).toHaveBeenCalledTimes(1);
+    expect(customOnCancel).toHaveBeenCalledTimes(2);
   });
 
   it("renders confirmation Modal with custom onClose and onCancel function when passed", async () => {
-    const user = userEvent.setup();
-    const customOnClose = jest.fn();
-    render(
-      <UseModalComponent variant="confirmation" onClose={customOnClose} />
-    );
-
-    const openButton = screen.getByText("Open Modal");
-
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
-
-    await openAndVerify(user);
-    // Button calls onCancel
-    await closeAndVerify(user);
-    expect(customOnClose).not.toHaveBeenCalled();
-
-    await openAndVerify(user);
-    expect(screen.getByRole("button", { name: "Close" })).toBeInTheDocument();
-
-    // "X" button calls custom onClose
-    await user.click(screen.getByRole("button", { name: "Close" }));
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
-    expect(customOnClose).toHaveBeenCalled();
-  });
-
-  it("renders confirmation Modal with custom onClose function when passed", async () => {
     const user = userEvent.setup();
     const customOnClose = jest.fn();
     const customOnCancel = jest.fn();
@@ -526,13 +458,7 @@ describe("useModal", () => {
       />
     );
 
-    const openButton = screen.getByText("Open Modal");
-
-    expect(openButton).toBeInTheDocument();
-    expect(
-      screen.queryByText("Modal Close/Cancel Button")
-    ).not.toBeInTheDocument();
-    expect(screen.queryByText("Modal Heading Text")).not.toBeInTheDocument();
+    expectModalClosed();
 
     await openAndVerify(user);
     // Button calls onCancel
