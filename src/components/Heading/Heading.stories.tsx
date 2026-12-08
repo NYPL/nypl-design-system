@@ -132,13 +132,13 @@ export const AlternateVariant: Story = {
       <Heading
         id="heading-alternate"
         level="h1"
-        isAlternate={true}
+        isAlternate
         size="heading1"
         text="(alternate) Lorem ipsum dolor"
       />
       <Heading
         id="heading-alternate-lockup"
-        isAlternate={true}
+        isAlternate
         level="h2"
         overline="Overline stays in the default font"
         subtitle="Subtitle stays in the default font"
