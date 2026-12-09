@@ -12,7 +12,6 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 - Updates Storybook to v10 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
 - Updates Typescript to v5 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
-- Updates Github action versions to those meant to run on Node.js 24 as Node.js 20 is deprecated [ISW-6381](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6381)
 
 ## 4.6.2 (December 7, 2026)
 
