@@ -18,7 +18,7 @@ export default tseslint.config(
         ...globals.browser,
         ...globals.node,
         ...globals.es2017,
-        ...globals.jest,
+        ...globals.vitest,
       },
       parserOptions: {
         sourceType: "module",

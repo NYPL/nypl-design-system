@@ -1,14 +1,14 @@
 import { Flex, Spacer } from "@chakra-ui/react";
 import * as React from "react";
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import Radio from "./Radio";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Radio Accessibility", () => {
@@ -157,7 +157,7 @@ describe("Radio Button", () => {
   });
 
   it("logs a warning if `labelText` is not a string and `showLabel` is false", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Radio
         id="radio"

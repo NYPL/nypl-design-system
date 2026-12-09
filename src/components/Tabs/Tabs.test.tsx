@@ -1,14 +1,14 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import { Tabs, TabList, Tab, TabPanels, TabPanel } from "./Tabs";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 export const animalCrossing = [
@@ -221,7 +221,7 @@ describe("Tabs", () => {
   });
 
   it("should throw a warning when no data is passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Tabs />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Tabs: Pass data in the `contentData` props or as children."
@@ -229,7 +229,7 @@ describe("Tabs", () => {
   });
 
   it("should throw a warning when both the 'data' prop and children are passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Tabs tabsData={animalCrossing}>
         <TabList>
@@ -264,7 +264,7 @@ describe("Tabs", () => {
   });
 
   it("should throw a warning when more than six object tabs are passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Tabs
         tabsData={[

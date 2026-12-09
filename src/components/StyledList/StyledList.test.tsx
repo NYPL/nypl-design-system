@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -69,7 +69,7 @@ describe("StyledList", () => {
   });
 
   it("consoles a warning when children and the `listItems` prop are both passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <StyledList listItems={fishArray}>
         <li>Mahi-mahi</li>

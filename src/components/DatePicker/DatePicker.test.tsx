@@ -1,15 +1,15 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import DatePicker, { DatePickerTypes, FullDateType } from "./DatePicker";
 import { TextInputRefType } from "../TextInput/TextInput";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 /** This adds a "0" padding for date values under "10". */
@@ -454,7 +454,7 @@ describe("DatePicker", () => {
     });
 
     it("should throw a warning when refs are used but not `name` props", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       const ref = React.createRef<TextInputRefType>();
       render(
         <DatePicker
@@ -470,7 +470,7 @@ describe("DatePicker", () => {
     });
 
     it("should throw a warning when `onChange` is passed as well as a `ref` prop.", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       const ref = React.createRef<TextInputRefType>();
       const onChange = (_data: object) => {};
       render(

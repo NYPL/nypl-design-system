@@ -6,7 +6,7 @@ import DSProvider from "../../theme/provider";
 
 describe("useNYPLTheme", () => {
   it("returns an empty object when not used inside a DSProvider component", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const { result } = renderHook(() => useNYPLTheme());
 
     expect(warn).toHaveBeenCalledWith(

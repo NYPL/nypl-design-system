@@ -1,15 +1,16 @@
+import type { MockedFunction } from "vitest";
 import { render, RenderResult, screen, waitFor } from "@testing-library/react";
 import { Box } from "@chakra-ui/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import React from "react";
 import renderer from "react-test-renderer";
 
 import TextInput, { TextInputRefType } from "./TextInput";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("TextInput Accessibility", () => {
@@ -19,7 +20,7 @@ describe("TextInput Accessibility", () => {
         id="textInput"
         isRequired
         labelText="Custom input label"
-        onChange={jest.fn()}
+        onChange={vi.fn()}
         placeholder="Input Placeholder"
         type="text"
       />
@@ -32,7 +33,7 @@ describe("TextInput Accessibility", () => {
       <TextInput
         isRequired
         labelText="Custom input label"
-        onChange={jest.fn()}
+        onChange={vi.fn()}
         placeholder="Input Placeholder"
         type="text"
       />
@@ -46,7 +47,7 @@ describe("TextInput Accessibility", () => {
         id="textInput"
         isRequired
         labelText="Custom input label"
-        onChange={jest.fn()}
+        onChange={vi.fn()}
         placeholder="Input Placeholder"
         showLabel={false}
         type="text"
@@ -61,7 +62,7 @@ describe("TextInput Accessibility", () => {
         id="textInput"
         isClearable
         labelText="Custom input label"
-        onChange={jest.fn()}
+        onChange={vi.fn()}
         placeholder="Input Placeholder"
         type="text"
         value="input value"
@@ -76,7 +77,7 @@ describe("TextInput Accessibility", () => {
         id="textInput"
         isRequired
         labelText="Custom textarea label"
-        onChange={jest.fn()}
+        onChange={vi.fn()}
         placeholder="Input Placeholder"
         type="textarea"
       />
@@ -86,11 +87,11 @@ describe("TextInput Accessibility", () => {
 });
 
 describe("TextInput", () => {
-  let changeHandler: jest.MockedFunction<() => void>;
+  let changeHandler: MockedFunction<() => void>;
   let utils: RenderResult;
 
   beforeEach(() => {
-    changeHandler = jest.fn();
+    changeHandler = vi.fn();
     utils = render(
       <TextInput
         helperText="Custom Helper Text"
@@ -410,7 +411,7 @@ describe("TextInput", () => {
   });
 
   it("has a maxlength for the input element", () => {
-    const onChangeSpy = jest.fn();
+    const onChangeSpy = vi.fn();
     utils.rerender(
       <TextInput
         id="inputID-attributes"
@@ -428,7 +429,7 @@ describe("TextInput", () => {
   });
 
   it("has a pattern for the input element", () => {
-    const onChangeSpy = jest.fn();
+    const onChangeSpy = vi.fn();
     utils.rerender(
       <TextInput
         id="inputID-attributes"
@@ -446,7 +447,7 @@ describe("TextInput", () => {
   });
 
   it("does not render a clear button when isDisabled is true", () => {
-    const onChangeSpy = jest.fn();
+    const onChangeSpy = vi.fn();
 
     utils.rerender(
       <TextInput
@@ -464,7 +465,7 @@ describe("TextInput", () => {
   });
 
   it("renders a `clear` button and clears the input field when clicked", async () => {
-    const onChangeSpy = jest.fn();
+    const onChangeSpy = vi.fn();
 
     utils.rerender(
       <TextInput
@@ -532,7 +533,7 @@ describe("TextInput", () => {
   });
 
   it("returns focus to the input field when the `clear` button is clicked", async () => {
-    const onChangeSpy = jest.fn();
+    const onChangeSpy = vi.fn();
 
     utils.rerender(
       <TextInput
@@ -562,7 +563,7 @@ describe("TextInput", () => {
   });
 
   it("logs a warning for the number type when the min prop is greater than the max prop", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <TextInput
         id="input-number"
@@ -578,7 +579,7 @@ describe("TextInput", () => {
   });
 
   it("logs a warning when `isClearable` is set to true for `textarea` type", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <TextInput
         id="isClearable-warningn"

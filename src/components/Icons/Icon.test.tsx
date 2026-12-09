@@ -1,6 +1,6 @@
 import * as React from "react";
 import { render } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import Icon from "./Icon";
@@ -19,7 +19,7 @@ describe("Icon", () => {
   });
 
   it("consoles a warning if both name and children are passed to Icon", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Icon name="download" decorative={true}>
         <svg viewBox="0 0 24 14" xmlns="http://www.w3.org/2000/svg">
@@ -38,7 +38,7 @@ describe("Icon", () => {
   });
 
   it("consoles a warning if both name and children are not passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Icon />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Icon: Pass an icon `name` prop or an SVG child to " +
@@ -47,7 +47,7 @@ describe("Icon", () => {
   });
 
   it("consoles a warning if name is not passed and a child is but it's not an SVG element", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Icon>Not an SVG</Icon>);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Icon: Only an `svg` element can be passed to the `Icon` " +

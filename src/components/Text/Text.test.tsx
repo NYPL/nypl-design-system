@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -27,7 +27,7 @@ describe("Text", () => {
   });
 
   it("throws a warning when isBold is used with size caption", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Text isBold size="caption">
         test text!
@@ -39,7 +39,7 @@ describe("Text", () => {
   });
 
   it("throws a warning when isBold is used with size overline", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const { rerender } = render(
       <Text isBold size="overline1">
         test text!
@@ -58,7 +58,7 @@ describe("Text", () => {
     );
   });
   it("throws a warning when isBold is used with size subtitle", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const { rerender } = render(
       <Text isBold size="subtitle1">
         test text!
@@ -77,7 +77,7 @@ describe("Text", () => {
     );
   });
   it("throws a warning when isBold is used with size tag", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Text isBold size="tag">
         test text!
@@ -88,7 +88,7 @@ describe("Text", () => {
     );
   });
   it("throws a warning when isBold is used with size mini", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Text isBold size="mini">
         test text!

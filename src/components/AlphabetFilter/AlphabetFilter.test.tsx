@@ -1,13 +1,13 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import renderer from "react-test-renderer";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import React from "react";
 
 import AlphabetFilter from "./AlphabetFilter";
 import Heading from "../Heading/Heading";
 
-const onClick = jest.fn();
+const onClick = vi.fn();
 
 describe("AlphabetFilter accessibility", () => {
   it("passes axe accessibility test", async () => {

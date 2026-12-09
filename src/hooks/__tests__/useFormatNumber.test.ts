@@ -15,7 +15,7 @@ describe("useFormatNumber hook", () => {
   });
 
   it("returns null and console warning when invalid numeric strings are passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
 
     expect(formatNumber("4382XXX", "1234")).toEqual(null);
     expect(warn).toHaveBeenCalledWith(

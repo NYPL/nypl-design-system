@@ -1,13 +1,13 @@
 import { render, screen, fireEvent } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Select from "./Select";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 const baseProps = {
@@ -282,7 +282,7 @@ describe("Select", () => {
   });
 
   it("logs a warning when both `onChange` and `defaultValue` are passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     let value = "defaultValue";
     const changeCallback = (e: React.FormEvent) => {
       value = (e.target as HTMLInputElement).value;
@@ -489,7 +489,7 @@ describe("Select", () => {
           id="select"
           labelText="Which Succession sibling are you?"
           name="succession-sibling"
-          onChange={jest.fn()}
+          onChange={vi.fn()}
         >
           {options}
         </Select>

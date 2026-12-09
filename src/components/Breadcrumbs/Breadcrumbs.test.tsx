@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import { createRef } from "react";
 import renderer from "react-test-renderer";
 import Link from "../Link/Link";
@@ -82,7 +82,7 @@ describe("Breadcrumbs", () => {
   });
 
   it("logs a warning when nothing is passed into Breadcrumb", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Breadcrumbs breadcrumbsData={[]} />);
 
     expect(warn).toHaveBeenCalledWith(

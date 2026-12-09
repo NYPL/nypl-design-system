@@ -1,17 +1,23 @@
 import { render, RenderResult, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Heading from "../Heading/Heading";
 import VideoPlayer from "./VideoPlayer";
 
+// The embedded players are third-party iframes that jsdom does not load, so
+// axe cannot scan inside them (and its cross-frame messaging fails under
+// Vitest's jsdom environment). The `<iframe>` elements themselves are still
+// checked, e.g. by the `frame-title` rule.
+const axeOptions = { iframes: false };
+
 describe("VideoPlayer Accessibility", () => {
   it("passes axe accessibility test", async () => {
     const { container } = render(
       <VideoPlayer videoType="youtube" videoId="nm-dD2tx6bk" />
     );
-    expect(await axe(container)).toHaveNoViolations();
+    expect(await axe(container, axeOptions)).toHaveNoViolations();
   });
 });
 
@@ -189,7 +195,7 @@ describe("VideoPlayer", () => {
     });
 
     it("Throws appropriate error if VideoPlayer props are not configured properly", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
 
       render(<VideoPlayer />);
       expect(warn).toHaveBeenCalledWith(
