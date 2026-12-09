@@ -12,6 +12,7 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 - Updates Storybook to v10 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
 - Updates Typescript to v5 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+- Updates `typescript-eslint` packages [ISW-6347](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6347)
 
 ## 4.6.2 (December 7, 2026)
 
