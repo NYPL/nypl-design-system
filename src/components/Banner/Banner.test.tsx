@@ -1,16 +1,16 @@
 import * as React from "react";
 import { render, RenderResult, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import Heading from "../Heading/Heading";
 import Icon from "../Icons/Icon";
 import Banner from "./Banner";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Banner Accessibility", () => {
@@ -172,7 +172,7 @@ describe("Banner", () => {
   });
 
   it("calls onClose correctly", async () => {
-    const log = jest.spyOn(console, "log");
+    const log = vi.spyOn(console, "log");
 
     utils.rerender(
       <Banner
@@ -273,7 +273,7 @@ describe("Banner", () => {
   });
 
   it("logs warnings when both background and highlight colors are not set together", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
 
     const { rerender } = render(
       <Banner
@@ -303,7 +303,7 @@ describe("Banner", () => {
   });
 
   it("logs warnings when onClose is passed to a non-dismissible banner", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
 
     utils.rerender(
       <Banner

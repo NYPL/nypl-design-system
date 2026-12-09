@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Card Renders the UI snapshot correctly 1`] = `
+exports[`Card > Renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-card"
@@ -66,7 +66,7 @@ exports[`Card Renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 2`] = `
+exports[`Card > Renders the UI snapshot correctly 2`] = `
 <div
   className="edition-card css-1xdhyk6"
   data-testid="ds-card"
@@ -160,7 +160,7 @@ exports[`Card Renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 3`] = `
+exports[`Card > Renders the UI snapshot correctly 3`] = `
 <div
   className="edition-card css-1xdhyk6"
   data-testid="ds-card"
@@ -220,7 +220,7 @@ exports[`Card Renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 4`] = `
+exports[`Card > Renders the UI snapshot correctly 4`] = `
 <div
   className="edition-card css-1xdhyk6"
   data-testid="ds-card"
@@ -308,7 +308,7 @@ exports[`Card Renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 5`] = `
+exports[`Card > Renders the UI snapshot correctly 5`] = `
 <div
   className="edition-card css-1xdhyk6"
   data-testid="ds-card"
@@ -384,7 +384,7 @@ exports[`Card Renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 6`] = `
+exports[`Card > Renders the UI snapshot correctly 6`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-card"
@@ -456,7 +456,7 @@ exports[`Card Renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 7`] = `
+exports[`Card > Renders the UI snapshot correctly 7`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-card"
@@ -536,7 +536,7 @@ exports[`Card Renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 8`] = `
+exports[`Card > Renders the UI snapshot correctly 8`] = `
 <div
   className="css-1t0bvx9"
   data-testid="ds-card"
@@ -602,7 +602,7 @@ exports[`Card Renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`Card Renders the UI snapshot correctly 9`] = `
+exports[`Card > Renders the UI snapshot correctly 9`] = `
 <div
   className="css-1xdhyk6"
   data-testid="card-testid"

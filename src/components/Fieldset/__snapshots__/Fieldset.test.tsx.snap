@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Fieldset renders the UI snapshot correctly 1`] = `
+exports[`Fieldset > renders the UI snapshot correctly 1`] = `
 <fieldset
   className="css-8bp933"
   data-testid="ds-fieldset"
@@ -15,7 +15,7 @@ exports[`Fieldset renders the UI snapshot correctly 1`] = `
 </fieldset>
 `;
 
-exports[`Fieldset renders the UI snapshot correctly 2`] = `
+exports[`Fieldset > renders the UI snapshot correctly 2`] = `
 <fieldset
   className="css-8bp933"
   data-testid="ds-fieldset"
@@ -33,7 +33,7 @@ exports[`Fieldset renders the UI snapshot correctly 2`] = `
 </fieldset>
 `;
 
-exports[`Fieldset renders the UI snapshot correctly 3`] = `
+exports[`Fieldset > renders the UI snapshot correctly 3`] = `
 <fieldset
   className="css-8bp933"
   data-testid="ds-fieldset"
@@ -48,7 +48,7 @@ exports[`Fieldset renders the UI snapshot correctly 3`] = `
 </fieldset>
 `;
 
-exports[`Fieldset renders the UI snapshot correctly 4`] = `
+exports[`Fieldset > renders the UI snapshot correctly 4`] = `
 <fieldset
   className="css-8bp933"
   data-testid="ds-fieldset"
@@ -63,7 +63,7 @@ exports[`Fieldset renders the UI snapshot correctly 4`] = `
 </fieldset>
 `;
 
-exports[`Fieldset renders the UI snapshot correctly 5`] = `
+exports[`Fieldset > renders the UI snapshot correctly 5`] = `
 <fieldset
   className="css-mdzhal"
   data-testid="ds-fieldset"
@@ -78,7 +78,7 @@ exports[`Fieldset renders the UI snapshot correctly 5`] = `
 </fieldset>
 `;
 
-exports[`Fieldset renders the UI snapshot correctly 6`] = `
+exports[`Fieldset > renders the UI snapshot correctly 6`] = `
 <fieldset
   className="css-8bp933"
   data-testid="props"

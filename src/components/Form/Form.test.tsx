@@ -1,14 +1,14 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Form, { FormRow, FormField } from "./Form";
 import TextInput from "../TextInput/TextInput";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Form Accessibility", () => {
@@ -162,7 +162,7 @@ describe("Form", () => {
     ).toBeInTheDocument();
   });
   it("calls the onSubmit function", () => {
-    const onSubmit = jest.fn();
+    const onSubmit = vi.fn();
     render(
       <Form id="form" onSubmit={onSubmit}>
         <FormRow>

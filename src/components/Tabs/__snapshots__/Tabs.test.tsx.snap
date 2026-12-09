@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Tabs renders the UI snapshot correctly 1`] = `
+exports[`Tabs > renders the UI snapshot correctly 1`] = `
 <div
   className="chakra-tabs css-19sk4h4"
   data-testid="ds-tabs"
@@ -151,7 +151,7 @@ exports[`Tabs renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Tabs renders the UI snapshot correctly 2`] = `
+exports[`Tabs > renders the UI snapshot correctly 2`] = `
 <div
   className="chakra-tabs css-mz7vzl"
   data-testid="ds-tabs"
@@ -302,7 +302,7 @@ exports[`Tabs renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Tabs renders the UI snapshot correctly 3`] = `
+exports[`Tabs > renders the UI snapshot correctly 3`] = `
 <div
   className="chakra-tabs css-19sk4h4"
   data-testid="props"

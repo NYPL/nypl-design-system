@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Accordion Renders the UI snapshot correctly 1`] = `
+exports[`Accordion > Renders the UI snapshot correctly 1`] = `
 <div
   className="chakra-accordion css-1xdhyk6"
   data-testid="ds-accordion"
@@ -42,7 +42,7 @@ exports[`Accordion Renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Accordion Renders the UI snapshot correctly 2`] = `
+exports[`Accordion > Renders the UI snapshot correctly 2`] = `
 <div
   className="chakra-accordion css-1xdhyk6"
   data-testid="ds-accordion"
@@ -84,7 +84,7 @@ exports[`Accordion Renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Accordion Renders the UI snapshot correctly 3`] = `
+exports[`Accordion > Renders the UI snapshot correctly 3`] = `
 <div
   className="chakra-accordion css-1t0bvx9"
   data-testid="ds-accordion"
@@ -126,7 +126,7 @@ exports[`Accordion Renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`Accordion Renders the UI snapshot correctly 4`] = `
+exports[`Accordion > Renders the UI snapshot correctly 4`] = `
 <div
   className="chakra-accordion css-1xdhyk6"
   data-testid="testid"
@@ -168,7 +168,7 @@ exports[`Accordion Renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`Accordion Renders the UI snapshot correctly 5`] = `
+exports[`Accordion > Renders the UI snapshot correctly 5`] = `
 <div
   className="chakra-accordion css-1xdhyk6"
   data-testid="ds-accordion"
@@ -210,7 +210,7 @@ exports[`Accordion Renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`Accordion Renders the UI snapshot correctly 6`] = `
+exports[`Accordion > Renders the UI snapshot correctly 6`] = `
 <div
   className="chakra-accordion css-1xdhyk6"
   data-testid="ds-accordion"
@@ -252,7 +252,7 @@ exports[`Accordion Renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`Accordion Renders the UI snapshot correctly 7`] = `
+exports[`Accordion > Renders the UI snapshot correctly 7`] = `
 <div
   className="chakra-accordion css-1xdhyk6"
   data-testid="ds-accordion"

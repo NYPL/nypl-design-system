@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Table renders the UI snapshot correctly 1`] = `
+exports[`Table > renders the UI snapshot correctly 1`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -419,7 +419,7 @@ exports[`Table renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 2`] = `
+exports[`Table > renders the UI snapshot correctly 2`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -843,7 +843,7 @@ exports[`Table renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 3`] = `
+exports[`Table > renders the UI snapshot correctly 3`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -1263,7 +1263,7 @@ exports[`Table renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 4`] = `
+exports[`Table > renders the UI snapshot correctly 4`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -1687,7 +1687,7 @@ exports[`Table renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 5`] = `
+exports[`Table > renders the UI snapshot correctly 5`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -2115,7 +2115,7 @@ exports[`Table renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 6`] = `
+exports[`Table > renders the UI snapshot correctly 6`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -2543,7 +2543,7 @@ exports[`Table renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 7`] = `
+exports[`Table > renders the UI snapshot correctly 7`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -2962,7 +2962,7 @@ exports[`Table renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 8`] = `
+exports[`Table > renders the UI snapshot correctly 8`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"
@@ -3382,7 +3382,7 @@ exports[`Table renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`Table renders the UI snapshot correctly 9`] = `
+exports[`Table > renders the UI snapshot correctly 9`] = `
 <div
   className="chakra-table__container css-zipzvv"
   data-testid="ds-table"

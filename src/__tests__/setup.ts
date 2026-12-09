@@ -1,14 +1,28 @@
-import "@testing-library/jest-dom";
-// Import this to be able to call this jest-axe assertion for all test files:
+// Adds the `@testing-library/jest-dom` matchers, e.g. `toBeInTheDocument()`.
+import "@testing-library/jest-dom/vitest";
+import type * as JestDomMatchers from "@testing-library/jest-dom/matchers";
+// Adds the `vitest-axe` matcher so every test file can call:
 // expect(...).toHaveNoViolations();
-import "jest-axe/extend-expect";
+// `vitest-axe/extend-expect` does not register the matcher in v0.1.0, so it
+// is registered manually here.
+import * as axeMatchers from "vitest-axe/matchers";
+import type { AxeMatchers } from "vitest-axe/matchers";
 
-jest.setTimeout(35000);
+expect.extend(axeMatchers);
+
+// Type declarations for the matchers above. Both packages ship types that
+// target older Vitest internals, so they are declared on `vitest` here.
+type DomMatchers<T> = JestDomMatchers.TestingLibraryMatchers<any, T>;
+declare module "vitest" {
+  interface Assertion<T = any> extends AxeMatchers, DomMatchers<T> {}
+  interface AsymmetricMatchersContaining
+    extends AxeMatchers, DomMatchers<void> {}
+}
 
 // We expect an error to be thrown and we do catch, but it still gets
 // logged and we don't want to see expected errors while we test.
-jest.spyOn(global.console, "error").mockImplementation(() => jest.fn());
-jest.spyOn(global.console, "warn").mockImplementation(() => jest.fn());
+vi.spyOn(global.console, "error").mockImplementation(() => vi.fn());
+vi.spyOn(global.console, "warn").mockImplementation(() => vi.fn());
 
 // Mock resize observer
 class ResizeObserver {

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`SkeletonLoader renders the UI snapshot correctly 1`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -80,7 +80,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 2`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -160,7 +160,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 3`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -240,7 +240,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 4`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -313,7 +313,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 5`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -377,7 +377,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 6`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 6`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -417,7 +417,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 7`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 7`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -508,7 +508,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 8`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 8`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -588,7 +588,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 9`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 9`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -668,7 +668,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 9`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 10`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 10`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-skeletonLoader"
@@ -748,7 +748,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 10`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 11`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 11`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-skeletonLoader"
@@ -828,7 +828,7 @@ exports[`SkeletonLoader renders the UI snapshot correctly 11`] = `
 </div>
 `;
 
-exports[`SkeletonLoader renders the UI snapshot correctly 12`] = `
+exports[`SkeletonLoader > renders the UI snapshot correctly 12`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"

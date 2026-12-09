@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -246,7 +246,7 @@ describe("StructuredContent", () => {
   });
 
   it("logs a warning when an image is used but no alt text is passed to `imageProps.alt`", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <StructuredContent
         bodyContent={htmlStringBodyContent}

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`NewsletterSignup Snapshots Renders the bad email UI snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the bad email UI snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -151,7 +151,7 @@ exports[`NewsletterSignup Snapshots Renders the bad email UI snapshot correctly 
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the custom error state snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the custom error state snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -230,7 +230,7 @@ exports[`NewsletterSignup Snapshots Renders the custom error state snapshot corr
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the default confirmation state snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the default confirmation state snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -307,7 +307,7 @@ exports[`NewsletterSignup Snapshots Renders the default confirmation state snaps
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the default error state snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the default error state snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -378,7 +378,7 @@ exports[`NewsletterSignup Snapshots Renders the default error state snapshot cor
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the default form UI snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the default form UI snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -515,7 +515,7 @@ exports[`NewsletterSignup Snapshots Renders the default form UI snapshot correct
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the form UI with description snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the form UI with description snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -658,7 +658,7 @@ exports[`NewsletterSignup Snapshots Renders the form UI with description snapsho
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the form UI with formHelperText snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the form UI with formHelperText snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"
@@ -796,7 +796,7 @@ exports[`NewsletterSignup Snapshots Renders the form UI with formHelperText snap
 </div>
 `;
 
-exports[`NewsletterSignup Snapshots Renders the submitting state snapshot correctly 1`] = `
+exports[`NewsletterSignup Snapshots > Renders the submitting state snapshot correctly 1`] = `
 <div
   className="chakra-stack css-1b9dj1z"
   data-testid="ds-newsletterSignup"

@@ -1,6 +1,7 @@
+import type { MockedFunction } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import TagSet from "./TagSet";
@@ -77,7 +78,7 @@ describe("TagSet Accessibility", () => {
   });
 
   it("passes axe accessibility test for the 'filter' variant", async () => {
-    const onClick = jest.fn();
+    const onClick = vi.fn();
     const { container, rerender } = render(
       <TagSet
         onClick={onClick}
@@ -122,7 +123,7 @@ describe("TagSet Explore", () => {
   });
 
   it("logs a warning when the `isDismissible` prop is passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     // We cannot pass the `isDismissible` prop when the `type` is "explore",
     // but because this is a test, we want to verify the logged message.
     render(
@@ -139,7 +140,7 @@ describe("TagSet Explore", () => {
   });
 
   it("logs a warning when the `onClick` prop is passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     // We cannot pass the `onClick` prop when the `type` is "explore",
     // but because this is a test, we want to verify the logged message.
     render(
@@ -156,7 +157,7 @@ describe("TagSet Explore", () => {
   });
 
   it("logs a warning when the labels are strings", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     // We cannot pass labels as strings when the `type` is "explore", but because
     // this is a test, we want to verify the logged message.
     // @ts-ignore
@@ -205,10 +206,10 @@ describe("TagSet Explore", () => {
 });
 
 describe("TagSet Filter", () => {
-  let onClick: jest.MockedFunction<() => void>;
+  let onClick: MockedFunction<() => void>;
 
   it("renders tags", () => {
-    onClick = jest.fn();
+    onClick = vi.fn();
     // Seven color tags were passed as tags to display.
     render(
       <TagSet
@@ -222,7 +223,7 @@ describe("TagSet Filter", () => {
   });
 
   it("renders icons within the tags", () => {
-    onClick = jest.fn();
+    onClick = vi.fn();
     // Seven icon names were passed to display.
     render(
       <TagSet
@@ -236,7 +237,7 @@ describe("TagSet Filter", () => {
   });
 
   it("renders close icons when `isDismissible` is true", () => {
-    onClick = jest.fn();
+    onClick = vi.fn();
     const onClickHandler = (tagSet: TagSetFilterDataProps) => {
       if ((tagSet as TagSetFilterDataProps).id === "clear-filters") {
         return;
@@ -256,7 +257,7 @@ describe("TagSet Filter", () => {
   });
 
   it("renders the correct aria-label when `isDismissible` is true", () => {
-    onClick = jest.fn();
+    onClick = vi.fn();
     render(
       <TagSet
         isDismissible
@@ -325,7 +326,7 @@ describe("TagSet Filter", () => {
   });
 
   it("renders the 'Clear filters' button when there are more than two tags", () => {
-    const onClick = jest.fn();
+    const onClick = vi.fn();
     const tagSetData = [{ id: "red", label: "Red" }];
     const { rerender } = render(
       <TagSet
@@ -377,7 +378,7 @@ describe("TagSet Filter", () => {
   });
 
   it("logs a warning when the labels are JSX elements", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     // We cannot pass labels as JSX elements when the `type` is "filter", but
     // because this is a test, we want to verify the logged message.
     // @ts-ignore
@@ -388,7 +389,7 @@ describe("TagSet Filter", () => {
   });
 
   it("logs a warning when the labels are JSX elements", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <TagSet
         isDismissible
@@ -402,7 +403,7 @@ describe("TagSet Filter", () => {
   });
 
   it("renders the UI snapshot correctly", () => {
-    onClick = jest.fn();
+    onClick = vi.fn();
     const simple = renderer
       .create(
         <TagSet

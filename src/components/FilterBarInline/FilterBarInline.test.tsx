@@ -1,4 +1,4 @@
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import { render, screen } from "@testing-library/react";
 import renderer from "react-test-renderer";
 import userEvent from "@testing-library/user-event";
@@ -7,9 +7,9 @@ import MultiSelect from "../MultiSelect/MultiSelect";
 import MultiSelectGroup from "../MultiSelectGroup/MultiSelectGroup";
 import useMultiSelect from "../../hooks/useMultiSelect";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 const multiSelectItems = [
@@ -202,10 +202,7 @@ describe("FilterBarInline", () => {
 
   it("should render a 'Clear all filters' button when showClearAll prop is passed", () => {
     render(
-      <FilterBarTestComponent
-        onClearFilters={jest.fn()}
-        id="filter-bar-test-1"
-      />
+      <FilterBarTestComponent onClearFilters={vi.fn()} id="filter-bar-test-1" />
     );
     expect(
       screen.getByRole("button", { name: /clear all filters/i })
@@ -213,7 +210,7 @@ describe("FilterBarInline", () => {
   });
   it("should render a 'Apply filters' button when onSubmit prop is passed", () => {
     render(
-      <FilterBarTestComponent onSubmit={jest.fn()} id="filter-bar-test-3" />
+      <FilterBarTestComponent onSubmit={vi.fn()} id="filter-bar-test-3" />
     );
     expect(
       screen.getByRole("button", { name: /apply filters/i })
@@ -221,10 +218,7 @@ describe("FilterBarInline", () => {
   });
   it("should clear the selectedItems when 'Clear all filters' button is clicked", async () => {
     render(
-      <FilterBarTestComponent
-        onClearFilters={jest.fn()}
-        id="filter-bar-test-2"
-      />
+      <FilterBarTestComponent onClearFilters={vi.fn()} id="filter-bar-test-2" />
     );
     // Open menu
     await userEvent.click(screen.getByRole("button", { name: /colors/i }));
@@ -248,7 +242,7 @@ describe("FilterBarInline", () => {
     ).toBe(0);
   });
   it("should call onSubmit function when 'Apply filters' button is clicked", async () => {
-    const mockonSubmit = jest.fn();
+    const mockonSubmit = vi.fn();
     const { rerender } = render(
       <FilterBarTestComponent onSubmit={mockonSubmit} id="filter-bar-test-4" />
     );
