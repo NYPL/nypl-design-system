@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`RadioGroup renders the UI snapshot correctly 1`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -179,7 +179,7 @@ exports[`RadioGroup renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 2`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -358,7 +358,7 @@ exports[`RadioGroup renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 3`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -537,7 +537,7 @@ exports[`RadioGroup renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 4`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -721,7 +721,7 @@ exports[`RadioGroup renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 5`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -900,7 +900,7 @@ exports[`RadioGroup renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 6`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 6`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -1081,7 +1081,7 @@ exports[`RadioGroup renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 7`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 7`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -1265,7 +1265,7 @@ exports[`RadioGroup renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 8`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 8`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -1452,7 +1452,7 @@ exports[`RadioGroup renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 9`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 9`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -1639,7 +1639,7 @@ exports[`RadioGroup renders the UI snapshot correctly 9`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 10`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 10`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-radioGroup"
@@ -1842,7 +1842,7 @@ exports[`RadioGroup renders the UI snapshot correctly 10`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 11`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 11`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-radioGroup"
@@ -2021,7 +2021,7 @@ exports[`RadioGroup renders the UI snapshot correctly 11`] = `
 </div>
 `;
 
-exports[`RadioGroup renders the UI snapshot correctly 12`] = `
+exports[`RadioGroup > renders the UI snapshot correctly 12`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"

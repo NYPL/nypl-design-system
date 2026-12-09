@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Heading renders the UI snapshot correctly 1`] = `
+exports[`Heading > renders the UI snapshot correctly 1`] = `
 <h1
   className="chakra-heading css-1xdhyk6"
   data-testid="ds-heading"
@@ -10,7 +10,7 @@ exports[`Heading renders the UI snapshot correctly 1`] = `
 </h1>
 `;
 
-exports[`Heading renders the UI snapshot correctly 2`] = `
+exports[`Heading > renders the UI snapshot correctly 2`] = `
 <h1
   className="chakra-heading css-1xdhyk6"
   data-testid="ds-heading"
@@ -20,7 +20,7 @@ exports[`Heading renders the UI snapshot correctly 2`] = `
 </h1>
 `;
 
-exports[`Heading renders the UI snapshot correctly 3`] = `
+exports[`Heading > renders the UI snapshot correctly 3`] = `
 <h1
   className="chakra-heading css-1xdhyk6"
   data-testid="ds-heading"
@@ -30,7 +30,7 @@ exports[`Heading renders the UI snapshot correctly 3`] = `
 </h1>
 `;
 
-exports[`Heading renders the UI snapshot correctly 4`] = `
+exports[`Heading > renders the UI snapshot correctly 4`] = `
 <h6
   className="chakra-heading css-1xdhyk6"
   data-testid="ds-heading"
@@ -40,7 +40,7 @@ exports[`Heading renders the UI snapshot correctly 4`] = `
 </h6>
 `;
 
-exports[`Heading renders the UI snapshot correctly 5`] = `
+exports[`Heading > renders the UI snapshot correctly 5`] = `
 <h1
   className="chakra-heading css-1xdhyk6"
   data-testid="ds-heading"
@@ -58,7 +58,7 @@ exports[`Heading renders the UI snapshot correctly 5`] = `
 </h1>
 `;
 
-exports[`Heading renders the UI snapshot correctly 6`] = `
+exports[`Heading > renders the UI snapshot correctly 6`] = `
 <h1
   className="chakra-heading css-1xdhyk6"
   data-testid="ds-heading"
@@ -76,7 +76,7 @@ exports[`Heading renders the UI snapshot correctly 6`] = `
 </h1>
 `;
 
-exports[`Heading renders the UI snapshot correctly 7`] = `
+exports[`Heading > renders the UI snapshot correctly 7`] = `
 <h2
   className="chakra-heading css-3l5w8m"
   data-testid="ds-heading"
@@ -86,7 +86,7 @@ exports[`Heading renders the UI snapshot correctly 7`] = `
 </h2>
 `;
 
-exports[`Heading renders the UI snapshot correctly 8`] = `
+exports[`Heading > renders the UI snapshot correctly 8`] = `
 <h2
   className="chakra-heading css-1xdhyk6"
   data-testid="props"
@@ -96,7 +96,7 @@ exports[`Heading renders the UI snapshot correctly 8`] = `
 </h2>
 `;
 
-exports[`Heading renders the UI snapshot correctly 9`] = `
+exports[`Heading > renders the UI snapshot correctly 9`] = `
 <hgroup
   aria-roledescription="Heading group"
   className="css-1xdhyk6"
@@ -121,7 +121,7 @@ exports[`Heading renders the UI snapshot correctly 9`] = `
 </hgroup>
 `;
 
-exports[`Heading renders the UI snapshot correctly 10`] = `
+exports[`Heading > renders the UI snapshot correctly 10`] = `
 <hgroup
   aria-roledescription="Heading group"
   className="css-1xdhyk6"
@@ -146,7 +146,7 @@ exports[`Heading renders the UI snapshot correctly 10`] = `
 </hgroup>
 `;
 
-exports[`Heading renders the UI snapshot correctly 11`] = `
+exports[`Heading > renders the UI snapshot correctly 11`] = `
 <hgroup
   aria-roledescription="Heading group"
   className="css-1xdhyk6"

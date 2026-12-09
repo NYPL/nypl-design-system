@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 1`] = `
+exports[`AlphabetFilter Snapshot > Renders the UI snapshot correctly 1`] = `
 <nav
   aria-label="Filter by letter"
   className="css-1xdhyk6"
@@ -342,7 +342,7 @@ exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 1`] = `
 </nav>
 `;
 
-exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 2`] = `
+exports[`AlphabetFilter Snapshot > Renders the UI snapshot correctly 2`] = `
 <nav
   aria-label="Filter by letter"
   className="css-1xdhyk6"
@@ -712,7 +712,7 @@ exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 2`] = `
 </nav>
 `;
 
-exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 3`] = `
+exports[`AlphabetFilter Snapshot > Renders the UI snapshot correctly 3`] = `
 <nav
   aria-label="Filter by letter"
   className="css-1xdhyk6"
@@ -1061,7 +1061,7 @@ exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 3`] = `
 </nav>
 `;
 
-exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 4`] = `
+exports[`AlphabetFilter Snapshot > Renders the UI snapshot correctly 4`] = `
 <nav
   aria-label="Filter by letter"
   className="css-1xdhyk6"
@@ -1409,7 +1409,7 @@ exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 4`] = `
 </nav>
 `;
 
-exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 5`] = `
+exports[`AlphabetFilter Snapshot > Renders the UI snapshot correctly 5`] = `
 <nav
   aria-label="Filter by letter"
   className="css-1t0bvx9"
@@ -1751,7 +1751,7 @@ exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 5`] = `
 </nav>
 `;
 
-exports[`AlphabetFilter Snapshot Renders the UI snapshot correctly 6`] = `
+exports[`AlphabetFilter Snapshot > Renders the UI snapshot correctly 6`] = `
 <nav
   aria-label="Filter by letter"
   className="css-1xdhyk6"

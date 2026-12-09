@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Banner renders the UI snapshot correctly 1`] = `
+exports[`Banner > renders the UI snapshot correctly 1`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -30,7 +30,7 @@ exports[`Banner renders the UI snapshot correctly 1`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 2`] = `
+exports[`Banner > renders the UI snapshot correctly 2`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -60,7 +60,7 @@ exports[`Banner renders the UI snapshot correctly 2`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 3`] = `
+exports[`Banner > renders the UI snapshot correctly 3`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -90,7 +90,7 @@ exports[`Banner renders the UI snapshot correctly 3`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 4`] = `
+exports[`Banner > renders the UI snapshot correctly 4`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -120,7 +120,7 @@ exports[`Banner renders the UI snapshot correctly 4`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 5`] = `
+exports[`Banner > renders the UI snapshot correctly 5`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -150,7 +150,7 @@ exports[`Banner renders the UI snapshot correctly 5`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 6`] = `
+exports[`Banner > renders the UI snapshot correctly 6`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -180,7 +180,7 @@ exports[`Banner renders the UI snapshot correctly 6`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 7`] = `
+exports[`Banner > renders the UI snapshot correctly 7`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -204,7 +204,7 @@ exports[`Banner renders the UI snapshot correctly 7`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 8`] = `
+exports[`Banner > renders the UI snapshot correctly 8`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-banner"
@@ -246,7 +246,7 @@ exports[`Banner renders the UI snapshot correctly 8`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 9`] = `
+exports[`Banner > renders the UI snapshot correctly 9`] = `
 <aside
   className="css-16h1ce8"
   data-testid="ds-banner"
@@ -276,7 +276,7 @@ exports[`Banner renders the UI snapshot correctly 9`] = `
 </aside>
 `;
 
-exports[`Banner renders the UI snapshot correctly 10`] = `
+exports[`Banner > renders the UI snapshot correctly 10`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="props"

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`AudioPlay Snapshots Renders the errored AudioPlayer UI 1`] = `
+exports[`AudioPlay Snapshots > Renders the errored AudioPlayer UI 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -35,7 +35,7 @@ exports[`AudioPlay Snapshots Renders the errored AudioPlayer UI 1`] = `
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  1`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -87,7 +87,7 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  1`] = `
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  2`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -130,7 +130,7 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  2`] = `
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  3`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -165,7 +165,7 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  3`] = `
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  4`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"

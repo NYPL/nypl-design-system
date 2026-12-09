@@ -157,7 +157,7 @@ describe("AlphabetFilter", () => {
     expect(container.querySelector("nav")).toBe(ref.current);
   });
 
-  it("should update active letter when letter or show all button is clicked", async() => {
+  it("should update active letter when letter or show all button is clicked", async () => {
     const onClick = (letter: string) => (currentLetter = letter);
     let currentLetter = "c";
 

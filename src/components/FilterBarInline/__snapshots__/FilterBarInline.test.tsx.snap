@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`FilterBarInline renders the UI snapshots correctly 1`] = `
+exports[`FilterBarInline > renders the UI snapshots correctly 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-filterBarInline"
@@ -1452,7 +1452,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 1`] = `
 </div>
 `;
 
-exports[`FilterBarInline renders the UI snapshots correctly 2`] = `
+exports[`FilterBarInline > renders the UI snapshots correctly 2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-filterBarInline"
@@ -2918,7 +2918,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 2`] = `
 </div>
 `;
 
-exports[`FilterBarInline renders the UI snapshots correctly 3`] = `
+exports[`FilterBarInline > renders the UI snapshots correctly 3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-filterBarInline"
@@ -4384,7 +4384,7 @@ exports[`FilterBarInline renders the UI snapshots correctly 3`] = `
 </div>
 `;
 
-exports[`FilterBarInline renders the UI snapshots correctly 4`] = `
+exports[`FilterBarInline > renders the UI snapshots correctly 4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-filterBarInline"
