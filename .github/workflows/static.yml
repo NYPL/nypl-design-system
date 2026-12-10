@@ -5,14 +5,6 @@ on:
   # Runs on pushes targeting the default branch
   push:
     branches: [gh-pages]
-  # TEMPORARY: allows manually testing this workflow's action version bumps
-  # without triggering a real deploy. Remove before merging.
-  workflow_dispatch:
-    inputs:
-      dry_run:
-        description: "Dry run (skip the actual Pages deploy step)"
-        type: boolean
-        default: true
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
@@ -41,7 +33,6 @@ jobs:
           node-version: 22.x
       # Based on https://storybook.js.org/docs/sharing/publish-storybook#github-pages
       - uses: bitovi/github-actions-storybook-to-github-pages@v1.0.3
-        if: ${{ inputs.dry_run != true }}
         with:
           build_command: npm run prebuild:storybook && npm run build-storybook:v4
           path: "."

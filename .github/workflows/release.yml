@@ -5,14 +5,6 @@ name: Production Release
 on:
   push:
     branches: [release]
-  # TEMPORARY: allows manually testing this workflow's action version bumps
-  # without tagging, creating a release, or publishing to npm. Remove before merging.
-  workflow_dispatch:
-    inputs:
-      dry_run:
-        description: "Dry run (skip tagging/release and use npm publish --dry-run)"
-        type: boolean
-        default: true
 
 jobs:
   tag_and_release:
@@ -20,9 +12,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    # Skip entirely for manual dry-run testing since this job has irreversible
-    # side effects (pushes a git tag, creates a GitHub release).
-    if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != true }}
 
     steps:
       - uses: actions/checkout@v5
@@ -83,10 +72,4 @@ jobs:
         uses: bahmutov/npm-install@v1
 
       - name: Publish
-        run: |
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
-            echo "Dry run: validating publish without pushing to the npm registry"
-            npm publish --access public --provenance --dry-run
-          else
-            npm publish --access public --provenance
-          fi
+        run: npm publish --access public --provenance
