@@ -8,9 +8,11 @@ import userEvent from "@testing-library/user-event";
 import { axe } from "jest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
+import { composeStories } from "@storybook/react-vite";
 
 import Button from "./Button";
 import Icon from "../Icons/Icon";
+import * as ButtonStories from "./Button.stories";
 
 jest.mock("../../hooks/useSafeId", () => ({
   ...jest.requireActual("../../hooks/useSafeId"),
@@ -202,5 +204,50 @@ describe("Button Snapshot", () => {
     expect(noBrand).toMatchSnapshot();
     expect(withChakraProps).toMatchSnapshot();
     expect(withOtherProps).toMatchSnapshot();
+  });
+});
+
+describe("Button Stories as Tests", () => {
+  const { Patterns } = composeStories(ButtonStories);
+
+  it("passes accessibility check for Patterns story", async () => {
+    const { container } = render(<Patterns />);
+    expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("runs the Patterns story play function", async () => {
+    const { container } = render(<Patterns />);
+
+    // Run the play function which performs interactions
+    if (Patterns.play) {
+      await Patterns.play({
+        canvasElement: container as HTMLElement,
+      } as any);
+    }
+  });
+
+  it("renders two buttons in the Patterns story", () => {
+    render(<Patterns />);
+
+    const donateButton = screen.getByRole("button", {
+      name: /donate to this library/i,
+    });
+    const backToTopButton = screen.getByRole("button", {
+      name: /back to top/i,
+    });
+
+    expect(donateButton).toBeInTheDocument();
+    expect(backToTopButton).toBeInTheDocument();
+  });
+
+  it("renders back to top button with icon", () => {
+    render(<Patterns />);
+
+    const backToTopButton = screen.getByRole("button", {
+      name: /back to top/i,
+    });
+    const iconInButton = backToTopButton.querySelector("svg");
+
+    expect(iconInButton).toBeInTheDocument();
   });
 });
