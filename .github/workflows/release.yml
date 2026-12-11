@@ -14,7 +14,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
       # Extract the most recent CHANGELOG entry with heading
       # in ## X.X.X format (skips ## Prerelease heading) to
       # use as the release notes.
@@ -57,10 +57,10 @@ jobs:
       CI: true
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
 
       - name: Use Node.js 22
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v4.4.0
         with:
           node-version: 22
           registry-url: "https://registry.npmjs.org"
@@ -69,7 +69,7 @@ jobs:
         run: npm install -g npm@11
 
       - name: Cache and install node modules
-        uses: bahmutov/npm-install@v1
+        uses: bahmutov/npm-install@v1.12.1
 
       - name: Publish
         run: npm publish --access public --provenance
