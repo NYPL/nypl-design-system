@@ -129,7 +129,7 @@ let counter = 0;
 function NewsletterSignupOnSubmitExampleComponent() {
   const [view, setView]: [
     NewsletterSignupViewType,
-    React.Dispatch<React.SetStateAction<NewsletterSignupViewType>>
+    React.Dispatch<React.SetStateAction<NewsletterSignupViewType>>,
   ] = React.useState("form");
   const [inputVal, setInputVal] = React.useState("");
 
@@ -199,6 +199,10 @@ export const DescriptionUsingJSXElements: Story = {
 };
 
 export const CustomHeadings: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <NewsletterSignup

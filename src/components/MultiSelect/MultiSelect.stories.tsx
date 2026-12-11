@@ -2,7 +2,7 @@ import { HStack, Stack } from "@chakra-ui/react";
 import { action } from "storybook/actions";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { useEffect, useState } from "react";
-import { userEvent, within, expect } from "storybook/test";
+import { userEvent, waitFor, within, expect } from "storybook/test";
 
 import Heading from "../Heading/Heading";
 import MultiSelect, {
@@ -373,6 +373,12 @@ export const withControls: Story = {
     expect(checkboxes).not.toBeChecked;
     await userEvent.click(document.body);
     await expect(multiselect).toHaveAttribute("aria-expanded", "false");
+    // Wait for the list's close animation to finish. Otherwise the axe scan
+    // that runs after this can catch the labels mid-fade and report a false
+    // color-contrast violation.
+    await waitFor(() =>
+      expect(within(canvasElement).getByText(/Architecture/)).not.toBeVisible()
+    );
   },
 };
 

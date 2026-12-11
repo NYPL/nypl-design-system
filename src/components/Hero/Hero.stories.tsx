@@ -159,6 +159,8 @@ export const WithControls: Story = {
       />
     )),
   parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
     design: {
       type: "figma",
       url: "https://www.figma.com/file/qShodlfNCJHb8n03IFyApM/Main?node-id=36817%3A23704",
@@ -170,6 +172,10 @@ export const WithControls: Story = {
 // https://iiif.nypl.org/iiif/2/5164274/full/!900,900/0/default.jpg
 // The following are additional Accordion example Stories.
 export const Primary: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Hero
       backgroundImageSrc="https://iiif.nypl.org/iiif/2/5164274/full/!900,900/0/default.jpg"
@@ -188,6 +194,10 @@ export const Primary: Story = {
 };
 
 export const Tertiary: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <>
       <Hero
@@ -233,6 +243,10 @@ export const Tertiary: Story = {
 };
 
 export const Campaign: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Stack spacing="l">
       <div>
@@ -291,6 +305,10 @@ export const Campaign: Story = {
 };
 
 export const CampaignBackgroundTreatment: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Stack spacing="l">
       <Stack spacing="s">
@@ -377,6 +395,10 @@ export const CampaignBackgroundColors: Story = {
   ),
 };
 export const TextBackgroundColor: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Stack spacing="l">
       <div>

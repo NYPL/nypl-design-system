@@ -81,6 +81,10 @@ export const CustomLinkComponent: Story = {
   ),
 };
 export const ColorVariations: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <Box>

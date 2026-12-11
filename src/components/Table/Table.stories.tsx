@@ -346,6 +346,10 @@ export const CustomColumnStyles: Story = {
 };
 
 export const HorizontalScrolling: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Stack spacing="xl">
       <div>

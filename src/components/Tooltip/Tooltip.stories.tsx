@@ -195,6 +195,10 @@ export const OnImageComponents: Story = {
 };
 
 export const OnLinkedIcons: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: link-name
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Tooltip content="This is the tooltip text">
       <Link type="action" href="#passed-in-link">

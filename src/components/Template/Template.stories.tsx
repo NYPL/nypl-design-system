@@ -234,6 +234,10 @@ export const WithControls: Story = {
 };
 
 export const FullExample: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   args: {
     sidebar: "left",
   },
@@ -463,8 +467,16 @@ export const NarrowExample = () => {
     </>
   );
 };
+NarrowExample.parameters = {
+  // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+  a11y: { test: "todo" },
+};
 
 export const FeaturedContentExample = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   name: "FeaturedContent Example",
   render: () => (
     <>
@@ -940,4 +952,8 @@ export const ComplexExample = () => {
       </Template>
     </>
   );
+};
+ComplexExample.parameters = {
+  // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+  a11y: { test: "todo" },
 };

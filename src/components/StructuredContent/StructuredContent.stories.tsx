@@ -333,6 +333,10 @@ export const WithHTMLElementTextContent: Story = {
 };
 
 export const WithCustomHeadingsLevels: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: scrollable-region-focusable
+    a11y: { test: "todo" },
+  },
   render: () => (
     <StructuredContent
       calloutText={

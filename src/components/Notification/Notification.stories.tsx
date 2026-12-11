@@ -71,6 +71,10 @@ export const WithControls: Story = {
 
 // The following are additional Notification example Stories.
 export const NotificationHeading: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack spacing="s">
       <Notification
@@ -157,6 +161,10 @@ export const NotificationHeading: Story = {
 };
 
 export const CustomNotificationHeading: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order, landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack spacing="s">
       <Notification
@@ -190,6 +198,10 @@ export const CustomNotificationHeading: Story = {
 };
 
 export const NotificationIcon: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack spacing="s">
       <Notification

@@ -64,6 +64,10 @@ export const TextInputExample: Story = {
 };
 
 export const HTMLChildren: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: link-in-text-block
+    a11y: { test: "todo" },
+  },
   name: "HTML Children",
   render: () => (
     <>

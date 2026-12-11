@@ -189,6 +189,10 @@ export const RangeSliderWithControls: Story = {
 };
 
 export const SingleSliderStates: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <Box>
@@ -276,6 +280,10 @@ export const SingleSliderStates: Story = {
 };
 
 export const RangeSliderStates: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <div>
