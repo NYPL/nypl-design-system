@@ -15,17 +15,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2 # If you're using actions/checkout@v2 you must set persist-credentials to false in most cases for the deployment to work correctly.
+        uses: actions/checkout@v2.8.0
         with:
           persist-credentials: false
 
       - name: Use Node.js 22.x
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v4.4.0
         with:
           node-version: 22.x
 
       - name: Cache and install node modules
-        uses: bahmutov/npm-install@v1
+        uses: bahmutov/npm-install@v1.12.1
 
       - name: Build Storybook
         env:
