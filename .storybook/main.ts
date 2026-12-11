@@ -21,6 +21,7 @@ const config: StorybookConfig = {
       },
     },
     "@storybook/addon-jest",
+    "@storybook/addon-vitest",
   ],
 
   framework: {
@@ -76,7 +77,7 @@ const config: StorybookConfig = {
     },
   },
 
-  async viteFinal(config, { configType }) {
+  async viteFinal(config) {
     return mergeConfig(config, {
       // Customize the Vite config here:
       assetsInclude: ["/sb-preview/runtime.js"],
