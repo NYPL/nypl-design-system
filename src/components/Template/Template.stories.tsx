@@ -36,12 +36,6 @@ import { responsiveSpacing } from "../../theme/components/global";
 const meta: Meta<typeof Template> = {
   title: "Components/Page Layout/Template",
   component: Template,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: landmark-unique
-    a11y: { test: "todo" },
-  },
   argTypes: {
     variant: {
       control: { type: "select" },
@@ -240,6 +234,10 @@ export const WithControls: Story = {
 };
 
 export const FullExample: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   args: {
     sidebar: "left",
   },
@@ -469,8 +467,16 @@ export const NarrowExample = () => {
     </>
   );
 };
+NarrowExample.parameters = {
+  // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+  a11y: { test: "todo" },
+};
 
 export const FeaturedContentExample = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   name: "FeaturedContent Example",
   render: () => (
     <>
@@ -946,4 +952,8 @@ export const ComplexExample = () => {
       </Template>
     </>
   );
+};
+ComplexExample.parameters = {
+  // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+  a11y: { test: "todo" },
 };

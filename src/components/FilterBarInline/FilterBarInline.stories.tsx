@@ -68,12 +68,6 @@ shortMultiSelectItems.pop();
 const meta: Meta<typeof FilterBarInline> = {
   title: "Components/Form Elements/FilterBarInline",
   component: FilterBarInline,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: heading-order
-    a11y: { test: "todo" },
-  },
   argTypes: {
     heading: { control: false },
     layout: {
@@ -117,6 +111,10 @@ export const WithControls: Story = {
 
 // The following are additional FilterBar example Stories.
 export const FilterBarInlineHeading: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order
+    a11y: { test: "todo" },
+  },
   render: () => <FilterBarInlineHeadingStory />,
 };
 export const LayoutPatterns: Story = {

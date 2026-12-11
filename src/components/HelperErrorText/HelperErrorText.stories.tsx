@@ -8,12 +8,6 @@ import TextInput from "../TextInput/TextInput";
 const meta: Meta<typeof HelperErrorText> = {
   title: "Components/Content Display/HelperErrorText",
   component: HelperErrorText,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: link-in-text-block
-    a11y: { test: "todo" },
-  },
   argTypes: {
     text: { control: false },
     isInvalid: {
@@ -70,6 +64,10 @@ export const TextInputExample: Story = {
 };
 
 export const HTMLChildren: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: link-in-text-block
+    a11y: { test: "todo" },
+  },
   name: "HTML Children",
   render: () => (
     <>

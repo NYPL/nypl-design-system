@@ -10,12 +10,6 @@ import { VStack } from "@chakra-ui/react";
 const meta: Meta<typeof Notification> = {
   title: "Components/Feedback/Notification",
   component: Notification,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: landmark-unique, heading-order
-    a11y: { test: "todo" },
-  },
   argTypes: {
     dismissible: {
       table: { defaultValue: { summary: "false" } },
@@ -77,6 +71,10 @@ export const WithControls: Story = {
 
 // The following are additional Notification example Stories.
 export const NotificationHeading: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack spacing="s">
       <Notification
@@ -163,6 +161,10 @@ export const NotificationHeading: Story = {
 };
 
 export const CustomNotificationHeading: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order, landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack spacing="s">
       <Notification
@@ -196,6 +198,10 @@ export const CustomNotificationHeading: Story = {
 };
 
 export const NotificationIcon: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack spacing="s">
       <Notification

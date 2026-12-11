@@ -33,12 +33,6 @@ const breadcrumbsLongTextData = [
 const meta: Meta<typeof Breadcrumbs> = {
   title: "Components/Navigation/Breadcrumbs",
   component: Breadcrumbs,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: landmark-unique
-    a11y: { test: "todo" },
-  },
   argTypes: {
     breadcrumbsData: { control: false },
     customLinkComponent: { control: false },
@@ -87,6 +81,10 @@ export const CustomLinkComponent: Story = {
   ),
 };
 export const ColorVariations: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <Box>

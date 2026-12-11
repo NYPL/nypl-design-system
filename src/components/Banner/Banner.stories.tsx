@@ -20,12 +20,6 @@ import {
 const meta: Meta<typeof Banner> = {
   title: "Components/Feedback/Banner",
   component: Banner,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: landmark-unique, heading-order, link-in-text-block
-    a11y: { test: "todo" },
-  },
   argTypes: {
     backgroundColor: {
       control: { type: "select" },
@@ -96,6 +90,10 @@ export const WithControls: Story = {
 
 // The following are additional Banner example Stories.
 export const TypeVariants: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Table
       columnHeaders={["Variant", "Purpose"]}
@@ -213,6 +211,10 @@ export const TypeVariants: Story = {
 };
 
 export const BannerHeading: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: heading-order, landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack>
       <Banner
@@ -257,6 +259,10 @@ export const BannerHeading: Story = {
 };
 
 export const CustomBannerIcon: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack>
       <Banner
@@ -342,6 +348,10 @@ export const CustomBannerIcon: Story = {
   ),
 };
 export const HTMLContent: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: landmark-unique
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack>
       <Banner
@@ -419,6 +429,10 @@ export const Dismissible: Story = {
   ),
 };
 export const StringContentWithHTML: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: link-in-text-block
+    a11y: { test: "todo" },
+  },
   render: () => (
     <Banner
       content={

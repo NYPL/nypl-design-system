@@ -58,6 +58,6 @@ jobs:
         run: npx playwright install --with-deps chromium
       # Renders every story in headless Chromium, runs its `play` function,
       # and runs axe. Stories fail on a11y violations by default, except for
-      # components that opt out with `a11y: { test: "todo" }` (see preview.tsx).
+      # stories that opt out with `a11y: { test: "todo" }` (see preview.tsx).
       - name: Storybook tests
         run: npm run test:storybook

@@ -13,12 +13,6 @@ import { argsBooleanType } from "../../helpers/storybookUtils";
 const meta: Meta<typeof Slider> = {
   title: "Components/Form Elements/Slider",
   component: Slider,
-  parameters: {
-    // TODO: Fix these axe violations, then remove this opt-out so the
-    // stories fail on a11y violations like other components.
-    // Violations: color-contrast
-    a11y: { test: "todo" },
-  },
   argTypes: {
     defaultValue: {
       control: false,
@@ -195,6 +189,10 @@ export const RangeSliderWithControls: Story = {
 };
 
 export const SingleSliderStates: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <Box>
@@ -282,6 +280,10 @@ export const SingleSliderStates: Story = {
 };
 
 export const RangeSliderStates: Story = {
+  parameters: {
+    // TODO: Fix these axe violations, then remove this opt-out: color-contrast
+    a11y: { test: "todo" },
+  },
   render: () => (
     <VStack align="stretch" spacing="l">
       <div>
