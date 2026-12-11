@@ -1,5 +1,6 @@
 import { VStack } from "@chakra-ui/react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { userEvent, within, expect } from "storybook/test";
 
 import Button, { buttonVariantsArray } from "./Button";
 import ButtonGroup from "../ButtonGroup/ButtonGroup";
@@ -167,6 +168,26 @@ export const Patterns: Story = {
       </Button>
     </ButtonGroup>
   ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    const donateButton = canvas.getByRole("button", {
+      name: /donate to this library/i,
+    });
+    const backToTopButton = canvas.getByRole("button", {
+      name: /back to top/i,
+    });
+
+    // Verify buttons are rendered
+    expect(donateButton).toBeInTheDocument();
+    expect(backToTopButton).toBeInTheDocument();
+
+    // Interact with the donate button
+    await userEvent.click(donateButton);
+
+    // Interact with the back to top button
+    await userEvent.click(backToTopButton);
+  },
 };
 export const ButtonVariants: Story = {
   render: () => (
