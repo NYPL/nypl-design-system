@@ -32,3 +32,11 @@ class ResizeObserver {
 }
 
 window.ResizeObserver = ResizeObserver;
+
+// jsdom doesn't implement the APIs below and logs "Not implemented" errors.
+HTMLCanvasElement.prototype.getContext = vi.fn() as any;
+window.scrollTo = vi.fn() as any;
+document.addEventListener("submit", (e) => e.preventDefault());
+// jsdom doesn't support the pseudo-element argument, so ignore it.
+const originalGetComputedStyle = window.getComputedStyle.bind(window);
+window.getComputedStyle = (elt: Element) => originalGetComputedStyle(elt);
