@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`MultiSelect should render the UI snapshot correctly 1`] = `
+exports[`MultiSelect > should render the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-multiSelect"
@@ -690,7 +690,7 @@ exports[`MultiSelect should render the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`MultiSelect should render the UI snapshot correctly 2`] = `
+exports[`MultiSelect > should render the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-multiSelect"
@@ -1380,7 +1380,7 @@ exports[`MultiSelect should render the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`MultiSelect should render the UI snapshot correctly 3`] = `
+exports[`MultiSelect > should render the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-multiSelect"
@@ -2132,7 +2132,7 @@ exports[`MultiSelect should render the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`MultiSelect should render the UI snapshot correctly 4`] = `
+exports[`MultiSelect > should render the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-multiSelect"

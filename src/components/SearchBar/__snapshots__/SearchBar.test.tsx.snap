@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`SearchBar renders the UI snapshot correctly 1`] = `
+exports[`SearchBar > renders the UI snapshot correctly 1`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -95,7 +95,7 @@ exports[`SearchBar renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 2`] = `
+exports[`SearchBar > renders the UI snapshot correctly 2`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -298,7 +298,7 @@ exports[`SearchBar renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 3`] = `
+exports[`SearchBar > renders the UI snapshot correctly 3`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -503,7 +503,7 @@ exports[`SearchBar renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 4`] = `
+exports[`SearchBar > renders the UI snapshot correctly 4`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -592,7 +592,7 @@ exports[`SearchBar renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 5`] = `
+exports[`SearchBar > renders the UI snapshot correctly 5`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -687,7 +687,7 @@ exports[`SearchBar renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 6`] = `
+exports[`SearchBar > renders the UI snapshot correctly 6`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -790,7 +790,7 @@ exports[`SearchBar renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 7`] = `
+exports[`SearchBar > renders the UI snapshot correctly 7`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -880,7 +880,7 @@ exports[`SearchBar renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 8`] = `
+exports[`SearchBar > renders the UI snapshot correctly 8`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -971,7 +971,7 @@ exports[`SearchBar renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 9`] = `
+exports[`SearchBar > renders the UI snapshot correctly 9`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -1062,7 +1062,7 @@ exports[`SearchBar renders the UI snapshot correctly 9`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 10`] = `
+exports[`SearchBar > renders the UI snapshot correctly 10`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -1123,7 +1123,7 @@ exports[`SearchBar renders the UI snapshot correctly 10`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 11`] = `
+exports[`SearchBar > renders the UI snapshot correctly 11`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -1183,7 +1183,7 @@ exports[`SearchBar renders the UI snapshot correctly 11`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 12`] = `
+exports[`SearchBar > renders the UI snapshot correctly 12`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -1250,7 +1250,7 @@ exports[`SearchBar renders the UI snapshot correctly 12`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 13`] = `
+exports[`SearchBar > renders the UI snapshot correctly 13`] = `
 <div
   className="css-z7xmmg"
   data-testid="ds-searchBar"
@@ -1345,7 +1345,7 @@ exports[`SearchBar renders the UI snapshot correctly 13`] = `
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 14`] = `
+exports[`SearchBar > renders the UI snapshot correctly 14`] = `
 <div
   className="css-awgckc"
   data-testid="props"

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Checkbox renders the UI snapshot correctly 1`] = `
+exports[`Checkbox > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -71,7 +71,7 @@ exports[`Checkbox renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 2`] = `
+exports[`Checkbox > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -154,7 +154,7 @@ exports[`Checkbox renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 3`] = `
+exports[`Checkbox > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -259,7 +259,7 @@ exports[`Checkbox renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 4`] = `
+exports[`Checkbox > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -330,7 +330,7 @@ exports[`Checkbox renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 5`] = `
+exports[`Checkbox > renders the UI snapshot correctly 5`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -404,7 +404,7 @@ exports[`Checkbox renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 6`] = `
+exports[`Checkbox > renders the UI snapshot correctly 6`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -478,7 +478,7 @@ exports[`Checkbox renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 7`] = `
+exports[`Checkbox > renders the UI snapshot correctly 7`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-checkbox"
@@ -562,7 +562,7 @@ exports[`Checkbox renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 8`] = `
+exports[`Checkbox > renders the UI snapshot correctly 8`] = `
 <div
   className="css-2bbtg1"
   data-testid="ds-checkbox"
@@ -633,7 +633,7 @@ exports[`Checkbox renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 9`] = `
+exports[`Checkbox > renders the UI snapshot correctly 9`] = `
 <div
   className="css-1u8qly9"
   data-testid="testid"

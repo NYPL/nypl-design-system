@@ -1,4 +1,4 @@
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import { render, screen, waitFor } from "@testing-library/react";
 import renderer from "react-test-renderer";
 import userEvent from "@testing-library/user-event";
@@ -7,9 +7,9 @@ import MultiSelect from "../MultiSelect/MultiSelect";
 import MultiSelectGroup from "../MultiSelectGroup/MultiSelectGroup";
 import useMultiSelect from "../../hooks/useMultiSelect";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 const multiSelectItems = [
@@ -233,10 +233,7 @@ describe("FilterBarPopup", () => {
   });
   it("should clear the selectedItems when 'Clear all filters' button is clicked", async () => {
     render(
-      <FilterBarTestComponent
-        onClearFilters={jest.fn()}
-        id="filter-bar-test-2"
-      />
+      <FilterBarTestComponent onClearFilters={vi.fn()} id="filter-bar-test-2" />
     );
     // Open the modal
     await userEvent.click(
@@ -264,7 +261,7 @@ describe("FilterBarPopup", () => {
     ).toBe(0);
   });
   it("should call onSubmit function when 'Show results' button is clicked", async () => {
-    const mockonSubmit = jest.fn();
+    const mockonSubmit = vi.fn();
     const { rerender } = render(
       <FilterBarTestComponent onSubmit={mockonSubmit} id="filter-bar-test-4" />
     );

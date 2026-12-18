@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Checkbox renders the UI snapshot correctly 1`] = `
+exports[`Checkbox > renders the UI snapshot correctly 1`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -170,7 +170,7 @@ exports[`Checkbox renders the UI snapshot correctly 1`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 2`] = `
+exports[`Checkbox > renders the UI snapshot correctly 2`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -340,7 +340,7 @@ exports[`Checkbox renders the UI snapshot correctly 2`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 3`] = `
+exports[`Checkbox > renders the UI snapshot correctly 3`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -510,7 +510,7 @@ exports[`Checkbox renders the UI snapshot correctly 3`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 4`] = `
+exports[`Checkbox > renders the UI snapshot correctly 4`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -685,7 +685,7 @@ exports[`Checkbox renders the UI snapshot correctly 4`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 5`] = `
+exports[`Checkbox > renders the UI snapshot correctly 5`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -855,7 +855,7 @@ exports[`Checkbox renders the UI snapshot correctly 5`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 6`] = `
+exports[`Checkbox > renders the UI snapshot correctly 6`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -1025,7 +1025,7 @@ exports[`Checkbox renders the UI snapshot correctly 6`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 7`] = `
+exports[`Checkbox > renders the UI snapshot correctly 7`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -1198,7 +1198,7 @@ exports[`Checkbox renders the UI snapshot correctly 7`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 8`] = `
+exports[`Checkbox > renders the UI snapshot correctly 8`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -1374,7 +1374,7 @@ exports[`Checkbox renders the UI snapshot correctly 8`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 9`] = `
+exports[`Checkbox > renders the UI snapshot correctly 9`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -1550,7 +1550,7 @@ exports[`Checkbox renders the UI snapshot correctly 9`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 10`] = `
+exports[`Checkbox > renders the UI snapshot correctly 10`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="ds-checkboxGroup"
@@ -1744,7 +1744,7 @@ exports[`Checkbox renders the UI snapshot correctly 10`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 11`] = `
+exports[`Checkbox > renders the UI snapshot correctly 11`] = `
 <fieldset
   className="css-1ikiblw"
   data-testid="ds-checkboxGroup"
@@ -1914,7 +1914,7 @@ exports[`Checkbox renders the UI snapshot correctly 11`] = `
 </fieldset>
 `;
 
-exports[`Checkbox renders the UI snapshot correctly 12`] = `
+exports[`Checkbox > renders the UI snapshot correctly 12`] = `
 <fieldset
   className="css-11ksel3"
   data-testid="props"

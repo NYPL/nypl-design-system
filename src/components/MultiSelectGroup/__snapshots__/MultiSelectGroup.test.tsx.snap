@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 1`] = `
+exports[`MulitSelectGroup Accessibility > renders the UI snapshots correctly 1`] = `
 <fieldset
   className="css-sfxsg2"
   data-testid="ds-multiSelectGroup"
@@ -1422,7 +1422,7 @@ exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 1`] =
 </fieldset>
 `;
 
-exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 2`] = `
+exports[`MulitSelectGroup Accessibility > renders the UI snapshots correctly 2`] = `
 <fieldset
   className="css-sfxsg2"
   data-testid="ds-multiSelectGroup"
@@ -2844,7 +2844,7 @@ exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 2`] =
 </fieldset>
 `;
 
-exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 3`] = `
+exports[`MulitSelectGroup Accessibility > renders the UI snapshots correctly 3`] = `
 <fieldset
   className="css-sfxsg2"
   data-testid="ds-multiSelectGroup"
@@ -4266,7 +4266,7 @@ exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 3`] =
 </fieldset>
 `;
 
-exports[`MulitSelectGroup Accessibility renders the UI snapshots correctly 4`] = `
+exports[`MulitSelectGroup Accessibility > renders the UI snapshots correctly 4`] = `
 <fieldset
   className="css-sfxsg2"
   data-testid="ds-multiSelectGroup"

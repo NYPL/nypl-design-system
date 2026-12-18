@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Toggle Renders the UI snapshot correctly 1`] = `
+exports[`Toggle > Renders the UI snapshot correctly 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-toggle"
@@ -79,7 +79,7 @@ exports[`Toggle Renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 2`] = `
+exports[`Toggle > Renders the UI snapshot correctly 2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-toggle"
@@ -162,7 +162,7 @@ exports[`Toggle Renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 3`] = `
+exports[`Toggle > Renders the UI snapshot correctly 3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-toggle"
@@ -245,7 +245,7 @@ exports[`Toggle Renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 4`] = `
+exports[`Toggle > Renders the UI snapshot correctly 4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-toggle"
@@ -328,7 +328,7 @@ exports[`Toggle Renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 5`] = `
+exports[`Toggle > Renders the UI snapshot correctly 5`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-toggle"
@@ -411,7 +411,7 @@ exports[`Toggle Renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 6`] = `
+exports[`Toggle > Renders the UI snapshot correctly 6`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-toggle"
@@ -494,7 +494,7 @@ exports[`Toggle Renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 7`] = `
+exports[`Toggle > Renders the UI snapshot correctly 7`] = `
 <div
   className="css-7zjd3y"
   data-testid="ds-toggle"
@@ -573,7 +573,7 @@ exports[`Toggle Renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`Toggle Renders the UI snapshot correctly 8`] = `
+exports[`Toggle > Renders the UI snapshot correctly 8`] = `
 <div
   className="css-1u8qly9"
   data-testid="props"

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 1`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-componentWrapper"
@@ -44,7 +44,7 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 2`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-componentWrapper"
@@ -70,7 +70,7 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 3`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-componentWrapper"
@@ -126,7 +126,7 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 4`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 4`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-componentWrapper"
@@ -152,7 +152,7 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 5`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"

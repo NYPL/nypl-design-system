@@ -1,19 +1,19 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import FeedbackBox from "./FeedbackBox";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("FeedbackBox Accessibility", () => {
   it("passes axe accessibility when closed", async () => {
-    const onSubmit = jest.fn();
+    const onSubmit = vi.fn();
     const { container } = render(
       <FeedbackBox title="Help and Feedback" onSubmit={onSubmit} />
     );
@@ -21,7 +21,7 @@ describe("FeedbackBox Accessibility", () => {
   });
 
   it("passes axe accessibility when opened", async () => {
-    const onSubmit = jest.fn();
+    const onSubmit = vi.fn();
     const { container } = render(
       <FeedbackBox title="Help and Feedback" onSubmit={onSubmit} />
     );
@@ -36,7 +36,7 @@ describe("FeedbackBox Accessibility", () => {
 });
 
 describe("FeedbackBox", () => {
-  let onSubmit = jest.fn();
+  let onSubmit = vi.fn();
 
   it("should add an id to the component even if none is passed", () => {
     render(<FeedbackBox onSubmit={onSubmit} title="Help and feedback" />);

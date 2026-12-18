@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`SimpleGrid Renders the SimpleGrid UI snapshot correctly 1`] = `
+exports[`SimpleGrid > Renders the SimpleGrid UI snapshot correctly 1`] = `
 <div
   className="css-bjq6jk"
   data-testid="ds-simpleGrid"
@@ -8,7 +8,7 @@ exports[`SimpleGrid Renders the SimpleGrid UI snapshot correctly 1`] = `
 />
 `;
 
-exports[`SimpleGrid Renders the SimpleGrid UI snapshot correctly 2`] = `
+exports[`SimpleGrid > Renders the SimpleGrid UI snapshot correctly 2`] = `
 <div
   className="css-161u8yz"
   data-testid="ds-simpleGrid"
@@ -16,7 +16,7 @@ exports[`SimpleGrid Renders the SimpleGrid UI snapshot correctly 2`] = `
 />
 `;
 
-exports[`SimpleGrid Renders the SimpleGrid UI snapshot correctly 3`] = `
+exports[`SimpleGrid > Renders the SimpleGrid UI snapshot correctly 3`] = `
 <div
   className="css-bjq6jk"
   data-testid="props"

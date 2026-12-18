@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`HelperErrorText Renders the UI snapshot correctly 1`] = `
+exports[`HelperErrorText > Renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-isinvalid={false}
@@ -22,7 +22,7 @@ exports[`HelperErrorText Renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`HelperErrorText Renders the UI snapshot correctly 2`] = `
+exports[`HelperErrorText > Renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-isinvalid={true}
@@ -56,7 +56,7 @@ exports[`HelperErrorText Renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`HelperErrorText Renders the UI snapshot correctly 3`] = `
+exports[`HelperErrorText > Renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-isinvalid={true}
@@ -90,7 +90,7 @@ exports[`HelperErrorText Renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`HelperErrorText Renders the UI snapshot correctly 4`] = `
+exports[`HelperErrorText > Renders the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-isinvalid={true}
@@ -125,7 +125,7 @@ exports[`HelperErrorText Renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`HelperErrorText Renders the UI snapshot correctly 5`] = `
+exports[`HelperErrorText > Renders the UI snapshot correctly 5`] = `
 <div
   className="css-10g9ftz"
   data-isinvalid={false}
@@ -147,7 +147,7 @@ exports[`HelperErrorText Renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`HelperErrorText Renders the UI snapshot correctly 6`] = `
+exports[`HelperErrorText > Renders the UI snapshot correctly 6`] = `
 <div
   aria-atomic={true}
   aria-live="polite"

@@ -1,37 +1,38 @@
+import type { MockedFunction } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Toggle from "./Toggle";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Toggle Accessibility", () => {
   it("Passes axe accessibility test", async () => {
     const { container } = render(
-      <Toggle id="inputID" onChange={jest.fn()} labelText="Test Label" />
+      <Toggle id="inputID" onChange={vi.fn()} labelText="Test Label" />
     );
     expect(await axe(container)).toHaveNoViolations();
   });
 
   it("Passes axe accessibility test with no id", async () => {
     const { container } = render(
-      <Toggle id="inputID" onChange={jest.fn()} labelText="Test Label" />
+      <Toggle id="inputID" onChange={vi.fn()} labelText="Test Label" />
     );
     expect(await axe(container)).toHaveNoViolations();
   });
 });
 
 describe("Toggle", () => {
-  let changeHandler: jest.MockedFunction<() => void>;
+  let changeHandler: MockedFunction<() => void>;
 
   beforeEach(() => {
-    changeHandler = jest.fn();
+    changeHandler = vi.fn();
   });
 
   it("should add an id to the component even if none is passed", () => {
@@ -181,7 +182,7 @@ describe("Toggle", () => {
   it("passes a ref to the input element", () => {
     const ref = React.createRef<HTMLInputElement>();
     const { container } = render(
-      <Toggle id="ref" onChange={jest.fn()} labelText="Test Label" ref={ref} />
+      <Toggle id="ref" onChange={vi.fn()} labelText="Test Label" ref={ref} />
     );
 
     expect(container.querySelector("input")).toBe(ref.current);

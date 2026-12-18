@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`List Renders the UI snapshot correctly 1`] = `
+exports[`List > Renders the UI snapshot correctly 1`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-list"
@@ -21,7 +21,7 @@ exports[`List Renders the UI snapshot correctly 1`] = `
 </ul>
 `;
 
-exports[`List Renders the UI snapshot correctly 2`] = `
+exports[`List > Renders the UI snapshot correctly 2`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-list"
@@ -42,7 +42,7 @@ exports[`List Renders the UI snapshot correctly 2`] = `
 </ul>
 `;
 
-exports[`List Renders the UI snapshot correctly 3`] = `
+exports[`List > Renders the UI snapshot correctly 3`] = `
 <ol
   className="css-1xdhyk6"
   data-testid="ds-list"
@@ -63,7 +63,7 @@ exports[`List Renders the UI snapshot correctly 3`] = `
 </ol>
 `;
 
-exports[`List Renders the UI snapshot correctly 4`] = `
+exports[`List > Renders the UI snapshot correctly 4`] = `
 <ol
   className="css-1xdhyk6"
   data-testid="ds-list"
@@ -84,7 +84,7 @@ exports[`List Renders the UI snapshot correctly 4`] = `
 </ol>
 `;
 
-exports[`List Renders the UI snapshot correctly 5`] = `
+exports[`List > Renders the UI snapshot correctly 5`] = `
 <section
   className="css-1xdhyk6"
   data-testid="ds-list"
@@ -116,7 +116,7 @@ exports[`List Renders the UI snapshot correctly 5`] = `
 </section>
 `;
 
-exports[`List Renders the UI snapshot correctly 6`] = `
+exports[`List > Renders the UI snapshot correctly 6`] = `
 <section
   className="css-1xdhyk6"
   data-testid="ds-list"
@@ -148,7 +148,7 @@ exports[`List Renders the UI snapshot correctly 6`] = `
 </section>
 `;
 
-exports[`List Renders the UI snapshot correctly 7`] = `
+exports[`List > Renders the UI snapshot correctly 7`] = `
 <ul
   className="css-kle7zy"
   data-testid="ds-list"
@@ -169,7 +169,7 @@ exports[`List Renders the UI snapshot correctly 7`] = `
 </ul>
 `;
 
-exports[`List Renders the UI snapshot correctly 8`] = `
+exports[`List > Renders the UI snapshot correctly 8`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="other"
@@ -190,7 +190,7 @@ exports[`List Renders the UI snapshot correctly 8`] = `
 </ul>
 `;
 
-exports[`List Renders the UI snapshot correctly 9`] = `
+exports[`List > Renders the UI snapshot correctly 9`] = `
 <section
   className="css-kle7zy"
   data-testid="ds-list"
@@ -222,7 +222,7 @@ exports[`List Renders the UI snapshot correctly 9`] = `
 </section>
 `;
 
-exports[`List Renders the UI snapshot correctly 10`] = `
+exports[`List > Renders the UI snapshot correctly 10`] = `
 <section
   className="css-1xdhyk6"
   data-testid="other"

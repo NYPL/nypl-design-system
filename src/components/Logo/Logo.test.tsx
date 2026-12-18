@@ -1,6 +1,6 @@
 import * as React from "react";
 import { render } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import Logo from "./Logo";
@@ -19,7 +19,7 @@ describe("Logo", () => {
   });
 
   it("consoles a warning if both name and children are passed to Logo", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Logo name="nyplFullBlack">
         <svg viewBox="0 0 24 14" xmlns="http://www.w3.org/2000/svg">
@@ -37,7 +37,7 @@ describe("Logo", () => {
   });
 
   it("consoles a warning if both name and children are not passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Logo />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Logo: Pass a logo `name` prop or an SVG child to " +

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`ButtonGroup Snapshot renders the UI snapshot correctly 1`] = `
+exports[`ButtonGroup Snapshot > renders the UI snapshot correctly 1`] = `
 <div
   className="chakra-stack css-qz06pj"
   data-testid="ds-buttonGroup"
@@ -24,7 +24,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`ButtonGroup Snapshot renders the UI snapshot correctly 2`] = `
+exports[`ButtonGroup Snapshot > renders the UI snapshot correctly 2`] = `
 <div
   className="chakra-stack css-qz06pj"
   data-testid="ds-buttonGroup"
@@ -48,7 +48,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`ButtonGroup Snapshot renders the UI snapshot correctly 3`] = `
+exports[`ButtonGroup Snapshot > renders the UI snapshot correctly 3`] = `
 <div
   className="chakra-stack css-10w6vqp"
   data-testid="ds-buttonGroup"
@@ -72,7 +72,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`ButtonGroup Snapshot renders the UI snapshot correctly 4`] = `
+exports[`ButtonGroup Snapshot > renders the UI snapshot correctly 4`] = `
 <div
   className="chakra-stack css-u4q6xc"
   data-testid="ds-buttonGroup"
@@ -96,7 +96,7 @@ exports[`ButtonGroup Snapshot renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`ButtonGroup Snapshot renders the UI snapshot correctly 5`] = `
+exports[`ButtonGroup Snapshot > renders the UI snapshot correctly 5`] = `
 <div
   className="chakra-stack css-qz06pj"
   data-testid="testid"

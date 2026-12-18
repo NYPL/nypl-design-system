@@ -1,13 +1,13 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import MultiSelectGroup from "./MultiSelectGroup";
 import MultiSelect from "../MultiSelect/MultiSelect";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 const multiSelectItems = [
@@ -60,7 +60,7 @@ const defaultItemsVisible = 5;
 
 describe("MulitSelectGroup Accessibility", () => {
   it("passes axe accessibility with string labels ", async () => {
-    const handleChangeMock = jest.fn();
+    const handleChangeMock = vi.fn();
     const { container } = render(
       <MultiSelectGroup
         labelText="MultiSelectGroup example"
@@ -88,7 +88,7 @@ describe("MulitSelectGroup Accessibility", () => {
     expect(await axe(container)).toHaveNoViolations();
   });
   it("passes axe accessibility with the legend hidden", async () => {
-    const handleChangeMock = jest.fn();
+    const handleChangeMock = vi.fn();
     const { container } = render(
       <MultiSelectGroup
         id="MultiSelectGroup"
@@ -118,7 +118,7 @@ describe("MulitSelectGroup Accessibility", () => {
   });
 
   it("should add an id to the component even if none is passed", () => {
-    const handleChangeMock = jest.fn();
+    const handleChangeMock = vi.fn();
     render(
       <MultiSelectGroup
         labelText="MultiSelectGroup example"
@@ -150,7 +150,7 @@ describe("MulitSelectGroup Accessibility", () => {
   });
 
   it("<legend> element is available in the DOM when 'showLabel' prop is set to true or false", () => {
-    const handleChangeMock = jest.fn();
+    const handleChangeMock = vi.fn();
     const { container, rerender } = render(
       <MultiSelectGroup
         id="MultiSelectGroup"
@@ -213,7 +213,7 @@ describe("MulitSelectGroup Accessibility", () => {
   });
 
   it("renders the UI snapshots correctly", () => {
-    const handleChangeMock = jest.fn();
+    const handleChangeMock = vi.fn();
     const renderGroup = (
       props: Partial<React.ComponentProps<typeof MultiSelectGroup>> = {}
     ) =>

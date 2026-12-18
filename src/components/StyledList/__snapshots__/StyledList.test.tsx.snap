@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`StyledList Renders the UI snapshot correctly 1`] = `
+exports[`StyledList > Renders the UI snapshot correctly 1`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-styledList"
@@ -20,7 +20,7 @@ exports[`StyledList Renders the UI snapshot correctly 1`] = `
 </ul>
 `;
 
-exports[`StyledList Renders the UI snapshot correctly 2`] = `
+exports[`StyledList > Renders the UI snapshot correctly 2`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-styledList"
@@ -40,7 +40,7 @@ exports[`StyledList Renders the UI snapshot correctly 2`] = `
 </ul>
 `;
 
-exports[`StyledList Renders the UI snapshot correctly 3`] = `
+exports[`StyledList > Renders the UI snapshot correctly 3`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-styledList"
@@ -68,7 +68,7 @@ exports[`StyledList Renders the UI snapshot correctly 3`] = `
 </ul>
 `;
 
-exports[`StyledList Renders the UI snapshot correctly 4`] = `
+exports[`StyledList > Renders the UI snapshot correctly 4`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-styledList"
@@ -88,7 +88,7 @@ exports[`StyledList Renders the UI snapshot correctly 4`] = `
 </ul>
 `;
 
-exports[`StyledList Renders the UI snapshot correctly 5`] = `
+exports[`StyledList > Renders the UI snapshot correctly 5`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="ds-styledList"
@@ -108,7 +108,7 @@ exports[`StyledList Renders the UI snapshot correctly 5`] = `
 </ul>
 `;
 
-exports[`StyledList Renders the UI snapshot correctly 6`] = `
+exports[`StyledList > Renders the UI snapshot correctly 6`] = `
 <ul
   className="css-kle7zy"
   data-testid="ds-styledList"
@@ -129,7 +129,7 @@ exports[`StyledList Renders the UI snapshot correctly 6`] = `
 </ul>
 `;
 
-exports[`StyledList Renders the UI snapshot correctly 7`] = `
+exports[`StyledList > Renders the UI snapshot correctly 7`] = `
 <ul
   className="css-1xdhyk6"
   data-testid="other"
