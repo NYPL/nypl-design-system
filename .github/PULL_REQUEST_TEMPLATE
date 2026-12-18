@@ -37,6 +37,7 @@ Fixes JIRA ticket xxx
 
 - [ ] I have updated the Storybook documentation and changelog accordingly.
 - [ ] I have added relevant accessibility documentation for this pull request.
+- [ ] For components with interactive elements, I have added or updated Storybook interaction tests (`play` functions) that cover the interactions I changed.
 - [ ] All new and existing tests passed.
 
 ### Front End Review:
