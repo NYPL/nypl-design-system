@@ -557,9 +557,11 @@ export const colors = {
       },
     },
     text: {
-      default: "#000000",
-      onColor: "#FFFFFF",
-      pale: {
+      prominent: {
+        default: "#000000",
+        onColor: "#FFFFFF",
+      },
+      subtle: {
         default: "#000000",
         onColor: "#000000",
       },

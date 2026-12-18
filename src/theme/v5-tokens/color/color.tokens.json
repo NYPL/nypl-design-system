@@ -6053,23 +6053,25 @@
       }
     },
     "text": {
-      "default": {
-        "$type": "color",
-        "$value": "{text.heading.emphasis}",
-        "$extensions": {
-          "com.figma.variableId": "VariableID:755:3469",
-          "com.figma.scopes": ["TEXT_FILL"]
+      "prominent": {
+        "default": {
+          "$type": "color",
+          "$value": "{text.heading.emphasis}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:755:3469",
+            "com.figma.scopes": ["TEXT_FILL"]
+          }
+        },
+        "on-color": {
+          "$type": "color",
+          "$value": "{text.heading.inverse}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:755:3470",
+            "com.figma.scopes": ["TEXT_FILL"]
+          }
         }
       },
-      "on-color": {
-        "$type": "color",
-        "$value": "{text.heading.inverse}",
-        "$extensions": {
-          "com.figma.variableId": "VariableID:755:3470",
-          "com.figma.scopes": ["TEXT_FILL"]
-        }
-      },
-      "pale": {
+      "subtle": {
         "default": {
           "$type": "color",
           "$value": "{text.heading.emphasis}",
