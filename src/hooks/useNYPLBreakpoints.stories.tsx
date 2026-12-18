@@ -4,6 +4,9 @@ import List from "../components/List/List";
 import Text from "../components/Text/Text";
 import useNYPLBreakpoints from "./useNYPLBreakpoints";
 
+const meta = { component: useNYPLBreakpoints };
+export default meta;
+
 export const BreakPointsExample = () => {
   const {
     // Chakra syntax

@@ -1,3 +1,5 @@
+import storybook from "eslint-plugin-storybook";
+
 import js from "@eslint/js";
 import tseslint from "typescript-eslint";
 import reactHooks from "eslint-plugin-react-hooks";
@@ -84,5 +86,6 @@ export default tseslint.config(
       "no-redeclare": "error",
       "no-var": "error",
     },
-  }
+  },
+  storybook.configs["flat/recommended"]
 );
