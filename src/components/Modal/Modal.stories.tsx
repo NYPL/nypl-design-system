@@ -3,149 +3,14 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import Button from "../Button/Button";
 import ButtonGroup from "../ButtonGroup/ButtonGroup";
 import Heading from "../Heading/Heading";
-import Icon from "../Icons/Icon";
 import Link from "../Link/Link";
 import Text from "../Text/Text";
-import { BaseModalProps, ModalTrigger, useModal } from "./Modal";
+import { BaseModalProps, ModalTrigger, useModal, BaseModal } from "./Modal";
 
-const meta: Meta<typeof ModalTrigger> = {
+const meta: Meta<typeof BaseModal> = {
   title: "Components/Overlays & Switchers/Modal",
-  component: ModalTrigger,
+  component: BaseModal,
   argTypes: {
-    buttonText: { control: { type: "text" } },
-    modalProps: {
-      control: { type: "object" },
-      description:
-        "Props to update the internal `Modal` component. This contains the" +
-        "`bodyContent`, `closeButtonLabel`, `confirmButtonLabel`, `headingText`, `isOpen`," +
-        "`onClose`, or `onCancel` and `onConfirm`, and `variant` props",
-    },
-  },
-};
-
-export default meta;
-type Story = StoryObj<typeof ModalTrigger>;
-
-/**
- * Main Story for the Modal component. This must contains the `args`
- * and `parameters` properties in this object.
- */
-export const WithControls: Story = {
-  args: {
-    buttonText: "Open Modal",
-    modalProps: {
-      bodyContent:
-        "Modal body text. Et perspiciatis ad nulla vel autem sed. Ad sequi cupiditate veritatis voluptas itaque aspernatur illo nostrum sequi eius soluta consectetur dolorem. Odit eum est officiis et natus doloribus sed in id. Voluptatum sed repellendus delectus voluptas sit omnis aut eius laboriosam corrupti.",
-      closeButtonLabel: "Close Modal",
-      headingText: (
-        <Heading
-          level="h3"
-          display="flex"
-          alignItems="center"
-          gap="xs"
-          size="heading5"
-        >
-          <>
-            <Icon
-              color="ui.success.primary"
-              name="actionCheckCircleFilled"
-              size="large"
-            />
-            Modal Heading Text
-          </>
-        </Heading>
-      ),
-      onClose: () => {
-        console.log("custom close");
-      },
-      variant: "default",
-    },
-  },
-  render: (args) => <ModalTrigger {...args} />,
-  parameters: {
-    jest: ["Modal.test.tsx"],
-  },
-};
-
-const ModalStory = () => {
-  const { onClose, onOpen, Modal } = useModal();
-  const modalProps = {
-    bodyContent: (
-      <>
-        <Button id="custom-close" onClick={onClose}>
-          Go back
-        </Button>
-        <Text mb="s">This is the body content.</Text>
-        <Button id="custom-close2" onClick={onClose}>
-          This is a custom close button.
-        </Button>
-      </>
-    ),
-    closeButtonLabel: "Close Button",
-    headingText: "Modal Heading Text",
-    onClose: () => {
-      console.log("custom close");
-      onClose();
-    },
-    variant: "default",
-  };
-
-  return (
-    <>
-      <ButtonGroup mb="s">
-        <Button id="1" onClick={onOpen}>
-          Open Modal
-        </Button>
-        <Button variant="secondary" id="2" onClick={onOpen}>
-          I can open the modal, too
-        </Button>
-      </ButtonGroup>
-      <div onClick={onOpen}>
-        I'm just a div and shouldn't be used in production but this is just an
-        example
-      </div>
-      <Modal {...modalProps} />
-    </>
-  );
-};
-
-const ConfirmationModalStory = () => {
-  const { onClose, onOpen, Modal } = useModal();
-  const confirmationModalProps = {
-    bodyContent: <Text>This is the body content.</Text>,
-    closeButtonLabel: "Cancel Button",
-    confirmButtonLabel: "Confirm Button",
-    headingText: "useModal with Confirmation Variant",
-    onCancel: () => {
-      console.log("custom cancel");
-      onClose();
-    },
-    onConfirm: () => {
-      console.log("custom confirm");
-      onClose();
-    },
-    variant: "confirmation",
-  };
-
-  return (
-    <>
-      <ButtonGroup>
-        <Button id="1" onClick={onOpen}>
-          Open Confirmation Modal
-        </Button>
-        <Button variant="secondary" id="2" onClick={onOpen}>
-          I can open the modal, too
-        </Button>
-      </ButtonGroup>
-      <Modal {...confirmationModalProps} />
-    </>
-  );
-};
-
-// The following are additional Modal example Stories.
-export const useModalStory: Story = {
-  argTypes: {
-    buttonText: { table: { disable: true } },
     bodyContent: {
       control: { type: "text" },
       description: "The content to display in the modal body.",
@@ -160,9 +25,15 @@ export const useModalStory: Story = {
       description: "The label for the confirm button.",
     },
     headingText: {
-      control: { type: "text" },
+      control: "select",
+      options: ["none", "text", "custom Heading element"],
+      mapping: {
+        none: undefined,
+        text: "Modal heading",
+        "custom Heading element": <Heading level="h3">Custom Heading</Heading>,
+      },
       description:
-        "The text to display in the modal heading. Can be a string or JSX Element.",
+        "The text to display in the modal heading. By default this will render a `h2` element with size `heading4`. Can be a string or JSX Element.",
     },
     id: { control: false },
     isOpen: {
@@ -170,22 +41,53 @@ export const useModalStory: Story = {
       description: "Boolean to determine if the modal is open or closed.",
     },
     onClose: {
-      control: false,
+      control: "select",
+      options: ["none", "custom close"],
+      mapping: {
+        none: undefined,
+        "custom close": () => {
+          console.log("Custom close");
+        },
+      },
+      table: {
+        type: {
+          summary: "() => void",
+        },
+      },
       description:
-        "Function to call when the modal is closed. If omitted on the confirmation variant, the onCancel behavior will be used.",
+        "Function to call when the modal is closed. This function will be called on the 'X' button click and depending on the variant, may also be called on the footer close/cancel button. If omitted on the confirmation variant, the onCancel behavior will be used.",
     },
     onConfirm: {
-      control: false,
+      control: "select",
+      options: ["none", "custom confirm"],
+      mapping: {
+        none: undefined,
+        "custom confirm": () => {
+          console.log("Custom confirm");
+        },
+      },
       description:
         "Function to call when the modal action is confirmed. Do not pass this prop with the default variant.",
     },
     onCancel: {
-      control: false,
+      control: "select",
+      options: ["none", "custom cancel"],
+      mapping: {
+        none: undefined,
+        "custom cancel": () => {
+          console.log("Custom cancel");
+        },
+      },
+      table: {
+        type: {
+          summary: "() => void",
+        },
+      },
       description:
-        "Function to call when the modal action is canceled. Required for the confirmation variant, optional for the default variant. If omitted on the default variant, the onCancel behavior will be used.",
+        "Function to call when the modal footer close/cancel button is clicked. Required for the confirmation variant, optional for the default variant. If omitted on the default variant, the onClose behavior will be used.",
     },
-    modalProps: { table: { disable: true } },
     variant: {
+      control: { type: "radio" },
       options: ["default", "confirmation"],
       table: {
         defaultValue: { summary: "default" },
@@ -193,8 +95,242 @@ export const useModalStory: Story = {
       description: "Modal variants: default or confirmation.",
     },
   },
-  render: () => <ModalStory />,
-  name: "useModal Component",
+};
+
+export default meta;
+type Story = StoryObj<typeof BaseModal>;
+
+// Component for rendering the modal with controls via args.
+const ControlledModal = (args: BaseModalProps) => {
+  const {
+    bodyContent,
+    closeButtonLabel,
+    confirmButtonLabel,
+    headingText,
+    onClose: argsOnClose,
+    onCancel: argsOnCancel,
+    onConfirm: argsOnConfirm,
+    variant,
+  } = args;
+  const { onClose, onOpen, Modal } = useModal();
+  const modalProps = {
+    bodyContent: bodyContent || (
+      <>
+        <Button id="close-1" onClick={onClose}>
+          Go back
+        </Button>
+        <Text mb="s">This is the body content.</Text>
+        <Button id="close-2" onClick={onClose}>
+          This is a custom close button.
+        </Button>
+      </>
+    ),
+    closeButtonLabel: closeButtonLabel || undefined,
+    confirmButtonLabel: confirmButtonLabel || undefined,
+    headingText: headingText || "Modal Heading Text",
+    onClose: argsOnClose
+      ? () => {
+          argsOnClose?.();
+          onClose();
+        }
+      : undefined,
+    variant: variant || "default",
+    onCancel: argsOnCancel
+      ? () => {
+          argsOnCancel?.();
+          onClose();
+        }
+      : undefined,
+    onConfirm:
+      variant === "confirmation"
+        ? () => {
+            argsOnConfirm?.();
+            onClose();
+          }
+        : undefined,
+  };
+
+  return (
+    <>
+      <Button id="open-modal" onClick={onOpen}>
+        Open Modal
+      </Button>
+      <Modal {...modalProps} />
+    </>
+  );
+};
+
+/**
+ * Main Story for the Modal component. This must contain the `args`
+ * and `parameters` properties in this object.
+ */
+export const WithControls: Story = {
+  args: {
+    bodyContent:
+      "Modal body text. Et perspiciatis ad nulla vel autem sed. Ad sequi cupiditate veritatis voluptas itaque aspernatur illo nostrum sequi eius soluta consectetur dolorem. Odit eum est officiis et natus doloribus sed in id. Voluptatum sed repellendus delectus voluptas sit omnis aut eius laboriosam corrupti.",
+    closeButtonLabel: "Close Modal",
+    headingText: "Modal Heading",
+    onClose: () => {
+      console.log("custom close");
+    },
+    variant: "default",
+  },
+  render: (args) => <ControlledModal {...args} />,
+  parameters: {
+    jest: ["Modal.test.tsx"],
+  },
+};
+
+// Stories covering different ways to implement the Modal component.
+
+export const ModalTriggerDefault: Story = {
+  render: () => (
+    <ModalTrigger
+      buttonText="Open default modal"
+      id="modal-default"
+      modalProps={{
+        bodyContent: <Text>The action is happening</Text>,
+        closeButtonLabel: "Close action",
+        onClose: () => {
+          console.log("close");
+        },
+        headingText: "This is an action",
+        variant: "default",
+      }}
+    />
+  ),
+  name: "ModalTrigger Default",
+};
+
+const DefaultWithUseModalCustomOnCancel = () => {
+  const { onClose, onOpen, Modal } = useModal();
+  const modalProps = {
+    bodyContent: (
+      <>
+        <Text mb="s">This is the body content.</Text>
+        <Button id="custom-close" onClick={onClose}>
+          This is a custom close button.
+        </Button>
+      </>
+    ),
+    closeButtonLabel: "Close Button",
+    headingText: "Modal Heading Text",
+    onClose: () => {
+      console.log("custom close");
+      onClose();
+    },
+    onCancel: () => {
+      console.log("custom cancel");
+      onClose();
+    },
+    variant: "default",
+  };
+  return (
+    <>
+      <ButtonGroup>
+        <Button id="open-modal-1" onClick={onOpen}>
+          Open Modal
+        </Button>
+        <Button variant="secondary" id="open-modal-2" onClick={onOpen}>
+          I can open the modal, too
+        </Button>
+      </ButtonGroup>
+      <Modal {...modalProps} />
+    </>
+  );
+};
+export const UseModalDefaultWithCustomCancel: Story = {
+  render: () => <DefaultWithUseModalCustomOnCancel />,
+  name: "useModal Default with custom onCancel",
+};
+
+const modalTriggerConfirmationProps: BaseModalProps = {
+  bodyContent: <Text>The action is happening</Text>,
+  closeButtonLabel: "Cancel action",
+  confirmButtonLabel: "Confirm action",
+  onCancel: () => {
+    console.log("cancel");
+  },
+  onConfirm: () => {
+    console.log("confirm");
+  },
+  headingText: "This is an action",
+  variant: "confirmation",
+};
+export const ModalTriggerConfirmation: Story = {
+  render: () => (
+    <ModalTrigger
+      buttonText="Open confirmation modal"
+      id="modal-confirmation"
+      modalProps={modalTriggerConfirmationProps}
+    />
+  ),
+  name: "ModalTrigger Confirmation",
+};
+
+const ConfirmationWithUseModalCustomClose = () => {
+  const { onClose, onOpen, Modal } = useModal();
+  const confirmationModalProps = {
+    bodyContent: <Text>This is the body content.</Text>,
+    closeButtonLabel: "Cancel Button",
+    confirmButtonLabel: "Confirm Button",
+    headingText: "useModal with Confirmation Variant",
+    onCancel: () => {
+      console.log("custom cancel");
+      onClose();
+    },
+    onConfirm: () => {
+      console.log("custom confirm");
+      onClose();
+    },
+    onClose: () => {
+      console.log("custom close");
+      onClose();
+    },
+    variant: "confirmation",
+  };
+
+  return (
+    <>
+      <ButtonGroup>
+        <Button id="button-1" onClick={onOpen}>
+          Open Confirmation Modal
+        </Button>
+        <Button variant="secondary" id="button-2" onClick={onOpen}>
+          I can open the modal, too
+        </Button>
+      </ButtonGroup>
+      <Modal {...confirmationModalProps} />
+    </>
+  );
+};
+export const UseModalConfirmationWithCustomClose: Story = {
+  render: () => <ConfirmationWithUseModalCustomClose />,
+  name: "useModal Confirmation with custom onClose",
+};
+
+// The following are additional Modal example Stories.
+
+const defaultHeadingModalProps: BaseModalProps = {
+  bodyContent: (
+    <Text>
+      The heading of this modal is level "h2" and size "heading4", since the
+      heading passed is a string.
+    </Text>
+  ),
+  closeButtonLabel: "Close Button",
+  headingText: "Default Heading",
+  variant: "default",
+};
+
+export const DefaultHeading: Story = {
+  render: () => (
+    <ModalTrigger
+      buttonText="Button Text"
+      id="modal-default-heading"
+      modalProps={defaultHeadingModalProps}
+    />
+  ),
 };
 
 const scrollModalProps: BaseModalProps = {
@@ -274,84 +410,6 @@ const scrollModalProps: BaseModalProps = {
   closeButtonLabel: "Close Button",
   headingText: "Modal Heading Text",
 };
-
-const defaultHeadingModalProps: BaseModalProps = {
-  bodyContent: (
-    <Text>
-      The heading of this modal is level "h2" and size "heading4", since no
-      custom heading element has been passed in.
-    </Text>
-  ),
-  closeButtonLabel: "Close Button",
-  headingText: "Default Heading",
-  variant: "default",
-};
-
-const confirmationProps: BaseModalProps = {
-  bodyContent: <Text>The action is happening</Text>,
-  closeButtonLabel: "Cancel action",
-  confirmButtonLabel: "Confirm action",
-  onCancel: () => {
-    console.log("cancel");
-  },
-  onConfirm: () => {
-    console.log("confirm");
-  },
-  headingText: "This is an action",
-  variant: "confirmation",
-};
-
-export const ConfirmationVariant: Story = {
-  render: () => (
-    <ModalTrigger
-      buttonText="Open confirmation modal"
-      id="modal-confirmation"
-      modalProps={confirmationProps}
-    />
-  ),
-};
-
-export const ConfirmationUseModal: Story = {
-  render: () => <ConfirmationModalStory />,
-};
-
-const confirmationPropsWithCustomClose: BaseModalProps = {
-  bodyContent: <Text>The action is happening</Text>,
-  closeButtonLabel: "Cancel action",
-  confirmButtonLabel: "Confirm action",
-  onCancel: () => {
-    console.log("cancel");
-  },
-  onConfirm: () => {
-    console.log("confirm");
-  },
-  onClose: () => {
-    console.log("custom close");
-  },
-  headingText: "This is an action",
-  variant: "confirmation",
-};
-
-export const ConfirmationVariantWithCustomClose: Story = {
-  render: () => (
-    <ModalTrigger
-      buttonText="Open confirmation modal with custom close"
-      id="modal-confirmation-custom-close"
-      modalProps={confirmationPropsWithCustomClose}
-    />
-  ),
-};
-
-export const DefaultHeading: Story = {
-  render: () => (
-    <ModalTrigger
-      buttonText="Button Text"
-      id="modal-scrolling"
-      modalProps={defaultHeadingModalProps}
-    />
-  ),
-};
-
 export const ContentWindowScrolling: Story = {
   render: () => (
     <ModalTrigger

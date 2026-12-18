@@ -11,7 +11,7 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 export const changelogData: ChangelogData[] = [
   {
     date: "Prerelease",
-    version: "4.6.3",
+    version: "Prerelease",
     type: "Update",
     affects: ["Functionality"],
     notes: [
