@@ -20,7 +20,7 @@ import { ModalTrigger, useModal } from "./Modal";
   componentName="Modal"
   summary="Overlay used to display important information that requires user interaction"
   versionAdded="0.1.0"
-  versionLatest="3.6.2"
+  versionLatest="Prerelease"
 />
 
 <Canvas of={ModalStories.WithControls} />
@@ -28,13 +28,17 @@ import { ModalTrigger, useModal } from "./Modal";
 ## Table of contents
 
 - [Overview](#overview)
+- [Component props](#component-props)
 - [Accessibility](#accessibility)
 - [NYPL patterns](#nypl-patterns)
 - [Best practices](#best-practices)
-- [Using the Modal](#using-the-modal)
-  - [ModalTrigger](#modaltrigger)
-  - [useModal](#usemodal)
+- [Implementing the Modal](#implementing-the-modal)
+  - [ModalTrigger component](#modaltrigger-component)
+  - [useModal hook](#usemodal-hook)
+- [Default variant](#default-variant)
+  - [Default variant with custom onCancel](#default-variant-with-custom-oncancel-usemodal-example)
 - [Confirmation variant](#confirmation-variant)
+  - [Confirmation variant with custom onClose](#confirmation-variant-with-custom-onclose)
 - [Default heading text](#default-heading-text)
 - [Custom heading text](#custom-heading-text)
 - [Content window scrolling](#content-window-scrolling)
@@ -46,6 +50,12 @@ The `Modal` component is used to focus a user's attention on a piece of
 information or a specific task via a window that overlays the page content.
 When a modal is activated, user interactions with the page are blocked until a
 task is completed or canceled.
+
+## Component props
+
+This table displays the `Modal` props. See the implementation examples for `ModalTrigger` and `useModal` to understand how these props are used in practice.
+
+<ArgTypes of={ModalStories.WithControls} />
 
 ## Accessibility
 
@@ -75,7 +85,7 @@ Resources
 ## NYPL patterns
 
 The `Modal` component should only be used when a user action that has
-destructive, or irreversible consequences needs to be confirmed. Use modal
+destructive or irreversible consequences needs to be confirmed. Use modal
 dialogs for important warnings, as a way to prevent or correct critical errors
 (e.g. confirm a cancellation). For example, if a user is canceling a reservation
 or appointment, a modal can be used to confirm that the user intended to cancel
@@ -85,7 +95,7 @@ exit out of the modal and a button that will execute the selected action.
 When a modal is first activated, it can be very jarring for users, especially
 users with cognitive disabilities. Because of this, the `Modal` component should
 only be used when a user's direct action activates the modal. A modal should
-never appear out of no where without a user's explicit action to activate the
+never appear out of nowhere without a user's explicit action to activate the
 modal. For example, a modal should not open on its own three seconds after a
 page loads. Conversely, a modal may be activated when a user clicks a
 "Delete item" button.
@@ -135,11 +145,11 @@ has control over what happens next.
 
 Modal title: Confirm reservation cancellation
 
-Modal description: Your upcoming reservation will be cancelled.
+Modal description: Your upcoming reservation will be canceled.
 
 Action button: [Cancel] [Confirm]
 
-## Using the Modal
+## Implementing the Modal
 
 `ModalTrigger` is a component that contains both the "trigger", or the button
 that opens the modal, and the modal itself. When you use `ModalTrigger`, you
@@ -150,9 +160,13 @@ Or, you can call `useModal()`. `useModal()` returns the Modal component, the
 `onClose` function, and the `onOpen` function, giving you the responsibility to
 pass `onOpen` and `onClose` to your custom open and close functions.
 
-### ModalTrigger
+### ModalTrigger component
 
 <Description of={ModalTrigger} />
+
+#### ModalTrigger component props
+
+<ArgTypes of={ModalTrigger} />
 
 <Source
   code={`
@@ -192,11 +206,7 @@ import { ModalTrigger } from "@nypl/design-system-react-components";
 />
 `} language="jsx" />
 
-#### ModalTrigger component props
-
-<ArgTypes of={ModalStories.WithControls} />
-
-### useModal
+### useModal hook
 
 <Description of={useModal} />
 
@@ -205,18 +215,7 @@ handlers when calling the `useModal` function. The `onOpen` function handler is
 used to open the `Modal` React component. This function can be passed to any
 number of elements that use the `onClick` attribute. The `onClose` function can
 be used on any element that uses the `onClick` attribute.
-
-<Banner
-  content={
-    <>
-      <strong>NOTE:</strong> in this case, the <code>buttonText</code> prop is
-      not necessary since you have to create and render your own button.
-    </>
-  }
-  mt="s"
-  mb="s"
-  variant="informative"
-/>
+You may pass `Modal` props and any Chakra `Box` props to the `Modal` component.
 
 <Source
   code={`
@@ -228,9 +227,6 @@ export const ModalStory = (args) => {
     variant: "default",
     bodyContent: (
       <>
-        <Button id="custom-close" onClick={onClose}>
-          Go back
-        </Button>
         <p>This is the body content.</p>
         <Button id="custom-close2" onClick={onClose}>
           This is a custom close button.
@@ -241,6 +237,7 @@ export const ModalStory = (args) => {
     headingText: "Modal Heading Text",
     onClose: () => {
       console.log("custom close");
+      // Need to call the onClose function to actually close the modal.
       onClose();
     },
   };
@@ -254,10 +251,6 @@ export const ModalStory = (args) => {
           I can open the modal, too
         </Button>
       </ButtonGroup>
-      <div onClick={onOpen}>
-        I'm just a div and shouldn't be used in production but this is just an
-        example
-      </div>
       <Modal {...modalProps} />
     </>
   );
@@ -266,35 +259,95 @@ export const ModalStory = (args) => {
   language="jsx"
 />
 
-#### useModal component props
+## Default variant
 
-<Canvas of={ModalStories.useModalStory} />
-<Canvas of={ModalStories.ConfirmationUseModal} />
+The `default` variant renders one footer button in the bottom right corner of the modal, and a "X"
+close button in the top right corner.
+All available methods for closing the modal, including clicking the "X" close
+button, clicking anywhere outside the
+modal UI, using the `ESC` key or clicking the footer button are calling the `onClose` function.
+Depending on your implementation, you may want to provide a custom
+`onCancel` function to handle specific behavior of the footer button.
 
-<ArgTypes of={ModalStories.useModalStory} />
+### Default variant with custom onCancel (useModal example)
+
+<Source
+  code={`
+import { useModal } from "@nypl/design-system-react-components";
+
+export const ModalStory = (args) => {
+  const { onClose, onOpen, Modal } = useModal();
+  const modalProps = {
+    variant: "default",
+    bodyContent: (
+      <>
+        <p>This is the body content.</p>
+        <Button id="custom-close2" onClick={onClose}>
+          This is a custom close button.
+        </Button>
+      </>
+    ),
+    closeButtonLabel: "Close Button",
+    headingText: "Modal Heading Text",
+    onClose: () => {
+      console.log("custom close");
+      onClose();
+    },
+    onCancel: () => {
+      console.log("custom cancel");
+      onClose();
+    },
+  };
+  return (
+    <>
+      <ButtonGroup>
+        <Button id="1" onClick={onOpen}>
+          Open Modal
+        </Button>
+        <Button variant="secondary" id="2" onClick={onOpen}>
+          I can open the modal, too
+        </Button>
+      </ButtonGroup>
+      <Modal {...modalProps} />
+    </>
+  );
+};
+`}
+  language="jsx"
+/>
+
+See console for "Close"/"Cancel" messages from their respective
+buttons.
+
+<Canvas of={ModalStories.UseModalDefaultWithCustomCancel} />
 
 ## Confirmation variant
 
 The "confirmation" `Modal` variant is used when the modal can confirm or revoke
-the modal's content. Accordingly, there are two buttons in the footer instead
-of the one in the default modal. Each button has its own custom function
+the modal's content. Accordingly, there are two buttons in the footer.
+Each button has its own custom function
 (`onCancel`, `onConfirm`) that will close the modal.
 
-Additionally, the `onCancel` function will be called when using any of the
-other available methods for closing the modal, including clicking the "X" close
+Optionally, the `onClose` prop can be passed to handle the closing behavior when
+the modal is closed via the "X" close button, clicking outside the modal, or
+using the `ESC` key.
+
+If the `onClose` prop is not provided, the `onCancel` function will be called for all
+available methods for closing the modal, including clicking the "X" close
 button in the upper right corner of the modal, clicking anywhere outside the
-modal UI, or using the `ESC` button.
+modal UI, or using the `ESC` key.
 
 Notes:
 
 - The `onConfirm`, `onCancel`, and `confirmButtonLabel` props are required for
   this variant.
-- The `onClose` modal prop should NOT be passed.
-- When using the `ModalTrigger`, `onConfirm` and `onCancel` will call the
+- When using the `ModalTrigger`, `onConfirm` and `onCancel` and `onClose` will call the
   `onClose` from the `useModal` hook internally.
 - When using the `useModal` hook, as with the `onClose` prop, pass the `onClose`
   function from the hook to `onCancel` and `onConfirm`: for example,
   `onCancel: () => { onClose(); }`.
+
+### Confirmation variant example using ModalTrigger
 
 <Source
   code={`
@@ -341,7 +394,59 @@ Notes:
 
 See console for "Cancel"/"Confirm" messages from their respective buttons.
 
-<Canvas of={ModalStories.ConfirmationVariant} />
+<Canvas of={ModalStories.ModalTriggerConfirmation} />
+
+### Confirmation variant with custom onClose
+
+<Source
+  code={`
+import { useModal } from "@nypl/design-system-react-components";
+
+export const ModalStory = (args) => {
+  const { onClose, onOpen, Modal } = useModal();
+  const modalProps = {
+    variant: "confirmation",
+    bodyContent: (
+      <>
+        <p>This is the body content.</p>
+      </>
+    ),
+    closeButtonLabel: "Cancel Button",
+    headingText: "useModal with Confirmation Variant",
+    onClose: () => {
+      console.log("custom close");
+      onClose();
+    },
+    onCancel: () => {
+      console.log("custom cancel");
+      onClose();
+    },
+    onConfirm: () => {
+      console.log("custom confirm");
+      onClose();
+    }
+  };
+  return (
+    <>
+      <ButtonGroup>
+        <Button id="1" onClick={onOpen}>
+          Open Modal
+        </Button>
+        <Button variant="secondary" id="2" onClick={onOpen}>
+          I can open the modal, too
+        </Button>
+      </ButtonGroup>
+      <Modal {...modalProps} />
+    </>
+  );
+};
+`}
+  language="jsx"
+/>
+
+See console for "Close"/"Cancel"/"Confirm" messages from their respective buttons.
+
+<Canvas of={ModalStories.UseModalConfirmationWithCustomClose} />
 
 ## Default heading text
 

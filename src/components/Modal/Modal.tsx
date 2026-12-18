@@ -32,19 +32,20 @@ export interface ConfirmationModalProps {
   onCancel: () => void;
   /* Function to call when the modal action is confirmed. */
   onConfirm: () => void;
+  /* Function to call when the modal is closed. */
+  onClose?: () => void;
   /** The `Modal` variant to render. */
   variant: "confirmation";
   /** The label for the close button. This prop is used for the
    * "cancel" button in the confirmation variant. */
   closeButtonLabel?: string;
-  /* Function to call when the modal is closed. This prop is not 
-  used in the confirmation variant. */
-  onClose?: never;
 }
 
 export interface DefaultModalProps {
   /** The label for the close button. */
   closeButtonLabel?: string;
+  /* Function to call when the modal action is canceled. */
+  onCancel?: () => void;
   /* Function to call when the modal is closed. */
   onClose?: () => void;
   /** The `Modal` variant to render. */
@@ -52,9 +53,6 @@ export interface DefaultModalProps {
   /** The label for the confirm button. This prop is not used
    * in the default variant. */
   confirmButtonLabel?: never;
-  /* Function to call when the modal action is canceled. This prop 
-  is not used in the default variant. */
-  onCancel?: never;
   /* Function to call when the modal action is confirmed. This prop is not 
     used in the default variant. */
   onConfirm?: never;
@@ -104,12 +102,9 @@ export const BaseModal: ChakraComponent<
     headingSize: "heading4",
   });
 
-  if (
-    (!isDefaultVariant(variant) && onClose) ||
-    (isDefaultVariant(variant) && (onCancel || onConfirm))
-  ) {
+  if (isDefaultVariant(variant) && onConfirm) {
     console.warn(
-      "NYPL Reservoir Modal: A combination of `onClose`, `onConfirm`, `onCancel`, and `confirmButtonLabel` props have been passed, but they can not be used as they are currently configured. Either pass the `onClose` prop (with the default type) or pass the `onCancel`, `onConfirm`, and `confirmButtonLabel` props (with the confirmation type)."
+      'NYPL Reservoir Modal: Confirmation type props have been passed to the default type Modal. Either update the `variant` prop with "confirmation" or remove the `onConfirm`, and `confirmButtonLabel` props.'
     );
   }
 
@@ -132,7 +127,10 @@ export const BaseModal: ChakraComponent<
             <ModalBody>{bodyContent}</ModalBody>
             <ModalFooter>
               <ButtonGroup>
-                <Button id="modal-close-btn" onClick={onClose}>
+                <Button
+                  id="modal-close-btn"
+                  onClick={onCancel ? onCancel : onClose}
+                >
                   {closeButtonLabel}
                 </Button>
               </ButtonGroup>
@@ -144,7 +142,7 @@ export const BaseModal: ChakraComponent<
           data-testid="ds-modal"
           id={id}
           isOpen={isOpen}
-          onClose={onCancel}
+          onClose={onClose ? onClose : onCancel}
           scrollBehavior="inside"
           size={{ base: "full", md: "xl" }}
           {...rest}
@@ -215,6 +213,7 @@ export const ModalTrigger: ChakraComponent<
               variant={modalProps.variant}
               isOpen={isOpen}
               onClose={onCloseHandler}
+              {...(modalProps.onCancel && { onCancel: onCancelHandler })}
               closeButtonLabel={modalProps.closeButtonLabel}
               {...rest}
             />
@@ -226,6 +225,7 @@ export const ModalTrigger: ChakraComponent<
               confirmButtonLabel={modalProps.confirmButtonLabel}
               onConfirm={onConfirmHandler}
               onCancel={onCancelHandler}
+              {...(modalProps.onClose && { onClose: onCloseHandler })}
               id={modalProps.id}
               variant={modalProps.variant}
               isOpen={isOpen}
@@ -268,6 +268,7 @@ export function useModal(): any {
               variant={variant}
               isOpen={isOpen}
               onClose={onClose}
+              {...(onCancel && { onCancel })}
               closeButtonLabel={closeButtonLabel}
               {...rest}
             />
@@ -279,6 +280,7 @@ export function useModal(): any {
               confirmButtonLabel={confirmButtonLabel}
               onConfirm={onConfirm}
               onCancel={onCancel}
+              {...(onClose && { onClose })}
               id={id}
               variant={variant}
               isOpen={isOpen}

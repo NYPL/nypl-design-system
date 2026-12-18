@@ -8,6 +8,10 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+### Updates
+
+- Updates `Modal`, `ModalTrigger` and `useModal` to accept `onClose` and `onCancel` on both variants [ISW-6111](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6111)
+
 ## 4.6.3 (December 18, 2026)
 
 ### Updates
@@ -16,6 +20,8 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 - Updates Typescript to v5 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
 - Updates `typescript-eslint` packages [ISW-6347](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6347)
 - Updates Github action versions to those meant to run on Node.js 24 as Node.js 20 is deprecated [ISW-6381](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6381)
+
+> > > > > > > development
 
 ## 4.6.2 (December 7, 2026)
 
