@@ -2,5 +2,41 @@ version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
+
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+
+    # cooldown only applies to non-security updates
+    cooldown:
+      default-days: 7
+      semver-minor-days: 14
+      semver-patch-days: 7
+
+    allow:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-minor"
+          - "version-update:semver-patch"
+
+    open-pull-requests-limit: 5
+    groups:
+      storybook:
+        patterns:
+          - "storybook"
+          - "@storybook/*"
+
+      chakra:
+        patterns:
+          - "@chakra-ui/*"
+
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
+
+      vite:
+        patterns:
+          - "vite"
+          - "@vitejs/*"
