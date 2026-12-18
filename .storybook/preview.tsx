@@ -2,14 +2,12 @@
 import "../src/styles.scss";
 
 import { MDXProvider } from "@mdx-js/react";
-import { withTests } from "@storybook/addon-jest";
 import { DocsContainer } from "@storybook/addon-docs/blocks";
 import type { Preview } from "@storybook/react-vite";
 import React, { useEffect } from "react";
 
 import { DSProvider, List, Text, useColorMode } from "../src/index";
 import nyplTheme from "../src/theme";
-import results from "../.jest-test-results.json";
 
 // Custom viewport options
 const customViewports = {
@@ -72,16 +70,40 @@ const MyDocsContainer = (props) => (
 const parameters = {
   actions: { argTypesRegex: "^on[A-Z].*" },
   backgrounds: {
-    values: [
-      { name: "Light mode page background", value: "#FFFFFF" },
-      { name: "Light mode default background", value: "#F5F5F5" },
-      { name: "Light mode hover background", value: "#E9E9E9" },
-      { name: "Light mode active background", value: "#BDBDBD" },
-      { name: "Dark mode page background", value: "#191919" },
-      { name: "Dark mode default background", value: "#252525" },
-      { name: "Dark mode hover background", value: "#2E2E2E" },
-      { name: "Dark mode active background", value: "#424242" },
-    ],
+    options: {
+      lightModePageBackground: {
+        name: "Light mode page background",
+        value: "#FFFFFF",
+      },
+      lightModeDefaultBackground: {
+        name: "Light mode default background",
+        value: "#F5F5F5",
+      },
+      lightModeHoverBackground: {
+        name: "Light mode hover background",
+        value: "#E9E9E9",
+      },
+      lightModeActiveBackground: {
+        name: "Light mode active background",
+        value: "#BDBDBD",
+      },
+      darkModePageBackground: {
+        name: "Dark mode page background",
+        value: "#191919",
+      },
+      darkModeDefaultBackground: {
+        name: "Dark mode default background",
+        value: "#252525",
+      },
+      darkModeHoverBackground: {
+        name: "Dark mode hover background",
+        value: "#2E2E2E",
+      },
+      darkModeActiveBackground: {
+        name: "Dark mode active background",
+        value: "#424242",
+      },
+    },
   },
   // Load the Reservoir's Chakra-based theme.
   chakra: {
@@ -91,7 +113,7 @@ const parameters = {
   // Storybook's canvas addon bar.
   controls: { expanded: true },
   // Sets custom viewport options for testing under the Canvas view
-  viewport: { viewports: customViewports },
+  viewport: { options: customViewports },
   options: {
     storySort: {
       method: "alphabetical",
@@ -159,13 +181,11 @@ function ColorMode({ children, colorMode }: ColorModeProps) {
 
 /**
  * The main config object for Storybook. This wraps all components
- * in a `DSProvider` so they render appropriately, adds Jest test results
- * in the addon toolbar, and adds the light/dark mode switch in the
- * top toolbar.
+ * in a `DSProvider` so they render appropriately, and adds the
+ * light/dark mode switch in the top toolbar.
  */
 const preview: Preview = {
   decorators: [
-    withTests({ results }),
     (Story, context) => (
       <DSProvider>
         <ColorMode colorMode={context.globals.colorMode}>

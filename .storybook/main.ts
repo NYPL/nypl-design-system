@@ -20,7 +20,6 @@ const config: StorybookConfig = {
         },
       },
     },
-    "@storybook/addon-jest",
   ],
 
   framework: {
@@ -78,18 +77,11 @@ const config: StorybookConfig = {
     },
   },
 
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  async viteFinal(config, { configType }) {
+  async viteFinal(config, { configType: _configType }) {
     return mergeConfig(config, {
       // Customize the Vite config here:
       assetsInclude: ["/sb-preview/runtime.js"],
       sourceMap: true,
-      resolve: {
-        alias: {
-          // This is to get @storybook/addon-jest working:
-          path: "path-browserify",
-        },
-      },
     });
   },
 };
