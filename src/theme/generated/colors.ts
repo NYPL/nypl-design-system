@@ -370,28 +370,6 @@ export const colors = {
       hover: "#292929",
     },
   },
-  breadcrumbs: {
-    bg: {
-      default: "rgba(255, 255, 255, 0)",
-      generic: "#3C3C3C",
-      brand: "#75050E",
-      research: "#004D51",
-      pale: {
-        default: "rgba(255, 255, 255, 0)",
-        generic: "#CCCCCC",
-        brand: "#F56969",
-        research: "#69C5CB",
-      },
-    },
-    text: {
-      default: "#000000",
-      onColor: "#FFFFFF",
-      pale: {
-        default: "#000000",
-        onColor: "#000000",
-      },
-    },
-  },
   button: {
     solid: {
       primary: {
@@ -400,11 +378,13 @@ export const colors = {
         bg: {
           default: "#C60917",
           hover: "#75050E",
+          loading: "#75050E",
           disabled: "#CCCCCC",
         },
         border: {
           default: "#C60917",
           hover: "#75050E",
+          loading: "#75050E",
           disabled: "#CCCCCC",
         },
       },
@@ -414,11 +394,13 @@ export const colors = {
         bg: {
           default: "#666666",
           hover: "#474747",
+          loading: "#474747",
           disabled: "#CCCCCC",
         },
         border: {
           default: "#666666",
           hover: "#474747",
+          loading: "#474747",
           disabled: "#CCCCCC",
         },
       },
@@ -426,11 +408,13 @@ export const colors = {
         bg: {
           default: "#F6F6F6",
           hover: "#CCCCCC",
+          loading: "#CCCCCC",
           disabled: "#CCCCCC",
         },
         border: {
           default: "#F6F6F6",
           hover: "#CCCCCC",
+          loading: "#CCCCCC",
           disabled: "#CCCCCC",
         },
         icon: {
@@ -448,11 +432,13 @@ export const colors = {
         bg: {
           default: "#008000",
           hover: "#004C00",
+          loading: "#004C00",
           disabled: "#CCCCCC",
         },
         border: {
           default: "#008000",
           hover: "#004C00",
+          loading: "#004C00",
           disabled: "#CCCCCC",
         },
       },
@@ -462,21 +448,25 @@ export const colors = {
         bg: {
           default: "rgba(255, 255, 255, 0)",
           hover: "#C60917",
+          loading: "#C60917",
           disabled: "rgba(255, 255, 255, 0)",
         },
         border: {
           default: "#C60917",
           hover: "#C60917",
+          loading: "#C60917",
           disabled: "#CCCCCC",
         },
         icon: {
           default: "#C60917",
           hover: "#FFFFFF",
+          loading: "#FFFFFF",
           disabled: "#CCCCCC",
         },
         text: {
           default: "#C60917",
           hover: "#FFFFFF",
+          loading: "#FFFFFF",
           disabled: "#CCCCCC",
         },
       },
@@ -484,21 +474,25 @@ export const colors = {
         bg: {
           default: "rgba(255, 255, 255, 0)",
           hover: "#666666",
+          loading: "#666666",
           disabled: "rgba(255, 255, 255, 0)",
         },
         border: {
           default: "#949494",
           hover: "#666666",
+          loading: "#666666",
           disabled: "#CCCCCC",
         },
         icon: {
           default: "#474747",
           hover: "#FFFFFF",
+          loading: "#FFFFFF",
           disabled: "#CCCCCC",
         },
         text: {
           default: "#474747",
           hover: "#FFFFFF",
+          loading: "#FFFFFF",
           disabled: "#CCCCCC",
         },
       },
@@ -544,6 +538,32 @@ export const colors = {
           hover: "#474747",
           disabled: "#CCCCCC",
         },
+      },
+    },
+  },
+  breadcrumbs: {
+    bg: {
+      prominent: {
+        default: "rgba(255, 255, 255, 0)",
+        generic: "#3C3C3C",
+        brand: "#75050E",
+        research: "#004D51",
+      },
+      subtle: {
+        default: "rgba(255, 255, 255, 0)",
+        generic: "#CCCCCC",
+        brand: "#FF9D9D",
+        research: "#9DDEE3",
+      },
+    },
+    text: {
+      prominent: {
+        default: "#000000",
+        onColor: "#FFFFFF",
+      },
+      subtle: {
+        default: "#000000",
+        onColor: "#000000",
       },
     },
   },
@@ -624,7 +644,10 @@ export const colors = {
     },
   },
   descriptionList: {
-    border: "#666666",
+    border: {
+      row: "#CCCCCC",
+      top: "#666666",
+    },
   },
   filterbarInline: {
     border: "#949494",

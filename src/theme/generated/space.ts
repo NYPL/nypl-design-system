@@ -112,7 +112,7 @@ export const space = {
       paddingBottom: "5px",
       gap: "4px",
     },
-    default: {
+    md: {
       paddingX: "16px",
       paddingTop: "6px",
       paddingBottom: "8px",
