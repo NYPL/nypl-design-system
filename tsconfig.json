@@ -49,7 +49,7 @@
     "isolatedModules": true,
     // "noEmit": true,
     // "jsx": "react-jsx"
-    "types": ["node", "jest", "@testing-library/jest-dom"]
+    "types": ["node", "vitest/globals"]
   },
   "references": [{ "path": "./tsconfig.node.json" }]
 }

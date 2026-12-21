@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 import Heading from "../Heading/Heading";
@@ -162,7 +162,7 @@ describe("Hero", () => {
   });
 
   it("logs a warning if `imageProps.src` prop is passed but not `imageProps.alt`", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Hero
         backgroundImageSrc={getPlaceholderImage("smaller", 0)}
@@ -200,7 +200,7 @@ describe("Hero", () => {
   });
 
   it("renders Primary Hero with warnings in browser console", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const heading = (
       <Heading level="h1" id="hero-errors" text="Hero with Error Warnings" />
     );
@@ -225,7 +225,7 @@ describe("Hero", () => {
   });
 
   it("renders Tertiary Hero with warnings in browser console", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const heading = (
       <Heading level="h1" id="hero-errors" text="Hero with Error Warnings" />
     );
@@ -257,7 +257,7 @@ describe("Hero", () => {
   });
 
   it("renders Campaign Hero with warnings in browser console", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const heading = (
       <Heading level="h1" id="hero-errors" text="Hero with Error Warnings" />
     );
@@ -277,7 +277,7 @@ describe("Hero", () => {
   });
 
   it("logs a warning if `backdropBackgroundColor` prop is passed but the variant is not 'campaign'", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Hero
         backdropBackgroundColor="brand.primary"
@@ -294,7 +294,7 @@ describe("Hero", () => {
   });
 
   it("logs a warning if `isDarkBackgroundImage` prop is passed but the variant is not 'campaign'", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Hero
         variant="primary"
@@ -311,7 +311,7 @@ describe("Hero", () => {
   });
 
   it("logs a warning if `foregroundColor` and `isDarkText` props are both passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Hero
         foregroundColor="ui.black"
@@ -331,7 +331,7 @@ describe("Hero", () => {
   });
 
   it("logs a warning if `textColor` and `isDarkText` props are both passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Hero
         variant="campaign"
@@ -351,8 +351,8 @@ describe("Hero", () => {
   });
 
   it("logs a warning when the main image fails to load and the fallback image is rendered", () => {
-    const warn = jest.spyOn(console, "warn");
-    const onError = jest.fn();
+    const warn = vi.spyOn(console, "warn");
+    const onError = vi.fn();
 
     render(
       <Hero

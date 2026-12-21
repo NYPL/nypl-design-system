@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`SearchBar renders the UI snapshot correctly 1`] = `
+exports[`SearchBar > renders the UI snapshot correctly 1`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -13,7 +13,7 @@ exports[`SearchBar renders the UI snapshot correctly 1`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -45,7 +45,11 @@ exports[`SearchBar renders the UI snapshot correctly 1`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="basic-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -77,17 +81,21 @@ exports[`SearchBar renders the UI snapshot correctly 1`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Search for items in Animal Crossing New Horizons",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Search for items in Animal Crossing New Horizons",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 2`] = `
+exports[`SearchBar > renders the UI snapshot correctly 2`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -201,10 +209,14 @@ exports[`SearchBar renders the UI snapshot correctly 2`] = `
         data-isinvalid={false}
         data-testid="ds-helperErrorText"
         id="withSelect-select-helperErrorText"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -236,7 +248,11 @@ exports[`SearchBar renders the UI snapshot correctly 2`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="withSelect-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -268,17 +284,21 @@ exports[`SearchBar renders the UI snapshot correctly 2`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Search for items in Animal Crossing New Horizons",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Search for items in Animal Crossing New Horizons",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 3`] = `
+exports[`SearchBar > renders the UI snapshot correctly 3`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -394,10 +414,14 @@ exports[`SearchBar renders the UI snapshot correctly 3`] = `
         data-isinvalid={false}
         data-testid="ds-helperErrorText"
         id="withSelectAndPrependText-select-helperErrorText"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -429,7 +453,11 @@ exports[`SearchBar renders the UI snapshot correctly 3`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="withSelectAndPrependText-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -461,17 +489,21 @@ exports[`SearchBar renders the UI snapshot correctly 3`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Search for items in Animal Crossing New Horizons",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Search for items in Animal Crossing New Horizons",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 4`] = `
+exports[`SearchBar > renders the UI snapshot correctly 4`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -484,7 +516,7 @@ exports[`SearchBar renders the UI snapshot correctly 4`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -515,7 +547,11 @@ exports[`SearchBar renders the UI snapshot correctly 4`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="withoutHelperText-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -547,12 +583,16 @@ exports[`SearchBar renders the UI snapshot correctly 4`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 5`] = `
+exports[`SearchBar > renders the UI snapshot correctly 5`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -565,7 +605,7 @@ exports[`SearchBar renders the UI snapshot correctly 5`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -597,7 +637,11 @@ exports[`SearchBar renders the UI snapshot correctly 5`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="withClearButton-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -629,17 +673,21 @@ exports[`SearchBar renders the UI snapshot correctly 5`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Search for items in Animal Crossing New Horizons",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Search for items in Animal Crossing New Horizons",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 6`] = `
+exports[`SearchBar > renders the UI snapshot correctly 6`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -652,7 +700,7 @@ exports[`SearchBar renders the UI snapshot correctly 6`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -685,7 +733,23 @@ exports[`SearchBar renders the UI snapshot correctly 6`] = `
           data-isinvalid={true}
           data-testid="ds-helperErrorText"
           id="invalidState-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-98d3g4"
+          >
+            <svg
+              aria-hidden={true}
+              className="chakra-icon css-3u73el"
+              data-file-name="SvgErrorFilled"
+              focusable={false}
+              role="img"
+              title="errorFilled icon"
+            />
+          </div>
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -717,12 +781,16 @@ exports[`SearchBar renders the UI snapshot correctly 6`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 7`] = `
+exports[`SearchBar > renders the UI snapshot correctly 7`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -735,7 +803,7 @@ exports[`SearchBar renders the UI snapshot correctly 7`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -766,7 +834,11 @@ exports[`SearchBar renders the UI snapshot correctly 7`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="disabledState-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -799,12 +871,16 @@ exports[`SearchBar renders the UI snapshot correctly 7`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 8`] = `
+exports[`SearchBar > renders the UI snapshot correctly 8`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -817,7 +893,7 @@ exports[`SearchBar renders the UI snapshot correctly 8`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -849,7 +925,11 @@ exports[`SearchBar renders the UI snapshot correctly 8`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="requiredState-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -882,12 +962,16 @@ exports[`SearchBar renders the UI snapshot correctly 8`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 9`] = `
+exports[`SearchBar > renders the UI snapshot correctly 9`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
@@ -900,7 +984,7 @@ exports[`SearchBar renders the UI snapshot correctly 9`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -932,7 +1016,11 @@ exports[`SearchBar renders the UI snapshot correctly 9`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="noBrandButtonType-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -965,19 +1053,23 @@ exports[`SearchBar renders the UI snapshot correctly 9`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 10`] = `
+exports[`SearchBar > renders the UI snapshot correctly 10`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
   id="withHeading-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-1a45e1q"
     data-testid="ds-heading"
     id="withHeading-heading"
   >
@@ -990,7 +1082,7 @@ exports[`SearchBar renders the UI snapshot correctly 10`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -1022,19 +1114,23 @@ exports[`SearchBar renders the UI snapshot correctly 10`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 11`] = `
+exports[`SearchBar > renders the UI snapshot correctly 11`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
   id="withDescription-componentWrapper"
 >
   <p
-    className="chakra-text css-ap6r8h"
+    className="chakra-text css-1jamp0j"
     data-testid="ds-text"
   >
     A description
@@ -1046,7 +1142,7 @@ exports[`SearchBar renders the UI snapshot correctly 11`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -1078,26 +1174,30 @@ exports[`SearchBar renders the UI snapshot correctly 11`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 12`] = `
+exports[`SearchBar > renders the UI snapshot correctly 12`] = `
 <div
   className="css-awgckc"
   data-testid="ds-searchBar"
   id="withHeadingAndDescription-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-1a45e1q"
     data-testid="ds-heading"
     id="withHeadingAndDescription-heading"
   >
     A Heading
   </h2>
   <p
-    className="chakra-text css-ap6r8h"
+    className="chakra-text css-1jamp0j"
     data-testid="ds-text"
   >
     A description
@@ -1109,7 +1209,7 @@ exports[`SearchBar renders the UI snapshot correctly 12`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -1141,12 +1241,16 @@ exports[`SearchBar renders the UI snapshot correctly 12`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 13`] = `
+exports[`SearchBar > renders the UI snapshot correctly 13`] = `
 <div
   className="css-z7xmmg"
   data-testid="ds-searchBar"
@@ -1159,7 +1263,7 @@ exports[`SearchBar renders the UI snapshot correctly 13`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -1191,7 +1295,11 @@ exports[`SearchBar renders the UI snapshot correctly 13`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="chakra-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -1223,17 +1331,21 @@ exports[`SearchBar renders the UI snapshot correctly 13`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Search for items in Animal Crossing New Horizons",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Search for items in Animal Crossing New Horizons",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`SearchBar renders the UI snapshot correctly 14`] = `
+exports[`SearchBar > renders the UI snapshot correctly 14`] = `
 <div
   className="css-awgckc"
   data-testid="props"
@@ -1246,7 +1358,7 @@ exports[`SearchBar renders the UI snapshot correctly 14`] = `
     onSubmit={[MockFunction]}
   >
     <div
-      className="css-1ik4laa"
+      className="css-0"
     >
       <div
         className="ds-searchBar-textInput css-1u8qly9"
@@ -1278,7 +1390,11 @@ exports[`SearchBar renders the UI snapshot correctly 14`] = `
           data-isinvalid={false}
           data-testid="ds-helperErrorText"
           id="props-textInput-helperErrorText"
-        />
+        >
+          <div
+            className="css-0"
+          />
+        </div>
       </div>
       <button
         className="chakra-button ds-searchBar-button css-1xdhyk6"
@@ -1310,12 +1426,16 @@ exports[`SearchBar renders the UI snapshot correctly 14`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Search for items in Animal Crossing New Horizons",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Search for items in Animal Crossing New Horizons",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;

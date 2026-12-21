@@ -1,15 +1,15 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Accordion from "./Accordion";
 import Card, { CardContent, CardHeading } from "../Card/Card";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Accordion Accessibility", () => {
@@ -359,7 +359,7 @@ describe("Accordion", () => {
           aria-label="Tom Nook, an Animal Crossing character"
         />
       );
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       expect(warn).toHaveBeenCalledWith(
         "NYPL Reservoir Accordion: An aria-label value has been passed for the " +
           "overall component and as part of the accordionData prop. Both can not " +

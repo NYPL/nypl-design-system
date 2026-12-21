@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`StructuredContent renders the UI snapshot 1`] = `
+exports[`StructuredContent > renders the UI snapshot 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-structuredContent"
@@ -14,7 +14,7 @@ exports[`StructuredContent renders the UI snapshot 1`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withHTMLStringContent-callout"
   >
@@ -44,12 +44,16 @@ exports[`StructuredContent renders the UI snapshot 1`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image caption",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image caption",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
         <div
           aria-atomic={false}
@@ -60,12 +64,16 @@ exports[`StructuredContent renders the UI snapshot 1`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image credit",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image credit",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
       </figcaption>
     </figure>
@@ -81,7 +89,7 @@ exports[`StructuredContent renders the UI snapshot 1`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 2`] = `
+exports[`StructuredContent > renders the UI snapshot 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-structuredContent"
@@ -95,7 +103,7 @@ exports[`StructuredContent renders the UI snapshot 2`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withHTMLDOMContent-callout"
   >
@@ -125,12 +133,16 @@ exports[`StructuredContent renders the UI snapshot 2`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image caption",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image caption",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
         <div
           aria-atomic={false}
@@ -141,12 +153,16 @@ exports[`StructuredContent renders the UI snapshot 2`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image credit",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image credit",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
       </figcaption>
     </figure>
@@ -196,7 +212,7 @@ exports[`StructuredContent renders the UI snapshot 2`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 3`] = `
+exports[`StructuredContent > renders the UI snapshot 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-structuredContent"
@@ -210,7 +226,7 @@ exports[`StructuredContent renders the UI snapshot 3`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withoutAnImage-callout"
   >
@@ -227,7 +243,7 @@ exports[`StructuredContent renders the UI snapshot 3`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 4`] = `
+exports[`StructuredContent > renders the UI snapshot 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-structuredContent"
@@ -241,7 +257,7 @@ exports[`StructuredContent renders the UI snapshot 4`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withImageWithoutCaptionOrCredit-callout"
   >
@@ -268,14 +284,14 @@ exports[`StructuredContent renders the UI snapshot 4`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 5`] = `
+exports[`StructuredContent > renders the UI snapshot 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-structuredContent"
   id="withoutHeading"
 >
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withoutHeading-callout"
   >
@@ -305,12 +321,16 @@ exports[`StructuredContent renders the UI snapshot 5`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image caption",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image caption",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
         <div
           aria-atomic={false}
@@ -321,12 +341,16 @@ exports[`StructuredContent renders the UI snapshot 5`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image credit",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image credit",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
       </figcaption>
     </figure>
@@ -342,7 +366,7 @@ exports[`StructuredContent renders the UI snapshot 5`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 6`] = `
+exports[`StructuredContent > renders the UI snapshot 6`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-structuredContent"
@@ -366,7 +390,7 @@ exports[`StructuredContent renders the UI snapshot 6`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 7`] = `
+exports[`StructuredContent > renders the UI snapshot 7`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-structuredContent"
@@ -380,7 +404,7 @@ exports[`StructuredContent renders the UI snapshot 7`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withChakraProps-callout"
   >
@@ -410,12 +434,16 @@ exports[`StructuredContent renders the UI snapshot 7`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image caption",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image caption",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
         <div
           aria-atomic={false}
@@ -426,12 +454,16 @@ exports[`StructuredContent renders the UI snapshot 7`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image credit",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image credit",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
       </figcaption>
     </figure>
@@ -447,7 +479,7 @@ exports[`StructuredContent renders the UI snapshot 7`] = `
 </div>
 `;
 
-exports[`StructuredContent renders the UI snapshot 8`] = `
+exports[`StructuredContent > renders the UI snapshot 8`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"
@@ -461,7 +493,7 @@ exports[`StructuredContent renders the UI snapshot 8`] = `
     Heading text
   </h2>
   <h3
-    className="chakra-heading css-1ays41z"
+    className="chakra-heading css-1jqaafs"
     data-testid="ds-heading"
     id="withOtherProps-callout"
   >
@@ -491,12 +523,16 @@ exports[`StructuredContent renders the UI snapshot 8`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image caption",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image caption",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
         <div
           aria-atomic={false}
@@ -507,12 +543,16 @@ exports[`StructuredContent renders the UI snapshot 8`] = `
         >
           <div
             className="css-0"
-            dangerouslySetInnerHTML={
-              {
-                "__html": "Image credit",
+          >
+            <div
+              className="css-0"
+              dangerouslySetInnerHTML={
+                {
+                  "__html": "Image credit",
+                }
               }
-            }
-          />
+            />
+          </div>
         </div>
       </figcaption>
     </figure>

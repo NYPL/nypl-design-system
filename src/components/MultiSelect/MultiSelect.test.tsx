@@ -1,4 +1,4 @@
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import { act, render, screen, waitFor } from "@testing-library/react";
 import renderer from "react-test-renderer";
 import userEvent from "@testing-library/user-event";
@@ -7,16 +7,16 @@ import MultiSelect from "./MultiSelect";
 import useMultiSelect from "../../hooks/useMultiSelect";
 import withLazyLoadItems from "./MultiSelectWithLazyLoadItems";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 let intersectionCallback: IntersectionObserverCallback | null = null;
 
-const observeMock = jest.fn();
-const disconnectMock = jest.fn();
-const unobserveMock = jest.fn();
+const observeMock = vi.fn();
+const disconnectMock = vi.fn();
+const unobserveMock = vi.fn();
 
 beforeEach(() => {
   intersectionCallback = null;
@@ -24,7 +24,10 @@ beforeEach(() => {
   disconnectMock.mockClear();
   unobserveMock.mockClear();
 
-  window.IntersectionObserver = jest.fn().mockImplementation((callback) => {
+  // A `function` (not an arrow function) is required because the component
+  // calls `new IntersectionObserver(...)` and Vitest constructs the mock
+  // implementation with `new`.
+  window.IntersectionObserver = vi.fn().mockImplementation(function (callback) {
     intersectionCallback = callback;
     return {
       observe: observeMock,
@@ -576,8 +579,8 @@ describe("MultiSelect", () => {
   });
 
   it("should call onChange when an item without child items or a child item is selected/unselected", async () => {
-    const onChangeMock = jest.fn();
-    const onMixedStateChangeMock = jest.fn();
+    const onChangeMock = vi.fn();
+    const onMixedStateChangeMock = vi.fn();
 
     render(
       <MultiSelect
@@ -630,8 +633,8 @@ describe("MultiSelect", () => {
   });
 
   it("should call onMixedStateChange when a parent item is selected/unselected", async () => {
-    const onChangeMock = jest.fn();
-    const onMixedStateChangeMock = jest.fn();
+    const onChangeMock = vi.fn();
+    const onMixedStateChangeMock = vi.fn();
     const { rerender } = render(
       <MultiSelect
         id="multiselect-test-id"

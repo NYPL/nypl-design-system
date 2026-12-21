@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 1`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -38,12 +38,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 1`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 2`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -86,12 +90,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 2`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 3`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -134,12 +142,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 3`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 4`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -178,12 +190,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 4`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 5`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 5`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -216,12 +232,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 5`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 6`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 6`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -265,17 +285,21 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 6`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Custom helper text",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Custom helper text",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 7`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 7`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -319,18 +343,34 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 7`] = `
     id="myTextInput-helperErrorText"
   >
     <div
+      className="css-98d3g4"
+    >
+      <svg
+        aria-hidden={true}
+        className="chakra-icon css-3u73el"
+        data-file-name="SvgErrorFilled"
+        focusable={false}
+        role="img"
+        title="errorFilled icon"
+      />
+    </div>
+    <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "There is an error related to this field.",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "There is an error related to this field.",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 8`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 8`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -373,12 +413,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 8`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 9`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 9`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -417,12 +461,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 9`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 10`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 10`] = `
 <div
   className="css-1y4kn3e"
   data-testid="ds-textInput"
@@ -461,12 +509,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 10`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 11`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 11`] = `
 <div
   className="css-1u8qly9"
   data-testid="props"
@@ -505,12 +557,16 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 11`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`UI Snapshots renders the text input UI snapshot correctly 12`] = `
+exports[`UI Snapshots > renders the text input UI snapshot correctly 12`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-textInput"
@@ -549,7 +605,11 @@ exports[`UI Snapshots renders the text input UI snapshot correctly 12`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;

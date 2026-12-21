@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Icon renders the UI snapshot correctly 1`] = `
+exports[`Icon > renders the UI snapshot correctly 1`] = `
 <svg
   aria-hidden={true}
   className="chakra-icon css-1vgifmd"
@@ -12,7 +12,7 @@ exports[`Icon renders the UI snapshot correctly 1`] = `
 />
 `;
 
-exports[`Icon renders the UI snapshot correctly 2`] = `
+exports[`Icon > renders the UI snapshot correctly 2`] = `
 <div
   className="css-0"
 >
@@ -34,7 +34,7 @@ exports[`Icon renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`Icon renders the UI snapshot correctly 3`] = `
+exports[`Icon > renders the UI snapshot correctly 3`] = `
 <svg
   aria-hidden={true}
   className="chakra-icon css-1i69hru"
@@ -46,7 +46,7 @@ exports[`Icon renders the UI snapshot correctly 3`] = `
 />
 `;
 
-exports[`Icon renders the UI snapshot correctly 4`] = `
+exports[`Icon > renders the UI snapshot correctly 4`] = `
 <svg
   aria-hidden={true}
   className="chakra-icon css-1vgifmd"

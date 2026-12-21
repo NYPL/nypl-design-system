@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Link renders the UI snapshot correctly 1`] = `
+exports[`Link > renders the UI snapshot correctly 1`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -13,7 +13,7 @@ exports[`Link renders the UI snapshot correctly 1`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 2`] = `
+exports[`Link > renders the UI snapshot correctly 2`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -35,7 +35,7 @@ exports[`Link renders the UI snapshot correctly 2`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 3`] = `
+exports[`Link > renders the UI snapshot correctly 3`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -57,7 +57,7 @@ exports[`Link renders the UI snapshot correctly 3`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 4`] = `
+exports[`Link > renders the UI snapshot correctly 4`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -84,7 +84,7 @@ exports[`Link renders the UI snapshot correctly 4`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 5`] = `
+exports[`Link > renders the UI snapshot correctly 5`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -106,7 +106,7 @@ exports[`Link renders the UI snapshot correctly 5`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 6`] = `
+exports[`Link > renders the UI snapshot correctly 6`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -119,7 +119,7 @@ exports[`Link renders the UI snapshot correctly 6`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 7`] = `
+exports[`Link > renders the UI snapshot correctly 7`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -132,7 +132,7 @@ exports[`Link renders the UI snapshot correctly 7`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 8`] = `
+exports[`Link > renders the UI snapshot correctly 8`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -145,7 +145,7 @@ exports[`Link renders the UI snapshot correctly 8`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 9`] = `
+exports[`Link > renders the UI snapshot correctly 9`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -158,7 +158,7 @@ exports[`Link renders the UI snapshot correctly 9`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 10`] = `
+exports[`Link > renders the UI snapshot correctly 10`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -171,7 +171,7 @@ exports[`Link renders the UI snapshot correctly 10`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 11`] = `
+exports[`Link > renders the UI snapshot correctly 11`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -184,7 +184,7 @@ exports[`Link renders the UI snapshot correctly 11`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 12`] = `
+exports[`Link > renders the UI snapshot correctly 12`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -206,7 +206,7 @@ exports[`Link renders the UI snapshot correctly 12`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 13`] = `
+exports[`Link > renders the UI snapshot correctly 13`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -222,7 +222,7 @@ exports[`Link renders the UI snapshot correctly 13`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 14`] = `
+exports[`Link > renders the UI snapshot correctly 14`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="ds-link"
@@ -247,7 +247,7 @@ exports[`Link renders the UI snapshot correctly 14`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 15`] = `
+exports[`Link > renders the UI snapshot correctly 15`] = `
 <a
   className="chakra-link css-16h1ce8"
   data-testid="ds-link"
@@ -260,7 +260,7 @@ exports[`Link renders the UI snapshot correctly 15`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 16`] = `
+exports[`Link > renders the UI snapshot correctly 16`] = `
 <a
   className="chakra-link css-1vpf20i"
   data-testid="props"
@@ -273,7 +273,7 @@ exports[`Link renders the UI snapshot correctly 16`] = `
 </a>
 `;
 
-exports[`Link renders the UI snapshot correctly 17`] = `
+exports[`Link > renders the UI snapshot correctly 17`] = `
 <a
   className="chakra-link css-1xdhyk6"
   data-testid="props"

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`VideoPlayer renders the UI snapshot correctly 1`] = `
+exports[`VideoPlayer > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-videoPlayer"
@@ -31,7 +31,11 @@ exports[`VideoPlayer renders the UI snapshot correctly 1`] = `
     >
       <div
         className="css-0"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
   </div>
   <noscript>
@@ -52,7 +56,7 @@ exports[`VideoPlayer renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`VideoPlayer renders the UI snapshot correctly 2`] = `
+exports[`VideoPlayer > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-videoPlayer"
@@ -64,14 +68,14 @@ exports[`VideoPlayer renders the UI snapshot correctly 2`] = `
     id="video-player-with-text-componentWrapper"
   >
     <h2
-      className="chakra-heading css-1uhtpq1"
+      className="chakra-heading css-1a45e1q"
       data-testid="ds-heading"
       id="video-player-with-text-heading"
     >
       VideoPlayer Heading
     </h2>
     <p
-      className="chakra-text css-ap6r8h"
+      className="chakra-text css-1jamp0j"
       data-testid="ds-text"
     >
       VideoPlayer description
@@ -96,12 +100,16 @@ exports[`VideoPlayer renders the UI snapshot correctly 2`] = `
     >
       <div
         className="css-0"
-        dangerouslySetInnerHTML={
-          {
-            "__html": "VideoPlayer helper test.",
+      >
+        <div
+          className="css-0"
+          dangerouslySetInnerHTML={
+            {
+              "__html": "VideoPlayer helper test.",
+            }
           }
-        }
-      />
+        />
+      </div>
     </div>
   </div>
   <noscript>
@@ -122,7 +130,7 @@ exports[`VideoPlayer renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`VideoPlayer renders the UI snapshot correctly 3`] = `
+exports[`VideoPlayer > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-videoPlayer"
@@ -134,14 +142,14 @@ exports[`VideoPlayer renders the UI snapshot correctly 3`] = `
     id="video-player-with-text-componentWrapper"
   >
     <h2
-      className="chakra-heading css-1uhtpq1"
+      className="chakra-heading css-1a45e1q"
       data-testid="ds-heading"
       id="video-player-with-text-heading"
     >
       VideoPlayer Heading
     </h2>
     <p
-      className="chakra-text css-ap6r8h"
+      className="chakra-text css-1jamp0j"
       data-testid="ds-text"
     >
       VideoPlayer description
@@ -165,12 +173,16 @@ exports[`VideoPlayer renders the UI snapshot correctly 3`] = `
     >
       <div
         className="css-0"
-        dangerouslySetInnerHTML={
-          {
-            "__html": "VideoPlayer helper test.",
+      >
+        <div
+          className="css-0"
+          dangerouslySetInnerHTML={
+            {
+              "__html": "VideoPlayer helper test.",
+            }
           }
-        }
-      />
+        />
+      </div>
     </div>
   </div>
   <noscript>
@@ -191,7 +203,7 @@ exports[`VideoPlayer renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`VideoPlayer renders the UI snapshot correctly 4`] = `
+exports[`VideoPlayer > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-videoPlayer"
@@ -222,7 +234,7 @@ exports[`VideoPlayer renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`VideoPlayer renders the UI snapshot correctly 5`] = `
+exports[`VideoPlayer > renders the UI snapshot correctly 5`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-videoPlayer"
@@ -253,7 +265,11 @@ exports[`VideoPlayer renders the UI snapshot correctly 5`] = `
     >
       <div
         className="css-0"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
   </div>
   <noscript>
@@ -274,7 +290,7 @@ exports[`VideoPlayer renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`VideoPlayer renders the UI snapshot correctly 6`] = `
+exports[`VideoPlayer > renders the UI snapshot correctly 6`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"
@@ -305,7 +321,11 @@ exports[`VideoPlayer renders the UI snapshot correctly 6`] = `
     >
       <div
         className="css-0"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
   </div>
   <noscript>

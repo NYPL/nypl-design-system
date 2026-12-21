@@ -388,7 +388,7 @@ export const FormattingExamples: Story = {
       <VStack align="left" gap="l">
         <Heading size="heading5">Semantic variants</Heading>
         <VStack align="left" gap="l">
-          <Heading size="heading7">Filter variant (not dismissible)</Heading>
+          <Heading size="heading6">Filter variant (not dismissible)</Heading>
           <TagSet
             id="tagSet-id-filter"
             tagSetData={defaultTagSetData}
@@ -432,7 +432,7 @@ export const FormattingExamples: Story = {
           />
         </VStack>
         <VStack align="left" gap="l">
-          <Heading size="heading7">Filter variant (dismissible)</Heading>
+          <Heading size="heading6">Filter variant (dismissible)</Heading>
           <TagSet
             id="tagSet-id-filter"
             isDismissible
@@ -483,7 +483,7 @@ export const FormattingExamples: Story = {
           />
         </VStack>
         <VStack align="left" gap="l">
-          <Heading size="heading7">Explore variant</Heading>
+          <Heading size="heading6">Explore variant</Heading>
           <TagSet tagSetData={genericExploreTagSetData} variant="explore" />
           <TagSet
             semanticVariant="informative"

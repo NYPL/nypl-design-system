@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Form Snapshot renders the UI snapshot correctly 1`] = `
+exports[`Form Snapshot > renders the UI snapshot correctly 1`] = `
 <form
   className="css-1xdhyk6"
   data-testid="ds-form"
@@ -42,7 +42,7 @@ exports[`Form Snapshot renders the UI snapshot correctly 1`] = `
 </form>
 `;
 
-exports[`Form Snapshot renders the UI snapshot correctly 2`] = `
+exports[`Form Snapshot > renders the UI snapshot correctly 2`] = `
 <form
   className="css-16h1ce8"
   data-testid="ds-form"
@@ -84,7 +84,7 @@ exports[`Form Snapshot renders the UI snapshot correctly 2`] = `
 </form>
 `;
 
-exports[`Form Snapshot renders the UI snapshot correctly 3`] = `
+exports[`Form Snapshot > renders the UI snapshot correctly 3`] = `
 <form
   className="css-1xdhyk6"
   data-testid="props"

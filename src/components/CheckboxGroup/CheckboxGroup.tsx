@@ -13,7 +13,6 @@ import HelperErrorText, {
   HelperErrorTextType,
 } from "../HelperErrorText/HelperErrorText";
 import { LayoutTypes } from "../../helpers/types";
-import { spacing } from "../../theme/foundations/spacing";
 import { useSafeId } from "../../hooks/useSafeId";
 import { CheckboxGroupContext } from "./CheckboxGroupContext";
 
@@ -91,34 +90,31 @@ export const CheckboxGroup: ChakraComponent<
       } = props;
       const mainId = useSafeId(id);
       const footnote = isInvalid ? invalidText : helperText;
-      const spacingProp =
-        layout === "column"
-          ? spacing.input.group.default.vstack
-          : spacing.input.group.default.hstack;
-      const checkboxProps =
-        defaultValue && onChange
-          ? {
-              defaultValue,
-              onChange,
-            }
-          : {};
 
-      if (value) {
+      const checkboxProps = {};
+
+      if (typeof value !== "undefined") {
+        checkboxProps["onChange"] = onChange;
         checkboxProps["value"] = value;
+      } else if (defaultValue.length > 0) {
+        checkboxProps["defaultValue"] = defaultValue;
+      } else if (onChange) {
+        checkboxProps["onChange"] = onChange;
       }
 
       const checkboxGroupContextValue = useMemo(
         () => ({
           isDisabled,
+          isFullWidth,
           isInvalid,
           isRequired,
           name,
         }),
-        [isDisabled, isInvalid, isRequired, name]
+        [isDisabled, isFullWidth, isInvalid, isRequired, name]
       );
 
       // Get the Chakra-based styles for the custom elements in this component.
-      const styles = useMultiStyleConfig("CheckboxGroup", { isFullWidth });
+      const styles = useMultiStyleConfig("CheckboxGroup", {});
 
       return (
         <Fieldset
@@ -136,7 +132,11 @@ export const CheckboxGroup: ChakraComponent<
               id={`${mainId}-stack`}
               data-testid="checkbox-group"
               direction={[layout]}
-              spacing={spacingProp}
+              spacing={
+                layout === "column"
+                  ? "v5.checkboxGroup.gap.column"
+                  : "v5.checkboxGroup.gap.row"
+              }
               ref={ref}
             >
               <CheckboxGroupContext.Provider value={checkboxGroupContextValue}>

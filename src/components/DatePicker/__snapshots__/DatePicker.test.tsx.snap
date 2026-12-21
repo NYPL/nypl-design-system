@@ -1,13 +1,13 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`DatePicker Date Range renders the UI snapshot correctly 1`] = `
+exports[`DatePicker > Date Range > renders the UI snapshot correctly 1`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
   id="basic"
 >
   <fieldset
-    className="css-1xdhyk6"
+    className="css-8bp933"
     data-testid="ds-fieldset"
     id="basic-fieldset"
   >
@@ -78,7 +78,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 1`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -143,7 +147,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 1`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -158,20 +166,24 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 1`] = `
     >
       <div
         className="css-0"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
   </fieldset>
 </div>
 `;
 
-exports[`DatePicker Date Range renders the UI snapshot correctly 2`] = `
+exports[`DatePicker > Date Range > renders the UI snapshot correctly 2`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
   id="no-label"
 >
   <fieldset
-    className="css-1xdhyk6"
+    className="css-8bp933"
     data-testid="ds-fieldset"
     id="no-label-fieldset"
   >
@@ -242,7 +254,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 2`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -307,7 +323,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 2`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -322,20 +342,24 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 2`] = `
     >
       <div
         className="css-0"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
   </fieldset>
 </div>
 `;
 
-exports[`DatePicker Date Range renders the UI snapshot correctly 3`] = `
+exports[`DatePicker > Date Range > renders the UI snapshot correctly 3`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
   id="custom-format"
 >
   <fieldset
-    className="css-1xdhyk6"
+    className="css-8bp933"
     data-testid="ds-fieldset"
     id="custom-format-fieldset"
   >
@@ -406,7 +430,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 3`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -471,7 +499,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 3`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -486,20 +518,24 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 3`] = `
     >
       <div
         className="css-0"
-      />
+      >
+        <div
+          className="css-0"
+        />
+      </div>
     </div>
   </fieldset>
 </div>
 `;
 
-exports[`DatePicker Date Range renders the UI snapshot correctly 4`] = `
+exports[`DatePicker > Date Range > renders the UI snapshot correctly 4`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
   id="invalid"
 >
   <fieldset
-    className="css-1xdhyk6"
+    className="css-8bp933"
     data-testid="ds-fieldset"
     id="invalid-fieldset"
   >
@@ -571,13 +607,29 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 4`] = `
                 id="invalid-datePicker-start-textInput-helperErrorText"
               >
                 <div
+                  className="css-98d3g4"
+                >
+                  <svg
+                    aria-hidden={true}
+                    className="chakra-icon css-3u73el"
+                    data-file-name="SvgErrorFilled"
+                    focusable={false}
+                    role="img"
+                    title="errorFilled icon"
+                  />
+                </div>
+                <div
                   className="css-0"
-                  dangerouslySetInnerHTML={
-                    {
-                      "__html": "Please select a valid date.",
+                >
+                  <div
+                    className="css-0"
+                    dangerouslySetInnerHTML={
+                      {
+                        "__html": "Please select a valid date.",
+                      }
                     }
-                  }
-                />
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -643,13 +695,29 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 4`] = `
                 id="invalid-datePicker-end-textInput-helperErrorText"
               >
                 <div
+                  className="css-98d3g4"
+                >
+                  <svg
+                    aria-hidden={true}
+                    className="chakra-icon css-3u73el"
+                    data-file-name="SvgErrorFilled"
+                    focusable={false}
+                    role="img"
+                    title="errorFilled icon"
+                  />
+                </div>
+                <div
                   className="css-0"
-                  dangerouslySetInnerHTML={
-                    {
-                      "__html": "Please select a valid date.",
+                >
+                  <div
+                    className="css-0"
+                    dangerouslySetInnerHTML={
+                      {
+                        "__html": "Please select a valid date.",
+                      }
                     }
-                  }
-                />
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -664,25 +732,29 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 4`] = `
     >
       <div
         className="css-0"
-        dangerouslySetInnerHTML={
-          {
-            "__html": "Note that the Library may be closed on Sundays.",
+      >
+        <div
+          className="css-0"
+          dangerouslySetInnerHTML={
+            {
+              "__html": "Note that the Library may be closed on Sundays.",
+            }
           }
-        }
-      />
+        />
+      </div>
     </div>
   </fieldset>
 </div>
 `;
 
-exports[`DatePicker Date Range renders the UI snapshot correctly 5`] = `
+exports[`DatePicker > Date Range > renders the UI snapshot correctly 5`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
   id="disabled"
 >
   <fieldset
-    className="css-1xdhyk6"
+    className="css-8bp933"
     data-testid="ds-fieldset"
     id="disabled-fieldset"
   >
@@ -753,7 +825,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 5`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -818,7 +894,11 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 5`] = `
               >
                 <div
                   className="css-0"
-                />
+                >
+                  <div
+                    className="css-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -833,18 +913,22 @@ exports[`DatePicker Date Range renders the UI snapshot correctly 5`] = `
     >
       <div
         className="css-0"
-        dangerouslySetInnerHTML={
-          {
-            "__html": "Note that the Library may be closed on Sundays.",
+      >
+        <div
+          className="css-0"
+          dangerouslySetInnerHTML={
+            {
+              "__html": "Note that the Library may be closed on Sundays.",
+            }
           }
-        }
-      />
+        />
+      </div>
     </div>
   </fieldset>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 1`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 1`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
@@ -909,7 +993,11 @@ exports[`DatePicker Single input renders the UI snapshot correctly 1`] = `
           >
             <div
               className="css-0"
-            />
+            >
+              <div
+                className="css-0"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -920,11 +1008,15 @@ exports[`DatePicker Single input renders the UI snapshot correctly 1`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="basic-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 2`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 2`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
@@ -981,7 +1073,11 @@ exports[`DatePicker Single input renders the UI snapshot correctly 2`] = `
           >
             <div
               className="css-0"
-            />
+            >
+              <div
+                className="css-0"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -992,11 +1088,15 @@ exports[`DatePicker Single input renders the UI snapshot correctly 2`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="no-label-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 3`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 3`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
@@ -1061,7 +1161,11 @@ exports[`DatePicker Single input renders the UI snapshot correctly 3`] = `
           >
             <div
               className="css-0"
-            />
+            >
+              <div
+                className="css-0"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -1072,11 +1176,15 @@ exports[`DatePicker Single input renders the UI snapshot correctly 3`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="custom-format-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 4`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 4`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
@@ -1142,13 +1250,29 @@ exports[`DatePicker Single input renders the UI snapshot correctly 4`] = `
             id="invalid-datePicker-start-textInput-helperErrorText"
           >
             <div
+              className="css-98d3g4"
+            >
+              <svg
+                aria-hidden={true}
+                className="chakra-icon css-3u73el"
+                data-file-name="SvgErrorFilled"
+                focusable={false}
+                role="img"
+                title="errorFilled icon"
+              />
+            </div>
+            <div
               className="css-0"
-              dangerouslySetInnerHTML={
-                {
-                  "__html": "Please select a valid date.",
+            >
+              <div
+                className="css-0"
+                dangerouslySetInnerHTML={
+                  {
+                    "__html": "Please select a valid date.",
+                  }
                 }
-              }
-            />
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -1159,11 +1283,15 @@ exports[`DatePicker Single input renders the UI snapshot correctly 4`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="invalid-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 5`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 5`] = `
 <div
   className="css-16jbaby"
   data-testid="ds-datePicker"
@@ -1229,12 +1357,16 @@ exports[`DatePicker Single input renders the UI snapshot correctly 5`] = `
           >
             <div
               className="css-0"
-              dangerouslySetInnerHTML={
-                {
-                  "__html": "Note that the Library may be closed on Sundays.",
+            >
+              <div
+                className="css-0"
+                dangerouslySetInnerHTML={
+                  {
+                    "__html": "Note that the Library may be closed on Sundays.",
+                  }
                 }
-              }
-            />
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -1245,11 +1377,15 @@ exports[`DatePicker Single input renders the UI snapshot correctly 5`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="disabled-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 6`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 6`] = `
 <div
   className="css-16t57xt"
   data-testid="ds-datePicker"
@@ -1315,12 +1451,16 @@ exports[`DatePicker Single input renders the UI snapshot correctly 6`] = `
           >
             <div
               className="css-0"
-              dangerouslySetInnerHTML={
-                {
-                  "__html": "Note that the Library may be closed on Sundays.",
+            >
+              <div
+                className="css-0"
+                dangerouslySetInnerHTML={
+                  {
+                    "__html": "Note that the Library may be closed on Sundays.",
+                  }
                 }
-              }
-            />
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -1331,11 +1471,15 @@ exports[`DatePicker Single input renders the UI snapshot correctly 6`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="chakra-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;
 
-exports[`DatePicker Single input renders the UI snapshot correctly 7`] = `
+exports[`DatePicker > Single input > renders the UI snapshot correctly 7`] = `
 <div
   className="css-16jbaby"
   data-testid="datepicker"
@@ -1401,12 +1545,16 @@ exports[`DatePicker Single input renders the UI snapshot correctly 7`] = `
           >
             <div
               className="css-0"
-              dangerouslySetInnerHTML={
-                {
-                  "__html": "Note that the Library may be closed on Sundays.",
+            >
+              <div
+                className="css-0"
+                dangerouslySetInnerHTML={
+                  {
+                    "__html": "Note that the Library may be closed on Sundays.",
+                  }
                 }
-              }
-            />
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -1417,6 +1565,10 @@ exports[`DatePicker Single input renders the UI snapshot correctly 7`] = `
     data-isinvalid={false}
     data-testid="ds-helperErrorText"
     id="props-helperErrorText"
-  />
+  >
+    <div
+      className="css-0"
+    />
+  </div>
 </div>
 `;

@@ -6,7 +6,7 @@ import {
   screen,
   waitFor,
 } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 
 import Menu from "./Menu";
 import {
@@ -177,7 +177,7 @@ describe("Menu sets correct aria label given props", () => {
 
 describe("Menu logs errors when props are incorrect or missing", () => {
   it("logs an error if Menu is missing listItemsData", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     // @ts-ignore: Typescript complains when a required prop is not passed, but
     // here we don't want to pass the required prop to make sure the warning appears.
     render(<Menu labelText="Menu" />);
@@ -186,7 +186,7 @@ describe("Menu logs errors when props are incorrect or missing", () => {
     );
   });
   it("logs an error if the selectedItem prop does not match any menu item", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Menu
         labelText={"Menu"}
@@ -199,14 +199,14 @@ describe("Menu logs errors when props are incorrect or missing", () => {
     );
   });
   it("logs an error if menu items have duplicate ids", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Menu labelText="Menu" listItemsData={duplicateIdListItems} />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Menu: The `id` values for the list items are not all unique."
     );
   });
   it("logs a warning if a menu item does not have a type", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Menu labelText="Menu" listItemsData={missingTypeListItems} />);
 
     expect(warn).toHaveBeenCalledWith(
@@ -214,7 +214,7 @@ describe("Menu logs errors when props are incorrect or missing", () => {
     );
   });
   it("logs a warning if a menu item does not have an id", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Menu labelText="Menu" listItemsData={missingIdListItems} />);
 
     expect(warn).toHaveBeenCalledWith(
@@ -222,7 +222,7 @@ describe("Menu logs errors when props are incorrect or missing", () => {
     );
   });
   it("logs a warning if a menu item does not have a label", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Menu labelText="Menu" listItemsData={missingLabelListItems} />);
 
     expect(warn).toHaveBeenCalledWith(
@@ -230,7 +230,7 @@ describe("Menu logs errors when props are incorrect or missing", () => {
     );
   });
   it("logs a warning if a menu item does not have an onClick function", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Menu labelText="Menu" listItemsData={missingOnClickListItems} />);
 
     expect(warn).toHaveBeenCalledWith(
@@ -238,7 +238,7 @@ describe("Menu logs errors when props are incorrect or missing", () => {
     );
   });
   it("logs a warning if a group item does not have children", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Menu labelText="Menu" listItemsData={missingChildrenListItems} />);
 
     expect(warn).toHaveBeenCalledWith(

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Image Renders the UI snapshot correctly 1`] = `
+exports[`Image > Renders the UI snapshot correctly 1`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -13,7 +13,7 @@ exports[`Image Renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 2`] = `
+exports[`Image > Renders the UI snapshot correctly 2`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -38,19 +38,23 @@ exports[`Image Renders the UI snapshot correctly 2`] = `
       >
         <div
           className="css-0"
-          dangerouslySetInnerHTML={
-            {
-              "__html": "Caption",
+        >
+          <div
+            className="css-0"
+            dangerouslySetInnerHTML={
+              {
+                "__html": "Caption",
+              }
             }
-          }
-        />
+          />
+        </div>
       </div>
     </figcaption>
   </figure>
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 3`] = `
+exports[`Image > Renders the UI snapshot correctly 3`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -75,19 +79,23 @@ exports[`Image Renders the UI snapshot correctly 3`] = `
       >
         <div
           className="css-0"
-          dangerouslySetInnerHTML={
-            {
-              "__html": "Credit",
+        >
+          <div
+            className="css-0"
+            dangerouslySetInnerHTML={
+              {
+                "__html": "Credit",
+              }
             }
-          }
-        />
+          />
+        </div>
       </div>
     </figcaption>
   </figure>
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 4`] = `
+exports[`Image > Renders the UI snapshot correctly 4`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -112,12 +120,16 @@ exports[`Image Renders the UI snapshot correctly 4`] = `
       >
         <div
           className="css-0"
-          dangerouslySetInnerHTML={
-            {
-              "__html": "Caption",
+        >
+          <div
+            className="css-0"
+            dangerouslySetInnerHTML={
+              {
+                "__html": "Caption",
+              }
             }
-          }
-        />
+          />
+        </div>
       </div>
       <div
         aria-atomic={false}
@@ -128,19 +140,23 @@ exports[`Image Renders the UI snapshot correctly 4`] = `
       >
         <div
           className="css-0"
-          dangerouslySetInnerHTML={
-            {
-              "__html": "Credit",
+        >
+          <div
+            className="css-0"
+            dangerouslySetInnerHTML={
+              {
+                "__html": "Credit",
+              }
             }
-          }
-        />
+          />
+        </div>
       </div>
     </figcaption>
   </figure>
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 5`] = `
+exports[`Image > Renders the UI snapshot correctly 5`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -153,7 +169,7 @@ exports[`Image Renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 6`] = `
+exports[`Image > Renders the UI snapshot correctly 6`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -166,7 +182,7 @@ exports[`Image Renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 7`] = `
+exports[`Image > Renders the UI snapshot correctly 7`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -179,7 +195,7 @@ exports[`Image Renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 8`] = `
+exports[`Image > Renders the UI snapshot correctly 8`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -192,7 +208,7 @@ exports[`Image Renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 9`] = `
+exports[`Image > Renders the UI snapshot correctly 9`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -205,7 +221,7 @@ exports[`Image Renders the UI snapshot correctly 9`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 10`] = `
+exports[`Image > Renders the UI snapshot correctly 10`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -218,7 +234,7 @@ exports[`Image Renders the UI snapshot correctly 10`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 11`] = `
+exports[`Image > Renders the UI snapshot correctly 11`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -241,7 +257,7 @@ exports[`Image Renders the UI snapshot correctly 11`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 12`] = `
+exports[`Image > Renders the UI snapshot correctly 12`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -264,7 +280,7 @@ exports[`Image Renders the UI snapshot correctly 12`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 13`] = `
+exports[`Image > Renders the UI snapshot correctly 13`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -287,7 +303,7 @@ exports[`Image Renders the UI snapshot correctly 13`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 14`] = `
+exports[`Image > Renders the UI snapshot correctly 14`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -310,7 +326,7 @@ exports[`Image Renders the UI snapshot correctly 14`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 15`] = `
+exports[`Image > Renders the UI snapshot correctly 15`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -323,7 +339,7 @@ exports[`Image Renders the UI snapshot correctly 15`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 16`] = `
+exports[`Image > Renders the UI snapshot correctly 16`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -346,7 +362,7 @@ exports[`Image Renders the UI snapshot correctly 16`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 17`] = `
+exports[`Image > Renders the UI snapshot correctly 17`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -369,7 +385,7 @@ exports[`Image Renders the UI snapshot correctly 17`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 18`] = `
+exports[`Image > Renders the UI snapshot correctly 18`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -392,7 +408,7 @@ exports[`Image Renders the UI snapshot correctly 18`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 19`] = `
+exports[`Image > Renders the UI snapshot correctly 19`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -415,7 +431,7 @@ exports[`Image Renders the UI snapshot correctly 19`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 20`] = `
+exports[`Image > Renders the UI snapshot correctly 20`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -438,7 +454,7 @@ exports[`Image Renders the UI snapshot correctly 20`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 21`] = `
+exports[`Image > Renders the UI snapshot correctly 21`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -461,7 +477,7 @@ exports[`Image Renders the UI snapshot correctly 21`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 22`] = `
+exports[`Image > Renders the UI snapshot correctly 22`] = `
 <div
   className="css-0"
   data-testid="ds-image"
@@ -474,7 +490,7 @@ exports[`Image Renders the UI snapshot correctly 22`] = `
 </div>
 `;
 
-exports[`Image Renders the UI snapshot correctly 23`] = `
+exports[`Image > Renders the UI snapshot correctly 23`] = `
 <div
   className="css-0"
   data-testid="ds-image"

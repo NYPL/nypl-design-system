@@ -587,7 +587,7 @@ export const ComplexExample = () => {
               maxWidth="800px"
               mx="xl"
               p="2rem"
-              size="display1"
+              size="display"
               text="Overlay heading"
               textAlign="center"
               textShadow="0px 0px 8px #000"

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Notification renders the UI snapshot correctly 1`] = `
+exports[`Notification > renders the UI snapshot correctly 1`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -45,7 +45,7 @@ exports[`Notification renders the UI snapshot correctly 1`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 2`] = `
+exports[`Notification > renders the UI snapshot correctly 2`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -90,7 +90,7 @@ exports[`Notification renders the UI snapshot correctly 2`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 3`] = `
+exports[`Notification > renders the UI snapshot correctly 3`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -135,7 +135,7 @@ exports[`Notification renders the UI snapshot correctly 3`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 4`] = `
+exports[`Notification > renders the UI snapshot correctly 4`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -173,7 +173,7 @@ exports[`Notification renders the UI snapshot correctly 4`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 5`] = `
+exports[`Notification > renders the UI snapshot correctly 5`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -209,7 +209,7 @@ exports[`Notification renders the UI snapshot correctly 5`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 6`] = `
+exports[`Notification > renders the UI snapshot correctly 6`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -233,7 +233,7 @@ exports[`Notification renders the UI snapshot correctly 6`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 7`] = `
+exports[`Notification > renders the UI snapshot correctly 7`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="ds-notification"
@@ -289,7 +289,7 @@ exports[`Notification renders the UI snapshot correctly 7`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 8`] = `
+exports[`Notification > renders the UI snapshot correctly 8`] = `
 <aside
   className="css-kle7zy"
   data-testid="ds-notification"
@@ -334,7 +334,7 @@ exports[`Notification renders the UI snapshot correctly 8`] = `
 </aside>
 `;
 
-exports[`Notification renders the UI snapshot correctly 9`] = `
+exports[`Notification > renders the UI snapshot correctly 9`] = `
 <aside
   className="css-1xdhyk6"
   data-testid="props"

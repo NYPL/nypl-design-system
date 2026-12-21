@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import FeaturedContent from "./FeaturedContent";
@@ -82,7 +82,7 @@ describe("FeaturedContent", () => {
   });
 
   it("logs a warning if `textContent` prop is not present", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       // @ts-ignore: Typescript complains when a required prop is not passed, but
       // here we don't want to pass the required prop to make sure the warning appears.
@@ -94,7 +94,7 @@ describe("FeaturedContent", () => {
   });
 
   it("logs a warning if `imageProps.src` is empty", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <FeaturedContent
         isFullWidth={true}

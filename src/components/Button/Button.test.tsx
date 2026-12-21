@@ -1,3 +1,4 @@
+import type { MockedFunction } from "vitest";
 import {
   render,
   RenderResult,
@@ -5,27 +6,27 @@ import {
   fireEvent,
 } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Button from "./Button";
 import Icon from "../Icons/Icon";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Button Accessibility", () => {
   it("passes axe accessibility test with no id", async () => {
-    const onClick = jest.fn();
+    const onClick = vi.fn();
     const { container } = render(<Button onClick={onClick}>Submit</Button>);
     expect(await axe(container)).toHaveNoViolations();
   });
 
   it("passes axe accessibility test", async () => {
-    const onClick = jest.fn();
+    const onClick = vi.fn();
     const { container } = render(
       <Button id="button" onClick={onClick}>
         Submit
@@ -35,7 +36,7 @@ describe("Button Accessibility", () => {
   });
 
   it("passes axe accessibility test for hidden text", async () => {
-    const onClick = jest.fn();
+    const onClick = vi.fn();
     const { container } = render(
       <Button id="button" onClick={onClick} screenreaderOnlyText="hidden text">
         Submit
@@ -46,11 +47,11 @@ describe("Button Accessibility", () => {
 });
 
 describe("Button", () => {
-  let onClick: jest.MockedFunction<() => void>;
+  let onClick: MockedFunction<() => void>;
   let utils: RenderResult;
 
   beforeEach(() => {
-    onClick = jest.fn();
+    onClick = vi.fn();
     utils = render(
       <Button id="button" onClick={onClick}>
         Submit
@@ -99,7 +100,7 @@ describe("Button", () => {
   });
 
   it("button has proper child svg for the icon only button", () => {
-    const onClick = jest.fn();
+    const onClick = vi.fn();
     const { container } = render(
       <Button id="button" onClick={onClick} type="button">
         <Icon align="left" name="check" size="small" />
@@ -124,72 +125,67 @@ describe("Button Snapshot", () => {
   it("Renders the UI snapshot correctly", () => {
     const primary = renderer
       .create(
-        <Button id="button" onClick={jest.fn()}>
+        <Button id="button" onClick={vi.fn()}>
           Primary
         </Button>
       )
       .toJSON();
     const disabled = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} isDisabled>
+        <Button id="button" onClick={vi.fn()} isDisabled>
           Disabled
         </Button>
       )
       .toJSON();
     const secondary = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} variant="secondary">
+        <Button id="button" onClick={vi.fn()} variant="secondary">
           Seconday
         </Button>
       )
       .toJSON();
     const callout = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} variant="callout">
+        <Button id="button" onClick={vi.fn()} variant="callout">
           Callout
         </Button>
       )
       .toJSON();
     const pill = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} variant="pill">
+        <Button id="button" onClick={vi.fn()} variant="pill">
           Pill
         </Button>
       )
       .toJSON();
     const text = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} variant="text">
+        <Button id="button" onClick={vi.fn()} variant="text">
           Text
         </Button>
       )
       .toJSON();
     const iconOnly = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} variant="iconOnly">
+        <Button id="button" onClick={vi.fn()} variant="iconOnly">
           <Icon name="arrow" />
         </Button>
       )
       .toJSON();
     const noBrand = renderer
       .create(
-        <Button id="button" onClick={jest.fn()} variant="noBrand">
+        <Button id="button" onClick={vi.fn()} variant="noBrand">
           NoBrand
         </Button>
       )
       .toJSON();
     const withChakraProps = renderer
       .create(
-        <Button
-          id="button"
-          onClick={jest.fn()}
-          p="s"
-          color="ui.error.primary"
-        />
+        <Button id="button" onClick={vi.fn()} p="s" color="ui.error.primary" />
       )
       .toJSON();
     const withOtherProps = renderer
-      .create(<Button id="button" onClick={jest.fn()} data-testid="testid" />)
+      .create(<Button id="button" onClick={vi.fn()} data-testid="testid" />)
       .toJSON();
 
     expect(primary).toMatchSnapshot();

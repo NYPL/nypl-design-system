@@ -1,28 +1,28 @@
 import { Flex, Spacer } from "@chakra-ui/react";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import Checkbox from "./Checkbox";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Checkbox Accessibility", () => {
   it("passes axe accessibility test with string label", async () => {
     const { container } = render(
-      <Checkbox id="inputID" onChange={jest.fn()} labelText="Test Label" />
+      <Checkbox id="inputID" onChange={vi.fn()} labelText="Test Label" />
     );
     expect(await axe(container)).toHaveNoViolations();
   });
 
   it("passes axe accessibility test with no id", async () => {
     const { container } = render(
-      <Checkbox onChange={jest.fn()} labelText="Test Label" />
+      <Checkbox onChange={vi.fn()} labelText="Test Label" />
     );
     expect(await axe(container)).toHaveNoViolations();
   });
@@ -31,7 +31,7 @@ describe("Checkbox Accessibility", () => {
     const { container } = render(
       <Checkbox
         id="inputID"
-        onChange={jest.fn()}
+        onChange={vi.fn()}
         labelText="Test Label"
         showLabel={false}
       />
@@ -197,7 +197,7 @@ describe("Checkbox", () => {
   });
 
   it("should call onChange only once when checkbox is clicked", async () => {
-    const onChangeMock = jest.fn();
+    const onChangeMock = vi.fn();
 
     render(
       <Checkbox
@@ -252,7 +252,7 @@ describe("Checkbox", () => {
   });
 
   it("logs a warning if `labelText` is not a string and `showLabel` is false", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Checkbox
         id="checkbox"

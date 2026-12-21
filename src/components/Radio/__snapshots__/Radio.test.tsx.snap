@@ -1,13 +1,13 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Radio Button renders the UI snapshot correctly 1`] = `
+exports[`Radio Button > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-radio"
   id="inputID-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
   >
     <input
       checked={false}
@@ -62,19 +62,23 @@ exports[`Radio Button renders the UI snapshot correctly 1`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 2`] = `
+exports[`Radio Button > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-radio"
   id="radio-checked-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
     data-checked=""
   >
     <input
@@ -132,19 +136,23 @@ exports[`Radio Button renders the UI snapshot correctly 2`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 3`] = `
+exports[`Radio Button > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-radio"
   id="radio-required-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
   >
     <input
       aria-required={true}
@@ -200,19 +208,23 @@ exports[`Radio Button renders the UI snapshot correctly 3`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 4`] = `
+exports[`Radio Button > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-radio"
   id="radio-invalid-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
     data-invalid=""
   >
     <input
@@ -271,19 +283,23 @@ exports[`Radio Button renders the UI snapshot correctly 4`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 5`] = `
+exports[`Radio Button > renders the UI snapshot correctly 5`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-radio"
   id="radio-disabled-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
     data-disabled=""
   >
     <input
@@ -342,19 +358,23 @@ exports[`Radio Button renders the UI snapshot correctly 5`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 6`] = `
+exports[`Radio Button > renders the UI snapshot correctly 6`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-radio"
   id="jsxLabel-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
   >
     <input
       checked={false}
@@ -422,19 +442,23 @@ exports[`Radio Button renders the UI snapshot correctly 6`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 7`] = `
+exports[`Radio Button > renders the UI snapshot correctly 7`] = `
 <div
   className="css-1y4kn3e"
   data-testid="ds-radio"
   id="chakra-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
   >
     <input
       checked={false}
@@ -489,19 +513,23 @@ exports[`Radio Button renders the UI snapshot correctly 7`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`Radio Button renders the UI snapshot correctly 8`] = `
+exports[`Radio Button > renders the UI snapshot correctly 8`] = `
 <div
   className="css-1u8qly9"
   data-testid="props"
   id="props-componentWrapper"
 >
   <label
-    className="chakra-radio css-rfs4w5"
+    className="chakra-radio css-1nqw95c"
   >
     <input
       checked={false}
@@ -556,7 +584,11 @@ exports[`Radio Button renders the UI snapshot correctly 8`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;

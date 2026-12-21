@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -10,9 +10,9 @@ import Image from "../Image/Image";
 import Link from "../Link/Link";
 import { getPlaceholderImage } from "../../utils/utils";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Card Accessibility", () => {
@@ -423,7 +423,7 @@ describe("Card", () => {
   });
 
   it("Logs a warning when both `imageProps.component` and `imageProps.aspectRatio` are passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(cardImageComponentAndRatio());
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Card: Both the `imageProps.component` and `imageProps.aspectRatio` " +

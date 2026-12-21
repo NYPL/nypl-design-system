@@ -1,34 +1,34 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
 import FeedbackBox from "./FeedbackBox";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("FeedbackBox Accessibility", () => {
   it("passes axe accessibility when closed", async () => {
-    const onSubmit = jest.fn();
+    const onSubmit = vi.fn();
     const { container } = render(
-      <FeedbackBox title="Help and Feeback" onSubmit={onSubmit} />
+      <FeedbackBox title="Help and Feedback" onSubmit={onSubmit} />
     );
     expect(await axe(container)).toHaveNoViolations();
   });
 
   it("passes axe accessibility when opened", async () => {
-    const onSubmit = jest.fn();
+    const onSubmit = vi.fn();
     const { container } = render(
-      <FeedbackBox title="Help and Feeback" onSubmit={onSubmit} />
+      <FeedbackBox title="Help and Feedback" onSubmit={onSubmit} />
     );
 
     expect(screen.queryByText(/Comment/i)).not.toBeInTheDocument();
 
-    await userEvent.click(screen.getByText("Help and Feeback"));
+    await userEvent.click(screen.getByText("Help and Feedback"));
     // Just to make sure the dialog is opened.
     expect(screen.getByText(/Comment/i)).toBeInTheDocument();
     expect(await axe(container)).toHaveNoViolations();
@@ -36,7 +36,7 @@ describe("FeedbackBox Accessibility", () => {
 });
 
 describe("FeedbackBox", () => {
-  let onSubmit = jest.fn();
+  let onSubmit = vi.fn();
 
   it("should add an id to the component even if none is passed", () => {
     render(<FeedbackBox onSubmit={onSubmit} title="Help and feedback" />);
@@ -321,7 +321,9 @@ describe("FeedbackBox", () => {
     );
 
     // Open the dialog.
-    await userEvent.click(screen.queryByRole("button", { name: "Help and feedback" }));
+    await userEvent.click(
+      screen.queryByRole("button", { name: "Help and feedback" })
+    );
 
     const button = screen.queryByRole("button", { name: "Try again" });
     expect(
