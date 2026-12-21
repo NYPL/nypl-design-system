@@ -35,6 +35,7 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 - Updates `CheckboxGroup` styles to align with v5 designs. [ISW-6248](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6248)
 - Updates `Radio` styles to align with v5 designs. [ISW-6255](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6255)
 - Replaces Jest with Vitest (`jsdom` environment) for unit tests, and `jest-axe` with `vitest-axe` for accessibility tests. [ISW-6419](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6419)
+- Mid-December v5 token update [ISW-6094](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6094)
 
 ### Fixes
 
