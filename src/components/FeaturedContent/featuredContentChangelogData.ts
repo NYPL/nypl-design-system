@@ -17,13 +17,20 @@ export const changelogData: ChangelogData[] = [
     notes: ["Updates styles to align with v5 designs"],
   },
   {
+    date: "2026-12-07",
+    version: "4.6.2",
+    type: "Update",
+    affects: ["Styles"],
+    notes: ["Removes styles that cropped the image on smaller screens."],
+  },
+  {
     date: "2025-08-11",
     version: "4.0.0",
     type: "Update",
     affects: ["Functionality"],
     notes: [
       "Removes explicit `className` prop as interface can be extended to include Chakra prop or HTML attribute types.",
-      "Updated the internal use of ids to reduce `undefined` ids in the DOM.",
+      "Updates the internal use of ids to reduce `undefined` ids in the DOM.",
       "Adds `data-testid` value of `ds-featuredContent` to the parent element.",
     ],
   },

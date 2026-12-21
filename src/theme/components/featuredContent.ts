@@ -43,7 +43,6 @@ const FeaturedContent = defineMultiStyleConfig({
           position: "relative",
           right: full ? "50%" : "auto",
           width: full ? "100vw" : "100%",
-          img: screenreaderOnly(),
           containerType: "inline-size",
           borderRadius: full ? 0 : "v5.softer",
           // for borderRadius
@@ -53,10 +52,6 @@ const FeaturedContent = defineMultiStyleConfig({
             styles: {
               "[data-wrapper]": {
                 flexDirection: imageAtEnd ? "column-reverse" : "column",
-              },
-              "[data-imagewrapper]": {
-                height: "320px",
-                width: "100%",
               },
             },
           }),
@@ -80,6 +75,10 @@ const FeaturedContent = defineMultiStyleConfig({
                  * */
                 paddingStart: full && imageAtEnd ? 0 : null,
               },
+              // On mobile, we are rendering the img element. On larger screens,
+              // we're hiding the img and rendering the backgroundImage instead.
+              // This ensures the mobile image does not get cropped.
+              img: screenreaderOnly(),
             },
           }),
         },

@@ -43,6 +43,27 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+## 4.6.3 (December 18, 2026)
+
+### Updates
+
+- Updates Storybook to v10 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+- Updates Typescript to v5 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+- Updates `typescript-eslint` packages [ISW-6347](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6347)
+- Updates Github action versions to those meant to run on Node.js 24 as Node.js 20 is deprecated [ISW-6381](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6381)
+
+## 4.6.2 (December 7, 2026)
+
+### Updates
+
+- Enforces the `Menu` alignment so it's not flipped/shifted by the viewport. [ISW-6112](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6112)
+
+### Fixes
+
+- Fixes how the `FeaturedContent` image renders on mobile widths. [ISW-6352](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6352)
+
+## 4.6.1 (December 2, 2026)
+
 ### Adds
 
 - Adds the `prependText` prop to the `Select` and `SearchBar` components. [ISW-6122](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6122)
