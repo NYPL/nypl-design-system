@@ -11,6 +11,7 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 ### Adds
 
 - Adds v5 design tokens to repo. [ISW-6210](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6210)
+- Adds automated Storybook accessibility (axe) and interaction tests that run in CI through `@storybook/addon-vitest`. [ISW-6420](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6420)
 
 ### Updates
 
