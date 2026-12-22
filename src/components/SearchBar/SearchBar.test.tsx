@@ -208,6 +208,60 @@ describe("SearchBar", () => {
     ).not.toBeInTheDocument();
   });
 
+  it("renders helper text passed directly to the Select and TextInput", () => {
+    render(
+      <SearchBar
+        id="id"
+        labelText={labelText}
+        onSubmit={searchBarSubmit}
+        selectProps={{ ...selectProps, helperText: "Select helper" }}
+        textInputProps={{ ...textInputProps, helperText: "Input helper" }}
+      />
+    );
+    expect(screen.getByText("Select helper")).toBeInTheDocument();
+    expect(screen.getByText("Input helper")).toBeInTheDocument();
+  });
+
+  it("renders invalid text and state passed directly to only the TextInput", () => {
+    render(
+      <SearchBar
+        id="id"
+        labelText={labelText}
+        onSubmit={searchBarSubmit}
+        selectProps={selectProps}
+        textInputProps={{
+          ...textInputProps,
+          invalidText: "Input invalid",
+          isInvalid: true,
+        }}
+      />
+    );
+    expect(screen.getByText("Input invalid")).toBeInTheDocument();
+    expect(screen.getByRole("textbox")).toHaveAttribute("aria-invalid", "true");
+    expect(screen.getByRole("combobox")).not.toHaveAttribute("aria-invalid");
+  });
+
+  it("sets the internal components as invalid when the top-level isInvalid is true", () => {
+    render(
+      <SearchBar
+        id="id"
+        isInvalid
+        labelText={labelText}
+        onSubmit={searchBarSubmit}
+        selectProps={{ ...selectProps, isInvalid: false }}
+        textInputProps={{ ...textInputProps, isInvalid: false }}
+      />
+    );
+    expect(screen.getByRole("textbox")).toHaveAttribute(
+      "aria-invalid",
+      "true"
+    );
+    expect(screen.getByRole("combobox")).toHaveAttribute(
+      "aria-invalid",
+      "true"
+    );
+  });
+
   it("calls the TextInput onChange callback function", async () => {
     textInputProps.onChange = jest.fn();
 
