@@ -12,10 +12,6 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 - Adds the `helperText`, `invalidText`, and `isInvalid` properties to the `selectProps` and `textInputProps` props of the `SearchBar` component.
 
-### Deprecates
-
-- Deprecates the `helperText`, `invalidText`, and `isInvalid` props of the `SearchBar` component in favor of the same properties in `selectProps` and `textInputProps`. They will be removed in v5.
-
 ## 4.6.3 (December 18, 2026)
 
 ### Updates
