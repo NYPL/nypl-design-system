@@ -20,7 +20,7 @@ import { changelogData } from "./searchBarChangelogData";
   componentName="SearchBar"
   summary="Form container with text input and button that submits a search query"
   versionAdded="0.0.4"
-  versionLatest="4.6.1"
+  versionLatest="Prerelease"
 />
 
 <Canvas of={SearchBarStories.WithControls} />
@@ -322,7 +322,7 @@ style is used by default.
 />
 
 To render `HelperErrorText` for the `TextInput` and/or `Select` components,
-pass `helperText` in `textInputProps` and/or `selectProps`. If `isInvalid` is
+pass a string or HTML `helperText` in `textInputProps` and/or `selectProps`. If `isInvalid` is
 true in the same object, `invalidText` renders in place of the `helperText`.
 Each component's state is set separately, so the error state can apply to the
 `TextInput` only, to the `Select` only, or to both.
@@ -375,7 +375,7 @@ Here are the same possible states of the `SearchBar` component in static example
 
 For the error state of the `TextInput` and/or `Select`, set `isInvalid` to
 `true` in `textInputProps` and/or `selectProps`. The top-level `isInvalid` prop
-is deprecated; when it is `true`, it sets the error state for all its children
+(to be deprecated) sets the error state for all its children
 and overrides their `isInvalid` values. If you passed a custom input element,
 you must handle the error state yourself.
 
