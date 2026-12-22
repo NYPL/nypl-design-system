@@ -32,7 +32,15 @@ interface SelectOptionsProps {
 export type SelectProps = Partial<
   Pick<
     InitialSelectProps,
-    "id" | "labelText" | "name" | "onChange" | "prependText" | "value"
+    | "helperText"
+    | "id"
+    | "invalidText"
+    | "isInvalid"
+    | "labelText"
+    | "name"
+    | "onChange"
+    | "prependText"
+    | "value"
   >
 > & {
   optionsData: SelectOptionsProps[];
@@ -43,9 +51,12 @@ export type TextInputProps = Pick<InitialInputProps, "labelText" | "name"> &
     Pick<
       InitialInputProps,
       | "defaultValue"
+      | "helperText"
       | "id"
+      | "invalidText"
       | "isClearable"
       | "isClearableCallback"
+      | "isInvalid"
       | "max"
       | "maxLength"
       | "min"
@@ -68,14 +79,20 @@ export interface SearchBarProps
    * a DS Heading component that can be passed in.
    */
   headingText?: string | JSX.Element;
-  /** The text to display below the form in a `HelperErrorText` component. */
+  /** The text to display below the form in a `HelperErrorText` component.
+   * @deprecated Pass `helperText` in `textInputProps` and/or `selectProps`
+   * instead. Will be removed in v5. */
   helperText?: HelperErrorTextType;
   /** Optional string to populate the `HelperErrorText` for the error state
-   * when `isInvalid` is true. */
+   * when `isInvalid` is true.
+   * @deprecated Pass `invalidText` in `textInputProps` and/or `selectProps`
+   * instead. Will be removed in v5. */
   invalidText?: HelperErrorTextType;
   /** Sets children form components in the disabled state. */
   isDisabled?: boolean;
-  /** Sets children form components in the error state. */
+  /** Sets children form components in the error state.
+   * @deprecated Pass `isInvalid` in `textInputProps` and/or `selectProps`
+   * instead. Will be removed in v5. */
   isInvalid?: boolean;
   /** Sets children form components in the required state. */
   isRequired?: boolean;
@@ -127,12 +144,29 @@ export const SearchBar: ChakraComponent<
     const hasSelectElem = !!selectProps;
     const styles = useMultiStyleConfig("SearchBar", { hasSelectElem });
     const stateProps = {
-      helperText: "",
       isDisabled,
-      isInvalid,
       isRequired,
-      showHelperInvalidText: false,
       showLabel: false,
+    };
+    // The top-level `helperText`, `invalidText`, and `isInvalid`
+    // props still render through the `ComponentWrapper`, so an internal
+    // component only shows helper or invalid text that was passed to it
+    // directly. If the `SearchBar` `isInvalid` prop is true, it overrides the
+    // internal components' `isInvalid` values.
+    const getChildStateProps = (
+      childProps?: Pick<SelectProps, "helperText" | "invalidText" | "isInvalid">
+    ) => {
+      const childIsInvalid = isInvalid || !!childProps?.isInvalid;
+      const childText = childIsInvalid
+        ? childProps?.invalidText
+        : childProps?.helperText;
+      return {
+        ...stateProps,
+        helperText: childProps?.helperText ?? "",
+        invalidText: childProps?.invalidText,
+        isInvalid: childIsInvalid,
+        showHelperInvalidText: !!childText,
+      };
     };
     const footnote = isInvalid ? invalidText : helperText;
     const finalAriaLabel = footnote ? `${labelText} - ${footnote}` : labelText;
@@ -154,7 +188,7 @@ export const SearchBar: ChakraComponent<
         value={selectProps?.value}
         __css={styles.select}
         data-select
-        {...stateProps}
+        {...getChildStateProps(selectProps)}
       >
         {selectProps?.optionsData.map((option) => (
           <option key={option.value} value={option.value}>
@@ -183,7 +217,7 @@ export const SearchBar: ChakraComponent<
         textInputVariant={selectElem ? "searchBarSelect" : "searchBar"}
         type="text"
         value={textInputProps?.value}
-        {...stateProps}
+        {...getChildStateProps(textInputProps)}
       />
     );
     // Render the `Button` component.

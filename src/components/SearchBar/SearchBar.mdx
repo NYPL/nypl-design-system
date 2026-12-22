@@ -20,7 +20,7 @@ import { changelogData } from "./searchBarChangelogData";
   componentName="SearchBar"
   summary="Form container with text input and button that submits a search query"
   versionAdded="0.0.4"
-  versionLatest="4.6.1"
+  versionLatest="Prerelease"
 />
 
 <Canvas of={SearchBarStories.WithControls} />
@@ -310,13 +310,50 @@ style is used by default.
 
 ### `HelperErrorText` component
 
-To render `HelperErrorText`, pass a string or HTML to the `helperText` prop.
-If `isInvalid` is true, `invalidText` will render in place of the `helperText`.
+<Banner
+  content={
+    <>
+      The `helperText`, `invalidText`, and `isInvalid` props on the `SearchBar`
+      component are deprecated and will be removed in v5. Pass them in
+      `textInputProps` and/or `selectProps` instead.
+    </>
+  }
+  type="informative"
+/>
+
+To render `HelperErrorText` for the `TextInput` and/or `Select` components,
+pass a string or HTML `helperText` in `textInputProps` and/or `selectProps`. If `isInvalid` is
+true in the same object, `invalidText` renders in place of the `helperText`.
+Each component's state is set separately, so the error state can apply to the
+`TextInput` only, to the `Select` only, or to both.
 
 <Source
   code={`
-  const helperText = "";
-  // ...
+  <SearchBar
+    id="searchBar"
+    onSubmit={() => {}}
+    selectProps={{
+      helperText: "Select a category",
+      // ...
+    }}
+    textInputProps={{
+      helperText: "Search for items in <b>Animal Crossing New Horizons</b>.",
+      invalidText: "Could not find the item :(",
+      isInvalid: true,
+      // ...
+    }}
+    // ...
+  />
+`}
+  language="jsx"
+/>
+
+<Canvas of={SearchBarStories.InternalComponentStates} />
+
+The top-level `helperText`:
+
+<Source
+  code={`
   <SearchBar
     id="searchBar"
     onSubmit={() => {}}
@@ -336,9 +373,11 @@ Here are the same possible states of the `SearchBar` component in static example
 
 ### Error state
 
-For the error state, set the `isInvalid` prop to `true`. This will update the
-state for all its children. If you passed a custom input element, you must
-handle the error state yourself.
+For the error state of the `TextInput` and/or `Select`, set `isInvalid` to
+`true` in `textInputProps` and/or `selectProps`. The top-level `isInvalid` prop
+(to be deprecated) sets the error state for all its children
+and overrides their `isInvalid` values. If you passed a custom input element,
+you must handle the error state yourself.
 
 <Canvas of={SearchBarStories.ErrorState} />
 

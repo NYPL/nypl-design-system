@@ -205,6 +205,92 @@ export const ErrorState: Story = {
     />
   ),
 };
+export const InternalComponentStates: Story = {
+  render: () => (
+    <>
+      <SearchBar
+        descriptionText="Helper text set separately on the Select and TextInput"
+        id="internal-helper-text"
+        labelText="Internal helper text example"
+        onSubmit={() => {}}
+        selectProps={{
+          helperText: "Select helper text",
+          labelText: "Select a category",
+          name: "selectName",
+          optionsData: optionsGroup,
+        }}
+        textInputProps={{
+          helperText: "TextInput helper text",
+          labelText: "Item Search",
+          name: "textInputName",
+          placeholder: "Item Search",
+        }}
+      />
+      <br />
+      <SearchBar
+        descriptionText="Only TextInput in the error state"
+        id="internal-text-input-error"
+        labelText="TextInput error example"
+        onSubmit={() => {}}
+        selectProps={{
+          helperText: "Select helper text",
+          labelText: "Select a category",
+          name: "selectName",
+          optionsData: optionsGroup,
+        }}
+        textInputProps={{
+          helperText: "TextInput helper text",
+          invalidText: "Could not find the item :(",
+          isInvalid: true,
+          labelText: "Item Search",
+          name: "textInputName",
+          placeholder: "Item Search",
+        }}
+      />
+      <br />
+      <SearchBar
+        descriptionText="Only Select in the error state"
+        id="internal-select-error"
+        labelText="Select error example"
+        onSubmit={() => {}}
+        selectProps={{
+          invalidText: "Select a different category.",
+          isInvalid: true,
+          labelText: "Select a category",
+          name: "selectName",
+          optionsData: optionsGroup,
+        }}
+        textInputProps={{
+          helperText: "TextInput helper text",
+          labelText: "Item Search",
+          name: "textInputName",
+          placeholder: "Item Search",
+        }}
+      />
+      <br />
+      <SearchBar
+        descriptionText="Top-level Searchbar isInvalid"
+        id="internal-select-error"
+        labelText="Select error example"
+        onSubmit={() => {}}
+        isInvalid={true}
+        selectProps={{
+          invalidText: "Select a different category.",
+          labelText: "Select a category",
+          name: "selectName",
+          optionsData: optionsGroup,
+        }}
+        textInputProps={{
+          helperText: "TextInput helper text",
+          labelText: "Item Search",
+          name: "textInputName",
+          placeholder: "Item Search",
+        }}
+      />
+    </>
+  ),
+};
+
 export const DisabledState: Story = {
   render: () => (
     <SearchBar
