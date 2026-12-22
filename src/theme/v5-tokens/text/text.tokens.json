@@ -5,9 +5,7 @@
       "$value": "Open Sans",
       "$extensions": {
         "com.figma.variableId": "VariableID:26:417",
-        "com.figma.scopes": [
-          "FONT_FAMILY"
-        ],
+        "com.figma.scopes": ["FONT_FAMILY"],
         "com.figma.type": "string"
       }
     },
@@ -16,9 +14,7 @@
       "$value": "{font-family.base}",
       "$extensions": {
         "com.figma.variableId": "VariableID:26:418",
-        "com.figma.scopes": [
-          "FONT_FAMILY"
-        ],
+        "com.figma.scopes": ["FONT_FAMILY"],
         "com.figma.type": "string"
       }
     },
@@ -27,9 +23,7 @@
       "$value": "Merriweather",
       "$extensions": {
         "com.figma.variableId": "VariableID:50:136",
-        "com.figma.scopes": [
-          "FONT_FAMILY"
-        ],
+        "com.figma.scopes": ["FONT_FAMILY"],
         "com.figma.type": "string"
       }
     },
@@ -38,70 +32,18 @@
       "$value": "Courier New",
       "$extensions": {
         "com.figma.variableId": "VariableID:50:139",
-        "com.figma.scopes": [
-          "FONT_FAMILY"
-        ],
+        "com.figma.scopes": ["FONT_FAMILY"],
         "com.figma.type": "string"
       }
     }
   },
   "font-size": {
-    "body": {
-      "$type": "number",
-      "$value": 16,
-      "$extensions": {
-        "com.figma.variableId": "VariableID:52:151",
-        "com.figma.scopes": [
-          "FONT_SIZE"
-        ],
-        "com.figma.aliasData": {
-          "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
-          "targetVariableName": "text/font-size/modest",
-          "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
-          "targetVariableSetName": "_primitives"
-        }
-      }
-    },
-    "body2": {
-      "$type": "number",
-      "$value": 14,
-      "$extensions": {
-        "com.figma.variableId": "VariableID:738:643",
-        "com.figma.scopes": [
-          "FONT_SIZE"
-        ],
-        "com.figma.aliasData": {
-          "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
-          "targetVariableName": "text/font-size/small",
-          "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
-          "targetVariableSetName": "_primitives"
-        }
-      }
-    },
-    "body3": {
-      "$type": "number",
-      "$value": 12,
-      "$extensions": {
-        "com.figma.variableId": "VariableID:738:644",
-        "com.figma.scopes": [
-          "FONT_SIZE"
-        ],
-        "com.figma.aliasData": {
-          "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
-          "targetVariableName": "text/font-size/slight",
-          "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
-          "targetVariableSetName": "_primitives"
-        }
-      }
-    },
     "helper": {
       "$type": "number",
       "$value": 14,
       "$extensions": {
         "com.figma.variableId": "VariableID:52:159",
-        "com.figma.scopes": [
-          "FONT_SIZE"
-        ],
+        "com.figma.scopes": ["FONT_SIZE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
           "targetVariableName": "text/font-size/small",
@@ -116,9 +58,7 @@
         "$value": 11,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1007",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:36589e35e93a7eeed3293337d2c382f6d91fe1d2/-1:-1",
             "targetVariableName": "text/font-size/tiny",
@@ -132,9 +72,7 @@
         "$value": 12,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1006",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
             "targetVariableName": "text/font-size/slight",
@@ -148,9 +86,7 @@
         "$value": 14,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1000",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
             "targetVariableName": "text/font-size/small",
@@ -164,9 +100,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1001",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -180,9 +114,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1002",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ab1d27cf60ce86287052c247e66341ba85883198/-1:-1",
             "targetVariableName": "text/font-size/medium",
@@ -196,9 +128,7 @@
         "$value": 24,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1003",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:92b8219c4cce579bc99a254d8f5f0b64ff90330c/-1:-1",
             "targetVariableName": "text/font-size/moderate",
@@ -212,9 +142,7 @@
         "$value": 32,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1004",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:70ffe9f6f175eab35b32eb551da7ad843f5a9721/-1:-1",
             "targetVariableName": "text/font-size/large",
@@ -228,9 +156,7 @@
         "$value": 40,
         "$extensions": {
           "com.figma.variableId": "VariableID:307:1005",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:11da25b8a4aecf4fad035be1aa575ef33cf643e8/-1:-1",
             "targetVariableName": "text/font-size/giant",
@@ -246,9 +172,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:709:636",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -262,9 +186,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:709:637",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ab1d27cf60ce86287052c247e66341ba85883198/-1:-1",
             "targetVariableName": "text/font-size/medium",
@@ -278,9 +200,7 @@
         "$value": 24,
         "$extensions": {
           "com.figma.variableId": "VariableID:709:638",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:92b8219c4cce579bc99a254d8f5f0b64ff90330c/-1:-1",
             "targetVariableName": "text/font-size/moderate",
@@ -296,9 +216,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:267:2",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -314,9 +232,7 @@
         "$value": 12,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:33",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
             "targetVariableName": "text/font-size/slight",
@@ -330,9 +246,7 @@
         "$value": 11,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:34",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:36589e35e93a7eeed3293337d2c382f6d91fe1d2/-1:-1",
             "targetVariableName": "text/font-size/tiny",
@@ -346,9 +260,7 @@
         "$value": 14,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:35",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
             "targetVariableName": "text/font-size/small",
@@ -362,9 +274,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:746:655",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -380,12 +290,54 @@
         "$value": 14,
         "$extensions": {
           "com.figma.variableId": "VariableID:326:2",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
             "targetVariableName": "text/font-size/small",
+            "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
+            "targetVariableSetName": "_primitives"
+          }
+        }
+      }
+    },
+    "body": {
+      "primary": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:52:151",
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
+            "targetVariableName": "text/font-size/modest",
+            "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
+            "targetVariableSetName": "_primitives"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "number",
+        "$value": 14,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:738:643",
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
+            "targetVariableName": "text/font-size/small",
+            "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
+            "targetVariableSetName": "_primitives"
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "number",
+        "$value": 12,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:738:644",
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
+            "targetVariableName": "text/font-size/slight",
             "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
             "targetVariableSetName": "_primitives"
           }
@@ -398,9 +350,7 @@
         "$value": 14,
         "$extensions": {
           "com.figma.variableId": "VariableID:128:45",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
             "targetVariableName": "text/font-size/small",
@@ -414,9 +364,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:128:47",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -430,9 +378,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:128:48",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -446,9 +392,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:128:49",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ab1d27cf60ce86287052c247e66341ba85883198/-1:-1",
             "targetVariableName": "text/font-size/medium",
@@ -464,9 +408,7 @@
         "$value": 14,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:78",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
             "targetVariableName": "text/font-size/small",
@@ -480,9 +422,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:81",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -496,9 +436,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:84",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ab1d27cf60ce86287052c247e66341ba85883198/-1:-1",
             "targetVariableName": "text/font-size/medium",
@@ -512,9 +450,7 @@
         "$value": 24,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:87",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:92b8219c4cce579bc99a254d8f5f0b64ff90330c/-1:-1",
             "targetVariableName": "text/font-size/moderate",
@@ -528,9 +464,7 @@
         "$value": 32,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:90",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:70ffe9f6f175eab35b32eb551da7ad843f5a9721/-1:-1",
             "targetVariableName": "text/font-size/large",
@@ -544,9 +478,7 @@
         "$value": 40,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:93",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:11da25b8a4aecf4fad035be1aa575ef33cf643e8/-1:-1",
             "targetVariableName": "text/font-size/giant",
@@ -560,9 +492,7 @@
         "$value": 56,
         "$extensions": {
           "com.figma.variableId": "VariableID:331:3285",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:49c6c81ba62db4a6e6b4821233eb5137de6bc157/-1:-1",
             "targetVariableName": "text/font-size/display",
@@ -578,9 +508,7 @@
         "$value": 12,
         "$extensions": {
           "com.figma.variableId": "VariableID:52:162",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
             "targetVariableName": "text/font-size/slight",
@@ -594,9 +522,7 @@
         "$value": 11,
         "$extensions": {
           "com.figma.variableId": "VariableID:52:155",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:36589e35e93a7eeed3293337d2c382f6d91fe1d2/-1:-1",
             "targetVariableName": "text/font-size/tiny",
@@ -611,9 +537,7 @@
           "$value": 16,
           "$extensions": {
             "com.figma.variableId": "VariableID:189:18",
-            "com.figma.scopes": [
-              "FONT_SIZE"
-            ],
+            "com.figma.scopes": ["FONT_SIZE"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
               "targetVariableName": "text/font-size/modest",
@@ -627,9 +551,7 @@
           "$value": 14,
           "$extensions": {
             "com.figma.variableId": "VariableID:974:11907",
-            "com.figma.scopes": [
-              "FONT_SIZE"
-            ],
+            "com.figma.scopes": ["FONT_SIZE"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
               "targetVariableName": "text/font-size/small",
@@ -646,9 +568,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:267:3",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -664,9 +584,7 @@
         "$value": 12,
         "$extensions": {
           "com.figma.variableId": "VariableID:332:659",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
             "targetVariableName": "text/font-size/slight",
@@ -680,9 +598,7 @@
         "$value": 11,
         "$extensions": {
           "com.figma.variableId": "VariableID:332:667",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:36589e35e93a7eeed3293337d2c382f6d91fe1d2/-1:-1",
             "targetVariableName": "text/font-size/tiny",
@@ -698,9 +614,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:233:20",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -717,9 +631,7 @@
           "$value": 12,
           "$extensions": {
             "com.figma.variableId": "VariableID:488:604",
-            "com.figma.scopes": [
-              "FONT_SIZE"
-            ],
+            "com.figma.scopes": ["FONT_SIZE"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:0acb82791f1682a2689d2517a47e7e41eddeb0b8/-1:-1",
               "targetVariableName": "text/font-size/slight",
@@ -733,9 +645,7 @@
           "$value": 14,
           "$extensions": {
             "com.figma.variableId": "VariableID:488:603",
-            "com.figma.scopes": [
-              "FONT_SIZE"
-            ],
+            "com.figma.scopes": ["FONT_SIZE"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
               "targetVariableName": "text/font-size/small",
@@ -752,9 +662,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:846:11117",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ab1d27cf60ce86287052c247e66341ba85883198/-1:-1",
             "targetVariableName": "text/font-size/medium",
@@ -768,9 +676,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:332:660",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -784,9 +690,7 @@
         "$value": 14,
         "$extensions": {
           "com.figma.variableId": "VariableID:332:668",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:d1ed9ee13af6f83f811a3d240b894623b3870a30/-1:-1",
             "targetVariableName": "text/font-size/small",
@@ -802,9 +706,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:254:42",
-          "com.figma.scopes": [
-            "FONT_SIZE"
-          ],
+          "com.figma.scopes": ["FONT_SIZE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:8cc2a285208288e5b0ce3e482bacd9cbbc80b48f/-1:-1",
             "targetVariableName": "text/font-size/modest",
@@ -821,9 +723,7 @@
       "$value": 400,
       "$extensions": {
         "com.figma.variableId": "VariableID:306:20",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
           "targetVariableName": "text/font-weight/regular",
@@ -837,9 +737,7 @@
       "$value": 500,
       "$extensions": {
         "com.figma.variableId": "VariableID:306:22",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:990237c67365fcd1613b1d6786398422a408056e/-1:-1",
           "targetVariableName": "text/font-weight/medium",
@@ -853,9 +751,7 @@
       "$value": 600,
       "$extensions": {
         "com.figma.variableId": "VariableID:306:21",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
           "targetVariableName": "text/font-weight/semibold",
@@ -869,9 +765,7 @@
       "$value": 700,
       "$extensions": {
         "com.figma.variableId": "VariableID:306:23",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:90518f38d7790e01c49aa638ad35b491f7c5887f/-1:-1",
           "targetVariableName": "text/font-weight/bold",
@@ -885,9 +779,7 @@
       "$value": 600,
       "$extensions": {
         "com.figma.variableId": "VariableID:129:18",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
           "targetVariableName": "text/font-weight/semibold",
@@ -901,9 +793,7 @@
       "$value": 400,
       "$extensions": {
         "com.figma.variableId": "VariableID:52:163",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
           "targetVariableName": "text/font-weight/regular",
@@ -917,9 +807,7 @@
       "$value": 600,
       "$extensions": {
         "com.figma.variableId": "VariableID:52:216",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
           "targetVariableName": "text/font-weight/semibold",
@@ -933,9 +821,7 @@
       "$value": 400,
       "$extensions": {
         "com.figma.variableId": "VariableID:52:167",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
           "targetVariableName": "text/font-weight/regular",
@@ -949,9 +835,7 @@
       "$value": 600,
       "$extensions": {
         "com.figma.variableId": "VariableID:332:665",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
           "targetVariableName": "text/font-weight/semibold",
@@ -965,9 +849,7 @@
       "$value": 400,
       "$extensions": {
         "com.figma.variableId": "VariableID:332:666",
-        "com.figma.scopes": [
-          "FONT_STYLE"
-        ],
+        "com.figma.scopes": ["FONT_STYLE"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
           "targetVariableName": "text/font-weight/regular",
@@ -982,9 +864,7 @@
         "$value": 400,
         "$extensions": {
           "com.figma.variableId": "VariableID:709:639",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
             "targetVariableName": "text/font-weight/regular",
@@ -1000,9 +880,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:268:4",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1018,9 +896,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:30",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1036,9 +912,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:52:170",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1052,9 +926,7 @@
         "$value": 400,
         "$extensions": {
           "com.figma.variableId": "VariableID:52:173",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
             "targetVariableName": "text/font-weight/regular",
@@ -1068,9 +940,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:190:20",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1086,9 +956,7 @@
         "$value": 400,
         "$extensions": {
           "com.figma.variableId": "VariableID:302:300",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
             "targetVariableName": "text/font-weight/regular",
@@ -1102,9 +970,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:716:638",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1120,9 +986,7 @@
         "$value": 400,
         "$extensions": {
           "com.figma.variableId": "VariableID:233:25",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
             "targetVariableName": "text/font-weight/regular",
@@ -1136,9 +1000,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:233:24",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1152,9 +1014,7 @@
         "$value": 400,
         "$extensions": {
           "com.figma.variableId": "VariableID:233:23",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
             "targetVariableName": "text/font-weight/regular",
@@ -1170,9 +1030,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:306:24",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1186,9 +1044,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:593:635",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1204,9 +1060,7 @@
         "$value": 400,
         "$extensions": {
           "com.figma.variableId": "VariableID:291:39",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74c8dc5e8df4cd502ff98c828584667f8c05e4a2/-1:-1",
             "targetVariableName": "text/font-weight/regular",
@@ -1220,9 +1074,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:291:40",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1238,9 +1090,7 @@
         "$value": 600,
         "$extensions": {
           "com.figma.variableId": "VariableID:254:44",
-          "com.figma.scopes": [
-            "FONT_STYLE"
-          ],
+          "com.figma.scopes": ["FONT_STYLE"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2cf97f7db5ccda7ce64f9bb33d8d166a8d39ffce/-1:-1",
             "targetVariableName": "text/font-weight/semibold",
@@ -1252,66 +1102,12 @@
     }
   },
   "line-height": {
-    "body": {
-      "$type": "number",
-      "$value": 24,
-      "$extensions": {
-        "com.figma.variableId": "VariableID:52:177",
-        "com.figma.scopes": [
-          "LINE_HEIGHT",
-          "FONT_VARIATIONS"
-        ],
-        "com.figma.aliasData": {
-          "targetVariableId": "VariableID:92dae7be5f6b550fbc61090f7a53342ae57e7ca4/-1:-1",
-          "targetVariableName": "text/line-height/modest-body",
-          "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
-          "targetVariableSetName": "_primitives"
-        }
-      }
-    },
-    "body2": {
-      "$type": "number",
-      "$value": 21,
-      "$extensions": {
-        "com.figma.variableId": "VariableID:1158:62",
-        "com.figma.scopes": [
-          "LINE_HEIGHT",
-          "FONT_VARIATIONS"
-        ],
-        "com.figma.aliasData": {
-          "targetVariableId": "VariableID:e3922e1a80fe034743ff58a85cf0b161ea87dff7/-1:-1",
-          "targetVariableName": "text/line-height/small-body",
-          "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
-          "targetVariableSetName": "_primitives"
-        }
-      }
-    },
-    "body3": {
-      "$type": "number",
-      "$value": 18,
-      "$extensions": {
-        "com.figma.variableId": "VariableID:1158:63",
-        "com.figma.scopes": [
-          "LINE_HEIGHT",
-          "FONT_VARIATIONS"
-        ],
-        "com.figma.aliasData": {
-          "targetVariableId": "VariableID:3f9b487d9a9e20b1f8cf9d2fb2d3da0f0479c206/-1:-1",
-          "targetVariableName": "text/line-height/slight-body",
-          "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
-          "targetVariableSetName": "_primitives"
-        }
-      }
-    },
     "helper": {
       "$type": "number",
       "$value": 20,
       "$extensions": {
         "com.figma.variableId": "VariableID:52:180",
-        "com.figma.scopes": [
-          "LINE_HEIGHT",
-          "FONT_VARIATIONS"
-        ],
+        "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
           "targetVariableName": "text/line-height/small",
@@ -1325,10 +1121,7 @@
       "$value": 16,
       "$extensions": {
         "com.figma.variableId": "VariableID:332:661",
-        "com.figma.scopes": [
-          "LINE_HEIGHT",
-          "FONT_VARIATIONS"
-        ]
+        "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"]
       }
     },
     "semantic": {
@@ -1337,9 +1130,7 @@
         "$value": 15,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2292",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:44b450aba2ef0bdaa92076575303cd76d7cd9e03/-1:-1",
             "targetVariableName": "text/line-height/tiny",
@@ -1353,9 +1144,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2291",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:162452dc3015c9f6b89b17c78c9d87e9d173a619/-1:-1",
             "targetVariableName": "text/line-height/slight",
@@ -1369,9 +1158,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2290",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
             "targetVariableName": "text/line-height/small",
@@ -1385,9 +1172,7 @@
         "$value": 22,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2288",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0a08df05edab2ce0134cf3fc7a27684306c9f668/-1:-1",
             "targetVariableName": "text/line-height/modest",
@@ -1401,9 +1186,7 @@
         "$value": 28,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2289",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:04b535957d5f1588015d2aac9ef69cba38a7eca4/-1:-1",
             "targetVariableName": "text/line-height/medium",
@@ -1417,9 +1200,7 @@
         "$value": 32,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2287",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:cdc4f3fcae008c93a7b42159d12ca565ef10e7d9/-1:-1",
             "targetVariableName": "text/line-height/moderate",
@@ -1433,9 +1214,7 @@
         "$value": 40,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2286",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:c78d9932bafd958a69a5b27e65179e1e70cfe020/-1:-1",
             "targetVariableName": "text/line-height/large",
@@ -1449,14 +1228,56 @@
         "$value": 48,
         "$extensions": {
           "com.figma.variableId": "VariableID:481:2285",
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:69bc78c400e1446c849d183df331b5be1e9f720e/-1:-1",
             "targetVariableName": "text/line-height/giant",
             "targetVariableSetId": "VariableCollectionId:36cdd81364555e3f235e8bf448569080c3ee76f8/-1:-1",
             "targetVariableSetName": "responsive"
+          }
+        }
+      }
+    },
+    "body": {
+      "primary": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:52:177",
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:92dae7be5f6b550fbc61090f7a53342ae57e7ca4/-1:-1",
+            "targetVariableName": "text/line-height/modest-body",
+            "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
+            "targetVariableSetName": "_primitives"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "number",
+        "$value": 21,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1158:62",
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e3922e1a80fe034743ff58a85cf0b161ea87dff7/-1:-1",
+            "targetVariableName": "text/line-height/small-body",
+            "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
+            "targetVariableSetName": "_primitives"
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "number",
+        "$value": 18,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1158:63",
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3f9b487d9a9e20b1f8cf9d2fb2d3da0f0479c206/-1:-1",
+            "targetVariableName": "text/line-height/slight-body",
+            "targetVariableSetId": "VariableCollectionId:8be2be80c1ccb60528ce7e31e37bf53e4ba8c03d/-1:-1",
+            "targetVariableSetName": "_primitives"
           }
         }
       }
@@ -1467,10 +1288,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:36",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:162452dc3015c9f6b89b17c78c9d87e9d173a619/-1:-1",
             "targetVariableName": "text/line-height/slight",
@@ -1484,10 +1302,7 @@
         "$value": 15,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:37",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:44b450aba2ef0bdaa92076575303cd76d7cd9e03/-1:-1",
             "targetVariableName": "text/line-height/tiny",
@@ -1501,10 +1316,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:429:38",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
             "targetVariableName": "text/line-height/small",
@@ -1520,10 +1332,7 @@
         "$value": 21,
         "$extensions": {
           "com.figma.variableId": "VariableID:129:17",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ]
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"]
         }
       },
       "default": {
@@ -1531,10 +1340,7 @@
         "$value": 24,
         "$extensions": {
           "com.figma.variableId": "VariableID:129:24",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ]
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"]
         }
       },
       "lg": {
@@ -1542,10 +1348,7 @@
         "$value": 24,
         "$extensions": {
           "com.figma.variableId": "VariableID:129:25",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ]
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"]
         }
       },
       "xl": {
@@ -1553,10 +1356,7 @@
         "$value": 30,
         "$extensions": {
           "com.figma.variableId": "VariableID:129:26",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ]
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"]
         }
       }
     },
@@ -1566,10 +1366,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:108",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
             "targetVariableName": "text/line-height/small",
@@ -1583,10 +1380,7 @@
         "$value": 22,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:111",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0a08df05edab2ce0134cf3fc7a27684306c9f668/-1:-1",
             "targetVariableName": "text/line-height/modest",
@@ -1600,10 +1394,7 @@
         "$value": 28,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:117",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:04b535957d5f1588015d2aac9ef69cba38a7eca4/-1:-1",
             "targetVariableName": "text/line-height/medium",
@@ -1617,10 +1408,7 @@
         "$value": 32,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:120",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:cdc4f3fcae008c93a7b42159d12ca565ef10e7d9/-1:-1",
             "targetVariableName": "text/line-height/moderate",
@@ -1634,10 +1422,7 @@
         "$value": 40,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:123",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:c78d9932bafd958a69a5b27e65179e1e70cfe020/-1:-1",
             "targetVariableName": "text/line-height/large",
@@ -1651,10 +1436,7 @@
         "$value": 48,
         "$extensions": {
           "com.figma.variableId": "VariableID:50:129",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:69bc78c400e1446c849d183df331b5be1e9f720e/-1:-1",
             "targetVariableName": "text/line-height/giant",
@@ -1668,10 +1450,7 @@
         "$value": 64,
         "$extensions": {
           "com.figma.variableId": "VariableID:331:3286",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:70ecafd5b91a1ef303028ecfd2d496c93c03464f/-1:-1",
             "targetVariableName": "text/line-height/display",
@@ -1687,10 +1466,7 @@
         "$value": 16,
         "$extensions": {
           "com.figma.variableId": "VariableID:52:183",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:162452dc3015c9f6b89b17c78c9d87e9d173a619/-1:-1",
             "targetVariableName": "text/line-height/slight",
@@ -1704,10 +1480,7 @@
         "$value": 15,
         "$extensions": {
           "com.figma.variableId": "VariableID:52:186",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:44b450aba2ef0bdaa92076575303cd76d7cd9e03/-1:-1",
             "targetVariableName": "text/line-height/tiny",
@@ -1722,10 +1495,7 @@
           "$value": 24,
           "$extensions": {
             "com.figma.variableId": "VariableID:190:19",
-            "com.figma.scopes": [
-              "LINE_HEIGHT",
-              "FONT_VARIATIONS"
-            ],
+            "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:92dae7be5f6b550fbc61090f7a53342ae57e7ca4/-1:-1",
               "targetVariableName": "text/line-height/modest-body",
@@ -1739,10 +1509,7 @@
           "$value": 20,
           "$extensions": {
             "com.figma.variableId": "VariableID:974:11908",
-            "com.figma.scopes": [
-              "LINE_HEIGHT",
-              "FONT_VARIATIONS"
-            ],
+            "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
               "targetVariableName": "text/line-height/small",
@@ -1760,10 +1527,7 @@
           "$value": 16,
           "$extensions": {
             "com.figma.variableId": "VariableID:488:606",
-            "com.figma.scopes": [
-              "LINE_HEIGHT",
-              "FONT_VARIATIONS"
-            ],
+            "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:162452dc3015c9f6b89b17c78c9d87e9d173a619/-1:-1",
               "targetVariableName": "text/line-height/slight",
@@ -1777,10 +1541,7 @@
           "$value": 20,
           "$extensions": {
             "com.figma.variableId": "VariableID:488:605",
-            "com.figma.scopes": [
-              "LINE_HEIGHT",
-              "FONT_VARIATIONS"
-            ],
+            "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
             "com.figma.aliasData": {
               "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
               "targetVariableName": "text/line-height/small",
@@ -1797,10 +1558,7 @@
         "$value": 28,
         "$extensions": {
           "com.figma.variableId": "VariableID:332:664",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:04b535957d5f1588015d2aac9ef69cba38a7eca4/-1:-1",
             "targetVariableName": "text/line-height/medium",
@@ -1814,10 +1572,7 @@
         "$value": 22,
         "$extensions": {
           "com.figma.variableId": "VariableID:846:11118",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:0a08df05edab2ce0134cf3fc7a27684306c9f668/-1:-1",
             "targetVariableName": "text/line-height/modest",
@@ -1831,10 +1586,7 @@
         "$value": 20,
         "$extensions": {
           "com.figma.variableId": "VariableID:846:11119",
-          "com.figma.scopes": [
-            "LINE_HEIGHT",
-            "FONT_VARIATIONS"
-          ],
+          "com.figma.scopes": ["LINE_HEIGHT", "FONT_VARIATIONS"],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:75754d56b257e15c80db1040fcb3ced6f6d74f6d/-1:-1",
             "targetVariableName": "text/line-height/small",

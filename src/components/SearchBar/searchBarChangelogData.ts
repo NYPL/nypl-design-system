@@ -17,8 +17,8 @@ export const changelogData: ChangelogData[] = [
     notes: ["Updated styles to align with v5 designs."],
   },
   {
-    date: "Prerelease",
-    version: "Prerelease",
+    date: "2026-12-02",
+    version: "4.6.1",
     type: "New Feature",
     affects: ["Functionality"],
     notes: [

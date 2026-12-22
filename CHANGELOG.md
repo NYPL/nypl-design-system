@@ -35,13 +35,35 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 - Updates `Toggle` styles to align with v5 designs. [ISW-6162](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6162)
 - Updates `CheckboxGroup` styles to align with v5 designs. [ISW-6248](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6248)
 - Updates `Radio` styles to align with v5 designs. [ISW-6255](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6255)
-- Replaces Jest with Vitest (`jsdom` environment) for unit tests, and `jest-axe` with `vitest-axe` for accessibility tests.
+- Replaces Jest with Vitest (`jsdom` environment) for unit tests, and `jest-axe` with `vitest-axe` for accessibility tests. [ISW-6419](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6419)
+- Mid-December v5 token update [ISW-6094](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6094)
 
 ### Fixes
 
 - Fixes bug in `Fieldset` which caused CSS overrides to completely overwrite base styles. [ISW-6312](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6312)
 
 ## Prerelease
+
+## 4.6.3 (December 18, 2026)
+
+### Updates
+
+- Updates Storybook to v10 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+- Updates Typescript to v5 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)
+- Updates `typescript-eslint` packages [ISW-6347](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6347)
+- Updates Github action versions to those meant to run on Node.js 24 as Node.js 20 is deprecated [ISW-6381](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6381)
+
+## 4.6.2 (December 7, 2026)
+
+### Updates
+
+- Enforces the `Menu` alignment so it's not flipped/shifted by the viewport. [ISW-6112](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6112)
+
+### Fixes
+
+- Fixes how the `FeaturedContent` image renders on mobile widths. [ISW-6352](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6352)
+
+## 4.6.1 (December 2, 2026)
 
 ### Adds
 

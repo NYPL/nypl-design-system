@@ -7,9 +7,6 @@ export const typography = {
     monospace: "Courier New, monospace",
   },
   fontSizes: {
-    body: "16px",
-    body2: "14px",
-    body3: "12px",
     helper: "14px",
     semantic: {
       tiny: "11px",
@@ -45,6 +42,11 @@ export const typography = {
     },
     banner: {
       default: "14px",
+    },
+    body: {
+      primary: "16px",
+      secondary: "14px",
+      tertiary: "12px",
     },
     button: {
       sm: "14px",
@@ -168,9 +170,6 @@ export const typography = {
     },
   },
   lineHeights: {
-    body: "24px",
-    body2: "21px",
-    body3: "18px",
     helper: "20px",
     overline: "16px",
     semantic: {
@@ -190,6 +189,11 @@ export const typography = {
         tablet: "48px",
         desktop: "48px",
       },
+    },
+    body: {
+      primary: "24px",
+      secondary: "21px",
+      tertiary: "18px",
     },
     badge: {
       default: "16px",

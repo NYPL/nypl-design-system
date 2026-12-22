@@ -3,7 +3,6 @@ import path from "node:path";
 // style-dictionary's package.json has no "main"/"types" field which TypeScript's
 // module resolution doesn't understand, so this import can't be resolved for
 // type-checking purposes (it resolves fine at runtime).
-// @ts-expect-error
 import StyleDictionary from "style-dictionary";
 import type {
   Config,
