@@ -252,10 +252,7 @@ describe("SearchBar", () => {
         textInputProps={{ ...textInputProps, isInvalid: false }}
       />
     );
-    expect(screen.getByRole("textbox")).toHaveAttribute(
-      "aria-invalid",
-      "true"
-    );
+    expect(screen.getByRole("textbox")).toHaveAttribute("aria-invalid", "true");
     expect(screen.getByRole("combobox")).toHaveAttribute(
       "aria-invalid",
       "true"
