@@ -76,7 +76,7 @@
     "@eslint/js": "10.0.1",
     "@jest/core": "30.0.5",
     "@rollup/plugin-commonjs": "26.0.3",
-    "@rollup/plugin-typescript": "11.1.6",
+    "@rollup/plugin-typescript": "12.4.0",
     "@storybook/addon-a11y": "10.6.10",
     "@storybook/addon-designs": "11.1.4",
     "@storybook/addon-docs": "10.6.10",
