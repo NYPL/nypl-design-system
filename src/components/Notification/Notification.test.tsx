@@ -1,15 +1,15 @@
 import * as React from "react";
 import { render, RenderResult, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import Heading from "../Heading/Heading";
 import Icon from "../Icons/Icon";
 import Notification from "./Notification";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Notification Accessibility", () => {

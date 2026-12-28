@@ -1,13 +1,13 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import React, { createRef } from "react";
 import renderer from "react-test-renderer";
 
 import Slider from "./Slider";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 describe("Slider Accessibility", () => {
@@ -300,7 +300,7 @@ describe("Slider", () => {
     });
 
     it("renders the invalid state if the min prop is greater than the max prop", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       render(
         <Slider
           id="slider"
@@ -448,7 +448,7 @@ describe("Slider", () => {
     });
 
     it("logs a warning when both `onChange` and `onChangeEnd` are passed", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       let currentValue = 0;
       function onChange(value: number | number[]) {
         currentValue = value as number;
@@ -746,7 +746,7 @@ describe("Slider", () => {
     });
 
     it("renders the invalid state if the min prop is greater than the max prop", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       // The start value is bigger than the end value.
       render(
         <Slider
@@ -776,7 +776,7 @@ describe("Slider", () => {
     });
 
     it("renders the invalid state if the start is greater than the end values", () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       // The start value is bigger than the end value.
       render(
         <Slider

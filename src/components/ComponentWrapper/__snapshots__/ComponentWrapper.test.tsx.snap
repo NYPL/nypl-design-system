@@ -1,20 +1,20 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 1`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-componentWrapper"
   id="id-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-1a45e1q"
     data-testid="ds-heading"
     id="id-heading"
   >
     heading text
   </h2>
   <p
-    className="chakra-text css-ap6r8h"
+    className="chakra-text css-1jamp0j"
     data-testid="ds-text"
   >
     description text
@@ -30,17 +30,21 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 1`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "helper text",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "helper text",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 2`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-componentWrapper"
@@ -57,26 +61,30 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 2`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 3`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-componentWrapper"
   id="id-componentWrapper"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-1a45e1q"
     data-testid="ds-heading"
     id="id-heading"
   >
     heading text
   </h2>
   <p
-    className="chakra-text css-ap6r8h"
+    className="chakra-text css-1jamp0j"
     data-testid="ds-text"
   >
     description text
@@ -91,18 +99,34 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 3`] = `
     id="id-helperErrorText"
   >
     <div
+      className="css-98d3g4"
+    >
+      <svg
+        aria-hidden={true}
+        className="chakra-icon css-3u73el"
+        data-file-name="SvgErrorFilled"
+        focusable={false}
+        role="img"
+        title="errorFilled icon"
+      />
+    </div>
+    <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "invalid text",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "invalid text",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 4`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 4`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-componentWrapper"
@@ -119,12 +143,16 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 4`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`ComponentWrapper Renders the UI snapshot correctly 5`] = `
+exports[`ComponentWrapper > Renders the UI snapshot correctly 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"
@@ -141,7 +169,11 @@ exports[`ComponentWrapper Renders the UI snapshot correctly 5`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;

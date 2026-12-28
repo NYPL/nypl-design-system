@@ -6,6 +6,41 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 Currently, this repo is in Prerelease. When it is released, this project will adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 ========
 
+### 5.0.0 (TBD)
+
+### Adds
+
+- Adds v5 design tokens to repo. [ISW-6210](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6210)
+
+### Updates
+
+- Updates `Checkbox` styles to align with v5 designs. [ISW-6247](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6247)
+- Updates `FeedbackBox` styles to align with v5 designs. [ISW-6250](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6250)
+- Updates `SkipNavigation` styles to align with v5 designs. [ISW-6259](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6259)
+- Updates `Logo` component styles to align with v5 designs. [ISW-6292](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6292)
+- Updates `ProgressIndicator` component styles to align with v5 designs. [ISW-6254](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6254)
+- Updates `SkeletonLoader` styles to align with v5 designs. [ISW-6258](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6258)
+- Updates `HorizontalRule` styles to align with v5 designs. [ISW-6253](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6253)
+- Updates `MultiSelectGroup` styles to align with v5 designs. [ISW-6293](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6293)
+- Updates `SearchBar` styles to align with v5 designs. [ISW-6257](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6257)
+- Updates `Fieldset` styles to align with v5 designs. [ISW-6312](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6312)
+- Updates `Label` styles to align with v5 designs. [ISW-6335](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6335)
+- Updates the `Label` component to add primary, secondary, tertiary, and quaternary variants. [ISW-6335](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6335)",
+- Updates the global styles and the `useResponsiveSpacing` hook to use v5 design tokens. [ISW-6333](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6333)
+- Updates `HelperErrorText` and `ComponentWrapper` styles to align with v5 designs. [ISW-6252](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6252)
+- Updates `FeaturedContent` styles to align with v5 designs. [ISW-6249](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6249)
+- Updates `RadioGroup` styles to align with v5 designs. [ISW-6256](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6256)
+- Updates `ButtonGroup` styles to align with v5 designs. [ISW-6221](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6221)
+- Updates `Toggle` styles to align with v5 designs. [ISW-6162](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6162)
+- Updates `CheckboxGroup` styles to align with v5 designs. [ISW-6248](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6248)
+- Updates `Radio` styles to align with v5 designs. [ISW-6255](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6255)
+- Replaces Jest with Vitest (`jsdom` environment) for unit tests, and `jest-axe` with `vitest-axe` for accessibility tests. [ISW-6419](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6419)
+- Mid-December v5 token update [ISW-6094](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6094)
+
+### Fixes
+
+- Fixes bug in `Fieldset` which caused CSS overrides to completely overwrite base styles. [ISW-6312](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6312)
+
 ## Prerelease
 
 ## 4.6.3 (December 18, 2026)

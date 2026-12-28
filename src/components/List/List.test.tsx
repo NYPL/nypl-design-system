@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -155,7 +155,7 @@ describe("List", () => {
   });
 
   it("consoles a warning when children and the `listItems` prop are both passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <List variant="ol" listItems={fishArray}>
         <li>Mahi-mahi</li>
@@ -171,7 +171,7 @@ describe("List", () => {
   });
 
   it("consoles a warning when no children are passed or the `listItems` prop is not passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<List variant="ol"></List>);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir List: Pass in either `<li>` children or pass data in " +
@@ -180,7 +180,7 @@ describe("List", () => {
   });
 
   it("renders a description list when a falsy conditional child is passed, instead of returning null", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const showTerm = false;
     const { container } = render(
       <List variant="dl" noStyling showRowDividers={false}>

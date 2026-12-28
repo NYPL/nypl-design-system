@@ -103,7 +103,7 @@ On top of built-in accessibility from Chakra, DS components link labels with inp
 Reservoir makes use of:
 
 - `eslint-plugin-jsx-a11y` for finding accessibility errors through linting and through IDE environments.
-- `jest-axe` for running [`axe-core`](https://github.com/dequelabs/axe-core) on _every_ component's unit test file. This is part of the automated tests that run in Github Actions through the `npm test` command.
+- `vitest-axe` for running [`axe-core`](https://github.com/dequelabs/axe-core) on _every_ component's unit test file. This is part of the automated tests that run in Github Actions through the `npm test` command.
 - `@storybook/addon-a11y` for real-time accessibility testing in the browser through Storybook. _Every_ component has a tab that displays violations, passes, and incomplete checks performed by `axe-core`.
 
 Additionally, DS components include detailed accessibility information in their Storybook documentation.
@@ -173,7 +173,7 @@ Each story page starts with a component header. It includes the component catego
 
 ### Unit testing
 
-The Reservoir Design System runs unit tests with Jest and React Testing Library.
+The Reservoir Design System runs unit tests with [Vitest](https://vitest.dev/) (in a `jsdom` environment) and React Testing Library. Vitest's `describe`, `it`, `expect`, and `vi` are available as globals in test files, so they don't need to be imported.
 
 To run all tests once:
 
@@ -201,7 +201,7 @@ $ npm test -- src/components/Link/Link.test.tsx
 
 ### Snapshot testing
 
-If a component's DOM or SCSS styling was unintentionally updated, we can catch those bugs through snapshot testing. The NYPL DS implements snapshot testing with `react-test-renderer` and `jest`.
+If a component's DOM or SCSS styling was unintentionally updated, we can catch those bugs through snapshot testing. The NYPL DS implements snapshot testing with `react-test-renderer` and `vitest`.
 
 The `react-test-renderer` package, will create a directory and a file to hold `.snap` files after a unit test is created. Using the `Notification` component as an example, this is the basic layout for a snapshot test:
 
@@ -227,7 +227,7 @@ it("Renders the UI snapshot correctly", () => {
 If this is a new test and we run `npm test`, a [`/__snapshots__/Notification.test.tsx.snap`](/src/components/Notification/__snapshots__/Notification.test.tsx.snap) file is created. This holds the DOM structure as well as any inline CSS that was added.
 
 ```tsx
-exports[`Notification Snapshot Renders the UI snapshot correctly 1`] = `
+exports[`Notification Snapshot > Renders the UI snapshot correctly 1`] = `
 <aside
   className="notification notification--standard "
   id="notificationID"
@@ -242,10 +242,10 @@ Now, if we unintentionally update the `Notification.tsx` component to render a `
 If you want to update any existing snapshots, re-run the test script as:
 
 ```sh
-$ npm test -- --updateSnapshot
+$ npm test -- --update
 ```
 
-Each snapshot file also includes a link to its [Jest Snapshot documentation](https://jestjs.io/docs/snapshot-testing) which is recommended to read!
+Each snapshot file also includes a link to the [Vitest Snapshot documentation](https://vitest.dev/guide/snapshot.html) which is recommended to read!
 
 ### Storybook test addon
 

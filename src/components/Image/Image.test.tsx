@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 import { mockAllIsIntersecting } from "react-intersection-observer/test-utils";
@@ -99,7 +99,7 @@ describe("Image", () => {
   });
 
   it("logs an error when alt text is too long", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Image src="test.png" alt={tooManyChars} />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Image: Alt text must be less than 300 characters."
@@ -107,8 +107,8 @@ describe("Image", () => {
   });
 
   it("logs an error when the image fails to load and calls the onError prop", async () => {
-    const warn = jest.spyOn(console, "warn");
-    const onError = jest.fn();
+    const warn = vi.spyOn(console, "warn");
+    const onError = vi.fn();
 
     render(
       <Image

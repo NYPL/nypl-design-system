@@ -10,6 +10,13 @@ import { ChangelogData } from "../../utils/ComponentChangelogTable";
 
 export const changelogData: ChangelogData[] = [
   {
+    date: "Prerelease",
+    version: "5.0.0",
+    type: "Update",
+    affects: ["Styles"],
+    notes: ["Updates styles to align with v5 designs"],
+  },
+  {
     date: "2026-12-07",
     version: "4.6.2",
     type: "Update",

@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`AudioPlay Snapshots Renders the errored AudioPlayer UI 1`] = `
+exports[`AudioPlay Snapshots > Renders the errored AudioPlayer UI 1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -26,24 +26,28 @@ exports[`AudioPlay Snapshots Renders the errored AudioPlayer UI 1`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  1`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  1`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
 >
   <h2
-    className="chakra-heading css-1uhtpq1"
+    className="chakra-heading css-1a45e1q"
     data-testid="ds-heading"
   >
     Audio Player Heading
   </h2>
   <p
-    className="chakra-text css-ap6r8h"
+    className="chakra-text css-1jamp0j"
     data-testid="ds-text"
   >
     Audio Player description text.
@@ -69,17 +73,21 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  1`] = `
   >
     <div
       className="css-0"
-      dangerouslySetInnerHTML={
-        {
-          "__html": "Audio Player helper text.",
+    >
+      <div
+        className="css-0"
+        dangerouslySetInnerHTML={
+          {
+            "__html": "Audio Player helper text.",
+          }
         }
-      }
-    />
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  2`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  2`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -113,12 +121,16 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  2`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  3`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  3`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -144,12 +156,16 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  3`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;
 
-exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  4`] = `
+exports[`AudioPlay Snapshots > Renders the well formatted AudioPlayer UI  4`] = `
 <div
   className="css-1u8qly9"
   data-testid="ds-audioPlayer"
@@ -183,7 +199,11 @@ exports[`AudioPlay Snapshots Renders the well formatted AudioPlayer UI  4`] = `
   >
     <div
       className="css-0"
-    />
+    >
+      <div
+        className="css-0"
+      />
+    </div>
   </div>
 </div>
 `;

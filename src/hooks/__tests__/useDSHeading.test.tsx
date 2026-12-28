@@ -34,7 +34,7 @@ describe("useDSHeading hook", () => {
   });
 
   it("logs an warning if an HTML heading element was passed", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     const customHeading = <h3>HTML H3 Heading</h3>;
     render(<TestComponent incomingTitle={customHeading} />);
 
@@ -52,7 +52,7 @@ describe("useDSHeading hook", () => {
     "logs a warning and does not render the title if the custom heading is " +
       "not a DS Heading component or an HTML heading element.",
     () => {
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       const customHeading = <span>This is wrong!</span>;
       render(<TestComponent incomingTitle={customHeading} />);
 

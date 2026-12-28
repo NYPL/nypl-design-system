@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -154,7 +154,7 @@ describe("Table", () => {
   });
 
   it("logs a warning when the `columnHeaders` prop is an empty array", async () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Table columnHeaders={[]} tableData={tableData} />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Table: Column headers have not been set. For improved accessibility, " +
@@ -163,7 +163,7 @@ describe("Table", () => {
   });
 
   it("logs a warning when the `tableData` prop is an empty array", async () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Table columnHeaders={columnHeaders} tableData={[]} />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Table: Data in the `tableData` prop must be a two dimensional array."
@@ -171,7 +171,7 @@ describe("Table", () => {
   });
 
   it("logs a warning when the columns in each `tableData` row are not identical", async () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Table tableData={tableDataUneven} columnHeaders={columnHeaders} />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Table: The number of columns in each row of the data table are not identical. " +
@@ -180,7 +180,7 @@ describe("Table", () => {
   });
 
   it("logs a warning when the column headers `columnHeaders` is not equal the number of columns in the data table", async () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(<Table tableData={tableData} columnHeaders={columnHeadersUneven} />);
     expect(warn).toHaveBeenCalledWith(
       "NYPL Reservoir Table: The number of column headers in the `columnHeaders` prop is not equal " +

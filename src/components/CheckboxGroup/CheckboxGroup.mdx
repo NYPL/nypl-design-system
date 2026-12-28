@@ -20,7 +20,7 @@ import { changelogData } from "./checkboxGroupChangelogData";
   componentName="CheckboxGroup"
   summary="Grouping of related checkboxes that allows a user to select one or more options"
   versionAdded="0.25.1"
-  versionLatest="4.2.0"
+  versionLatest="5.0.0"
 />
 
 <Canvas of={CheckboxGroupStories.WithControls} />
@@ -158,14 +158,37 @@ Note that this example is specifically using Reservoir Design System (DS)
 
 <Canvas of={CheckboxGroupStories.IndeterminateExample} />
 
-## Getting Checkbox Input Values
+## Managing Checked State
 
-### Controlled Component using name, defaultValue, and onChange props
+The CheckboxGroup can be used as either an uncontrolled or a controlled
+component, depending on how your application needs to manage the selected values.
 
-If your application uses controlled React components and the DS `CheckboxGroup`
-must be controlled, you can extract the data through the `name`, `defaultValue`,
-and `onChange` props. The `onChange` function will be called every time a new
-`Checkbox` value is checked or unchecked.
+- Uncontrolled: The CheckboxGroup manages its own checked state internally.
+- Controlled: Your application manages the checked state by passing the
+  selected values to the CheckboxGroup.
+
+### Uncontrolled
+
+Use an uncontrolled CheckboxGroup when your application does not need to
+control which checkboxes are checked. Uncontrolled components may use the
+`defaultValue` prop to set the initial checked state _or_ the `onChange` prop to
+listen for changes. The `value` prop should not be used with uncontrolled
+components.
+
+<Banner
+  content={
+    <>
+      Do not use <code>defaultValue</code> and <code>onChange</code> together.
+      If both are passed, <code>defaultValue</code> takes precedence and{" "}
+      <code>onChange</code> is ignored. If you need to set initial checked
+      values <em>and</em> listen for changes, use a controlled{" "}
+      <code>CheckboxGroup</code> instead.
+    </>
+  }
+  mt="s"
+  mb="s"
+  variant="recommendation"
+/>
 
 <Source
   code={`
@@ -176,10 +199,9 @@ and `onChange` props. The `onChange` function will be called every time a new
   };
   // Example of the DS CheckboxGroup instance with the function above:
   <CheckboxGroup
-    id="controlled-example"
+    id="getting-values-example"
     labelText="Checkbox Group"
     name="CheckboxExample"
-    defaultValue={["2"]}
     onChange={onChange}
   >
     <Checkbox id="checkbox-2" value="2" labelText="Checkbox 2" />
@@ -190,10 +212,59 @@ and `onChange` props. The `onChange` function will be called every time a new
   language="jsx"
 />
 
-### Uncontrolled Component using ref's
+### Controlled
 
-If your application uses uncontrolled components, you can pass React `ref` props
-to the DS CheckboxGroup component to get the selected value from the DOM.
+If your application needs to drive the `CheckboxGroup`'s checked state from
+outside — for example, to set or clear selections programmatically — pass
+both `value` and `onChange`. The `CheckboxGroup`'s state is now fully
+controlled by your app: `onChange` is called when a `Checkbox` is checked or
+unchecked so you can update your `value` state accordingly.
+
+<Banner
+  content={
+    <>
+      <strong>NOTE:</strong> When passing <code>value</code>, you must also pass{" "}
+      <code>onChange</code>, or the selected values can't be updated.
+    </>
+  }
+  mt="s"
+  mb="s"
+  variant="recommendation"
+/>
+
+<Source
+  code={`
+  const [value, setValue] = useState<string[]>([]);
+  const onChange = (data: string[]) => {
+    setValue(data);
+  };
+  // Example of the DS CheckboxGroup instance with the function above:
+  <CheckboxGroup
+    id="controlled-example"
+    labelText="Checkbox Group"
+    name="CheckboxExample"
+    value={value}
+    onChange={onChange}
+  >
+    <Checkbox id="checkbox-2" value="2" labelText="Checkbox 2" />
+    <Checkbox id="checkbox-3" value="3" labelText="Checkbox 3" />
+    <Checkbox id="checkbox-4" value="4" labelText="Checkbox 4" />
+  </CheckboxGroup>
+`}
+  language="jsx"
+/>
+
+See [Programmatically Update](#programmatically-update) below for a full
+example that also updates the selected values from outside the
+`CheckboxGroup`.
+
+### Uncontrolled Component using refs
+
+You can also pass React `ref` props to the `CheckboxGroup` component to get the
+selected values from the DOM (for example, if your app uses a library that
+manages form values through refs). Rather than being notified every time a
+`Checkbox` value changes, the library reads the current value on demand (for
+example, when a form is submitted) directly through the `ref`.
 
 The following example is using the `register` React `ref` from the
 `react-hook-form` package.
@@ -271,15 +342,10 @@ with normal React `ref` values.
 
 ## Programmatically Update
 
-Within the `CheckboxGroup`, individual `Checkbox`es can be updated programmatically
-through the `value` prop. Similar to the `defaultValue` prop, the `value` prop
-also accepts an array of strings.
-
-When passing selected values through the `value` prop, the consuming app is now
-controlling the state of the values. By default, the `CheckboxGroup` component
-returns the value(s) checked to the consuming app through the `onChange` callback.
-Note that the `defaultValue` prop is not necessary unless there are values that
-should be checked when the component first renders.
+This builds on the controlled `value` + `onChange` pattern shown in
+["Controlled (value + onChange)"](#getting-checkbox-input-values) above:
+individual `Checkbox`es can be updated programmatically by changing the
+`value` array from outside the `CheckboxGroup`.
 
 In the following example, the `CheckboxGroup` component works as expected, but
 now there are three (3) additional buttons that can update the selected checkboxes

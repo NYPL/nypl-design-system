@@ -1,9 +1,9 @@
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import SubNav, { SubNavButton, SubNavLink } from "./SubNav";
 
-jest.mock("@chakra-ui/react", () => ({
-  ...jest.requireActual("@chakra-ui/react"),
+vi.mock("@chakra-ui/react", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("@chakra-ui/react")>()),
   useMultiStyleConfig: () => ({
     outLine: {
       border: "1px solid", // Mocking the border style to be 1px solid

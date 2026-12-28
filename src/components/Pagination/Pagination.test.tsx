@@ -1,6 +1,6 @@
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import renderer from "react-test-renderer";
 
@@ -419,7 +419,7 @@ describe("Pagination", () => {
     it("logs a warning if both `getPageHref` and `onPageChange` props are both passed", () => {
       const getPageHref = (page: number) => `page=${page}`;
       const onPageChange = (page: number) => console.log(page);
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       render(
         <Pagination
           pageCount={10}
@@ -436,7 +436,7 @@ describe("Pagination", () => {
 
     it("logs a warning if both `getPageHref` and `currentPage` props are both passed", () => {
       const getPageHref = (page: number) => `page=${page}`;
-      const warn = jest.spyOn(console, "warn");
+      const warn = vi.spyOn(console, "warn");
       render(
         <Pagination pageCount={10} currentPage={2} getPageHref={getPageHref} />
       );

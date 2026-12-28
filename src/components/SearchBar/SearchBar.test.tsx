@@ -1,15 +1,15 @@
 import * as React from "react";
 import { render, screen } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import userEvent from "@testing-library/user-event";
 import renderer from "react-test-renderer";
 
 import Heading from "../Heading/Heading";
 import SearchBar, { SelectProps, TextInputProps } from "./SearchBar";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 const optionsGroup = [
@@ -47,7 +47,7 @@ describe("SearchBar Accessibility", () => {
         id="id"
         invalidText={invalidText}
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={textInputProps}
       />
     );
@@ -60,7 +60,7 @@ describe("SearchBar Accessibility", () => {
         helperText={helperText}
         invalidText={invalidText}
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={textInputProps}
       />
     );
@@ -74,7 +74,7 @@ describe("SearchBar Accessibility", () => {
         id="id"
         invalidText={invalidText}
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={{
           isClearable: true,
           value: "input value",
@@ -92,7 +92,7 @@ describe("SearchBar Accessibility", () => {
         id="id"
         invalidText={invalidText}
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         selectProps={selectProps}
         textInputProps={textInputProps}
       />
@@ -102,11 +102,11 @@ describe("SearchBar Accessibility", () => {
 });
 
 describe("SearchBar", () => {
-  const searchBarSubmit = jest.fn();
-  const buttonCallback = jest.fn();
+  const searchBarSubmit = vi.fn();
+  const buttonCallback = vi.fn();
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it("should add an id to the component even if none is passed", () => {
@@ -209,7 +209,7 @@ describe("SearchBar", () => {
   });
 
   it("calls the TextInput onChange callback function", async () => {
-    textInputProps.onChange = jest.fn();
+    textInputProps.onChange = vi.fn();
 
     render(
       <SearchBar
@@ -235,7 +235,7 @@ describe("SearchBar", () => {
         helperText={helperText}
         id="id"
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={{
           isClearable: true,
           ...textInputProps,
@@ -275,7 +275,7 @@ describe("SearchBar", () => {
         helperText={helperText}
         id="id"
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={{
           ...textInputProps,
           isClearable: true,
@@ -372,7 +372,7 @@ describe("SearchBar", () => {
         id="requiredState"
         isDisabled
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={textInputProps}
       />
     );
@@ -394,7 +394,7 @@ describe("SearchBar", () => {
         id="requiredZipCode"
         isDisabled
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={textInputProps}
       />
     );
@@ -411,7 +411,7 @@ describe("SearchBar", () => {
         id="requiredState"
         isDisabled
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={textInputProps}
       />
     );
@@ -426,7 +426,7 @@ describe("SearchBar", () => {
         isDisabled
         isRequired
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         textInputProps={textInputProps}
       />
     );
@@ -442,7 +442,7 @@ describe("SearchBar", () => {
           helperText={helperText}
           id="basic"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
         />
       )
@@ -453,7 +453,7 @@ describe("SearchBar", () => {
           helperText={helperText}
           id="withSelect"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           selectProps={selectProps}
           textInputProps={textInputProps}
         />
@@ -465,7 +465,7 @@ describe("SearchBar", () => {
           helperText={helperText}
           id="withSelectAndPrependText"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           selectProps={{ ...selectProps, prependText: "Prepend Text" }}
           textInputProps={textInputProps}
         />
@@ -476,7 +476,7 @@ describe("SearchBar", () => {
         <SearchBar
           id="withoutHelperText"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
         />
       )
@@ -487,7 +487,7 @@ describe("SearchBar", () => {
           helperText={helperText}
           id="withClearButton"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={{
             isClearable: true,
             ...textInputProps,
@@ -501,7 +501,7 @@ describe("SearchBar", () => {
           id="invalidState"
           isInvalid
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
         />
       )
@@ -512,7 +512,7 @@ describe("SearchBar", () => {
           id="disabledState"
           isDisabled
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
         />
       )
@@ -524,7 +524,7 @@ describe("SearchBar", () => {
           isDisabled
           isRequired
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
         />
       )
@@ -537,7 +537,7 @@ describe("SearchBar", () => {
           isRequired
           labelText={labelText}
           noBrandButtonType={true}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
         />
       )
@@ -547,7 +547,7 @@ describe("SearchBar", () => {
         <SearchBar
           id="withHeading"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           headingText="A Heading"
         />
       )
@@ -557,7 +557,7 @@ describe("SearchBar", () => {
         <SearchBar
           id="withDescription"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           descriptionText="A description"
         />
       )
@@ -567,7 +567,7 @@ describe("SearchBar", () => {
         <SearchBar
           id="withHeadingAndDescription"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           headingText="A Heading"
           descriptionText="A description"
         />
@@ -579,7 +579,7 @@ describe("SearchBar", () => {
           helperText={helperText}
           id="chakra"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
           p="20px"
           color="ui.error.primary"
@@ -592,7 +592,7 @@ describe("SearchBar", () => {
           helperText={helperText}
           id="props"
           labelText={labelText}
-          onSubmit={jest.fn()}
+          onSubmit={vi.fn()}
           textInputProps={textInputProps}
           data-testid="props"
         />
@@ -622,7 +622,7 @@ describe("SearchBar", () => {
         helperText={helperText}
         id="ref"
         labelText={labelText}
-        onSubmit={jest.fn()}
+        onSubmit={vi.fn()}
         ref={ref}
         textInputProps={textInputProps}
       />

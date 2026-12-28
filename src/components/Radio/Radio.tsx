@@ -17,7 +17,8 @@ import { useSafeId } from "../../hooks/useSafeId";
 import { useRadioGroup } from "../RadioGroup/RadioGroupContext";
 
 export interface RadioProps
-  extends Pick<BoxProps, keyof ChakraProps>,
+  extends
+    Pick<BoxProps, keyof ChakraProps>,
     Omit<InputHTMLAttributes<HTMLInputElement>, "color" | "height" | "width"> {
   /** Optional string to populate the HelperErrorText for the standard state. */
   helperText?: HelperErrorTextType;
@@ -110,7 +111,6 @@ export const Radio: ChakraComponent<
           onChange={onChange}
           ref={ref}
           value={value}
-          alignItems="flex-start"
           sx={styles}
           {...ariaAttributes}
         >

@@ -1,14 +1,22 @@
 import { renderHook } from "@testing-library/react";
-import React from "react";
+import { useId } from "react";
 
 import { useSafeId } from "../useSafeId";
 import * as utils from "../../utils/utils";
 
-const sanitizeStringSpy = jest.spyOn(utils, "sanitizeString");
+// `useSafeId` imports `useId` as a named ES module import, so it can't be
+// spied on through the `React` object. Mock it at the module level instead,
+// defaulting to the real implementation.
+vi.mock("react", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("react")>();
+  return { ...actual, useId: vi.fn(actual.useId) };
+});
+
+const sanitizeStringSpy = vi.spyOn(utils, "sanitizeString");
 
 describe("useSafeId", () => {
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   it("returns the provided id if passed", () => {
@@ -18,7 +26,7 @@ describe("useSafeId", () => {
 
   it("generates and sanitizes an id if it's not provided", () => {
     // Mock useId to return ":r3:"
-    jest.spyOn(React, "useId").mockReturnValue(":r3:");
+    vi.mocked(useId).mockReturnValue(":r3:");
 
     const { result } = renderHook(() => useSafeId());
 

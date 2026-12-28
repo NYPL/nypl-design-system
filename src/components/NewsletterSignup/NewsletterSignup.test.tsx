@@ -1,13 +1,13 @@
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import renderer from "react-test-renderer";
 
 import NewsletterSignup from "./NewsletterSignup";
 
-jest.mock("../../hooks/useSafeId", () => ({
-  ...jest.requireActual("../../hooks/useSafeId"),
-  useSafeId: jest.fn((id) => id || "test-id"),
+vi.mock("../../hooks/useSafeId", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../../hooks/useSafeId")>()),
+  useSafeId: vi.fn((id) => id || "test-id"),
 }));
 
 // If you want to see what's happening, insert below render()
@@ -20,8 +20,8 @@ const confirmationText =
 const errorHeading = "Oops! Something went wrong.";
 
 describe("NewsletterSignup Accessibility", () => {
-  const onSubmit = jest.fn();
-  const onChange = jest.fn();
+  const onSubmit = vi.fn();
+  const onChange = vi.fn();
   const valueEmail = "";
 
   it("passes axe accessibility test with no id", async () => {
@@ -138,8 +138,8 @@ describe("NewsletterSignup Accessibility", () => {
 });
 
 describe("NewsletterSignup Unit Tests", () => {
-  const onSubmit = jest.fn();
-  const onChange = jest.fn();
+  const onSubmit = vi.fn();
+  const onChange = vi.fn();
   const valueEmail = "";
 
   it("should add an id to the component even if none is passed", () => {
@@ -249,7 +249,7 @@ describe("NewsletterSignup Unit Tests", () => {
 
   it("calls the onSubmit on click submit button", async () => {
     let componentView: "form" | "confirmation" = "form";
-    const onSubmit = jest.fn(() => {
+    const onSubmit = vi.fn(() => {
       componentView = "confirmation";
     });
     const { rerender } = render(
@@ -350,8 +350,8 @@ describe("NewsletterSignup Unit Tests", () => {
 }); // Close unit tests.
 
 describe("NewsletterSignup Snapshots", () => {
-  const onSubmit = jest.fn();
-  const onChange = jest.fn();
+  const onSubmit = vi.fn();
+  const onChange = vi.fn();
   const valueEmail = "";
   it("Renders the default form UI snapshot correctly", () => {
     const view = renderer

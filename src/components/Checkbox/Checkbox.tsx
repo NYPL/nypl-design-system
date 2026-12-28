@@ -4,7 +4,6 @@ import {
   ChakraComponent,
   ChakraProps,
   Checkbox as ChakraCheckbox,
-  useMultiStyleConfig,
 } from "@chakra-ui/react";
 import React, { forwardRef, InputHTMLAttributes } from "react";
 
@@ -26,7 +25,8 @@ interface CheckboxIconProps {
 }
 
 export interface CheckboxProps
-  extends Pick<BoxProps, keyof ChakraProps>,
+  extends
+    Pick<BoxProps, keyof ChakraProps>,
     CheckboxIconProps,
     Omit<InputHTMLAttributes<HTMLInputElement>, "color" | "height" | "width"> {
   /** Optional string to populate the HelperErrorText for standard state */
@@ -61,7 +61,7 @@ function CheckboxIcon(props: CheckboxIconProps) {
   const { isIndeterminate, isChecked } = props;
 
   return isChecked || isIndeterminate ? (
-    <Icon name="utilityCheck" sx={{ fill: "currentColor" }} />
+    <Icon name="check" sx={{ fill: "currentColor" }} />
   ) : null;
 }
 
@@ -90,7 +90,6 @@ export const Checkbox: ChakraComponent<
       ...rest
     } = props;
     const mainId = useSafeId(id);
-    const styles = useMultiStyleConfig("Checkbox", {});
     const groupProps = useCheckboxGroup();
     const footnote = isInvalid ? invalidText : helperText;
     // Use Chakra's default indeterminate icon.
@@ -107,7 +106,6 @@ export const Checkbox: ChakraComponent<
       <ComponentWrapper
         data-testid="ds-checkbox"
         helperText={helperText}
-        helperTextStyles={styles.helperErrorText}
         id={mainId}
         invalidText={invalidText}
         isInvalid={isInvalid}
@@ -124,6 +122,7 @@ export const Checkbox: ChakraComponent<
           name={groupProps?.name || name}
           ref={ref}
           value={value}
+          variant={groupProps?.isFullWidth ? "fullWidth" : undefined}
           {...(isChecked !== undefined
             ? {
                 isChecked,
@@ -132,7 +131,6 @@ export const Checkbox: ChakraComponent<
             : {
                 defaultChecked: false,
               })}
-          __css={styles.base}
           {...ariaAttributes}
         >
           {showLabel && labelText}

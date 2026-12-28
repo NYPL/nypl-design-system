@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Text renders the UI snapshot correctly 1`] = `
+exports[`Text > renders the UI snapshot correctly 1`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -10,7 +10,7 @@ exports[`Text renders the UI snapshot correctly 1`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 2`] = `
+exports[`Text > renders the UI snapshot correctly 2`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -19,7 +19,7 @@ exports[`Text renders the UI snapshot correctly 2`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 3`] = `
+exports[`Text > renders the UI snapshot correctly 3`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -28,7 +28,7 @@ exports[`Text renders the UI snapshot correctly 3`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 4`] = `
+exports[`Text > renders the UI snapshot correctly 4`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -37,7 +37,7 @@ exports[`Text renders the UI snapshot correctly 4`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 5`] = `
+exports[`Text > renders the UI snapshot correctly 5`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -46,7 +46,7 @@ exports[`Text renders the UI snapshot correctly 5`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 6`] = `
+exports[`Text > renders the UI snapshot correctly 6`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -55,7 +55,7 @@ exports[`Text renders the UI snapshot correctly 6`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 7`] = `
+exports[`Text > renders the UI snapshot correctly 7`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -64,7 +64,7 @@ exports[`Text renders the UI snapshot correctly 7`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 8`] = `
+exports[`Text > renders the UI snapshot correctly 8`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="ds-text"
@@ -73,7 +73,7 @@ exports[`Text renders the UI snapshot correctly 8`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 9`] = `
+exports[`Text > renders the UI snapshot correctly 9`] = `
 <p
   className="chakra-text css-kle7zy"
   data-testid="ds-text"
@@ -82,7 +82,7 @@ exports[`Text renders the UI snapshot correctly 9`] = `
 </p>
 `;
 
-exports[`Text renders the UI snapshot correctly 10`] = `
+exports[`Text > renders the UI snapshot correctly 10`] = `
 <p
   className="chakra-text css-1xdhyk6"
   data-testid="props"

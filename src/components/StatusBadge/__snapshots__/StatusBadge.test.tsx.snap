@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`StatusBadge renders the UI snapshot correctly 1`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-statusBadge"
@@ -10,7 +10,7 @@ exports[`StatusBadge renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 2`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-statusBadge"
@@ -20,7 +20,7 @@ exports[`StatusBadge renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 3`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-statusBadge"
@@ -30,7 +30,7 @@ exports[`StatusBadge renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 4`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-statusBadge"
@@ -40,7 +40,7 @@ exports[`StatusBadge renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 5`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-statusBadge"
@@ -50,7 +50,7 @@ exports[`StatusBadge renders the UI snapshot correctly 5`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 6`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 6`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-statusBadge"
@@ -60,7 +60,7 @@ exports[`StatusBadge renders the UI snapshot correctly 6`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 7`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 7`] = `
 <div
   className="css-8tjen4"
   data-testid="ds-statusBadge"
@@ -70,7 +70,7 @@ exports[`StatusBadge renders the UI snapshot correctly 7`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 8`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 8`] = `
 <div
   className="css-1lkzcz8"
   data-testid="ds-statusBadge"
@@ -80,7 +80,7 @@ exports[`StatusBadge renders the UI snapshot correctly 8`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 9`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 9`] = `
 <div
   className="css-1jsj0zc"
   data-testid="ds-statusBadge"
@@ -90,7 +90,7 @@ exports[`StatusBadge renders the UI snapshot correctly 9`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 10`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 10`] = `
 <div
   className="css-kle7zy"
   data-testid="ds-statusBadge"
@@ -100,7 +100,7 @@ exports[`StatusBadge renders the UI snapshot correctly 10`] = `
 </div>
 `;
 
-exports[`StatusBadge renders the UI snapshot correctly 11`] = `
+exports[`StatusBadge > renders the UI snapshot correctly 11`] = `
 <div
   className="css-1xdhyk6"
   data-testid="props"

@@ -5,7 +5,7 @@ import {
   screen,
   waitFor,
 } from "@testing-library/react";
-import { axe } from "jest-axe";
+import { axe } from "vitest-axe";
 import * as React from "react";
 import { Button } from "../Button/Button";
 import { Icon } from "../Icons/Icon";
@@ -99,19 +99,19 @@ describe.skip("Tooltip", () => {
   });
 
   it("should render after 500ms", async () => {
-    jest.useFakeTimers();
+    vi.useFakeTimers();
 
     render(<TooltipOnButton content={tooltipContent} />);
 
     fireEvent.pointerOver(screen.getByText(buttonLabel));
 
     act(() => {
-      jest.advanceTimersByTime(200);
+      vi.advanceTimersByTime(200);
     });
     expect(screen.queryByText(tooltipContent)).not.toBeInTheDocument();
 
     act(() => {
-      jest.advanceTimersByTime(500);
+      vi.advanceTimersByTime(500);
     });
     expect(screen.queryByText(tooltipContent)).toBeInTheDocument();
 
@@ -119,23 +119,23 @@ describe.skip("Tooltip", () => {
 
     expect(screen.queryByText(tooltipContent)).not.toBeVisible();
 
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it("should not render on pointerOver if isDisabled is true", async () => {
-    jest.useFakeTimers();
+    vi.useFakeTimers();
 
     render(<TooltipOnButton isDisabled content={tooltipContent} />);
 
     fireEvent.pointerOver(screen.getByText(buttonLabel));
 
     act(() => {
-      jest.advanceTimersByTime(500);
+      vi.advanceTimersByTime(500);
     });
 
     expect(screen.queryByText(tooltipContent)).not.toBeInTheDocument();
 
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   it("should render on pointerOver if isDisabled has a falsy value", async () => {
@@ -166,7 +166,7 @@ describe.skip("Tooltip", () => {
   });
 
   it("logs a warning if `content` is not a string, number, Icon, or Image", () => {
-    const warn = jest.spyOn(console, "warn");
+    const warn = vi.spyOn(console, "warn");
     render(
       <Tooltip content={<Button id="warn-button">Should warn</Button>}>
         Hover me

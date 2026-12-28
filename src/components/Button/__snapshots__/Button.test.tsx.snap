@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Button Snapshot Renders the UI snapshot correctly 1`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 1`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -12,7 +12,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 1`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 2`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 2`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -25,7 +25,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 2`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 3`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 3`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -37,7 +37,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 3`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 4`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 4`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -49,7 +49,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 4`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 5`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 5`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -61,7 +61,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 5`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 6`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 6`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -73,7 +73,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 6`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 7`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 7`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -92,7 +92,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 7`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 8`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 8`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="ds-button"
@@ -104,7 +104,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 8`] = `
 </button>
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 9`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 9`] = `
 <button
   className="chakra-button css-1taqtgi"
   data-testid="ds-button"
@@ -114,7 +114,7 @@ exports[`Button Snapshot Renders the UI snapshot correctly 9`] = `
 />
 `;
 
-exports[`Button Snapshot Renders the UI snapshot correctly 10`] = `
+exports[`Button Snapshot > Renders the UI snapshot correctly 10`] = `
 <button
   className="chakra-button css-1xdhyk6"
   data-testid="testid"

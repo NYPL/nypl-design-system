@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`TagSet Explore renders the UI snapshot correctly 1`] = `
+exports[`TagSet Explore > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-tagSet"
@@ -99,7 +99,7 @@ exports[`TagSet Explore renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`TagSet Explore renders the UI snapshot correctly 2`] = `
+exports[`TagSet Explore > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-tagSet"
@@ -261,7 +261,7 @@ exports[`TagSet Explore renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`TagSet Explore renders the UI snapshot correctly 3`] = `
+exports[`TagSet Explore > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1t0bvx9"
   data-testid="ds-tagSet"
@@ -360,7 +360,7 @@ exports[`TagSet Explore renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`TagSet Explore renders the UI snapshot correctly 4`] = `
+exports[`TagSet Explore > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1xdhyk6"
   data-testid="testid"
@@ -459,7 +459,7 @@ exports[`TagSet Explore renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`TagSet Filter renders the UI snapshot correctly 1`] = `
+exports[`TagSet Filter > renders the UI snapshot correctly 1`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-tagSet"
@@ -614,7 +614,7 @@ exports[`TagSet Filter renders the UI snapshot correctly 1`] = `
 </div>
 `;
 
-exports[`TagSet Filter renders the UI snapshot correctly 2`] = `
+exports[`TagSet Filter > renders the UI snapshot correctly 2`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-tagSet"
@@ -832,7 +832,7 @@ exports[`TagSet Filter renders the UI snapshot correctly 2`] = `
 </div>
 `;
 
-exports[`TagSet Filter renders the UI snapshot correctly 3`] = `
+exports[`TagSet Filter > renders the UI snapshot correctly 3`] = `
 <div
   className="css-1xdhyk6"
   data-testid="ds-tagSet"
@@ -996,7 +996,7 @@ exports[`TagSet Filter renders the UI snapshot correctly 3`] = `
 </div>
 `;
 
-exports[`TagSet Filter renders the UI snapshot correctly 4`] = `
+exports[`TagSet Filter > renders the UI snapshot correctly 4`] = `
 <div
   className="css-1t0bvx9"
   data-testid="ds-tagSet"
@@ -1151,7 +1151,7 @@ exports[`TagSet Filter renders the UI snapshot correctly 4`] = `
 </div>
 `;
 
-exports[`TagSet Filter renders the UI snapshot correctly 5`] = `
+exports[`TagSet Filter > renders the UI snapshot correctly 5`] = `
 <div
   className="css-1xdhyk6"
   data-testid="testid"
