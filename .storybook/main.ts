@@ -45,12 +45,14 @@ const config: StorybookConfig = {
     // Type-check stories during Storybook build.
     check: true,
     // Display the compiled value options.
+    reactDocgen: "react-docgen-typescript",
     reactDocgenTypescriptOptions: {
-      // Do we want to display Chakra props in Storybook? Nope.
-      // They are useful but it clutters the Storybook file and the Chakra
-      // docs are easy to access on their own site. DS components still
-      // accept Chakra props but this makes it so that the Chakra props
-      // are just hidden in Storybook.
+      // Unpacks string/literal unions into readable values
+      shouldExtractLiteralValuesFromEnum: true,
+      // Prevents `TypeA | undefined` from collapsing into a generic union
+      shouldRemoveUndefinedFromOptional: true,
+      // Optional: set to true if you want non-literal unions extracted too
+      shouldExtractValuesFromUnion: false,
       propFilter: (prop) => {
         /** @Info: The following code would allow for typescript `type`
          * declarations to also show up in the  argTypes table of storybook
