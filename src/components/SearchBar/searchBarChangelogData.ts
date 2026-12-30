@@ -17,6 +17,7 @@ export const changelogData: ChangelogData[] = [
     notes: [
       "Added the `helperText`, `invalidText`, and `isInvalid` props to `selectProps` and `textInputProps`" +
         "to set the helper and error states of the internal `Select` and `TextInput` components separately.",
+      "Deprecated the component-level `helperText`, `invalidText`, and `isInvalid` props/",
     ],
   },
   {

@@ -310,18 +310,6 @@ style is used by default.
 
 ### `HelperErrorText` component
 
-<Banner
-  content={
-    <>
-      The <code>helperText, invalidText</code>, and <code>isInvalid</code> props
-      on the <code>SearchBar</code> component are deprecated and will be removed
-      in v5. Pass them in <code>textInputProps</code> and/or{" "}
-      <code>selectProps</code> instead.
-    </>
-  }
-  variant="warning"
-/>
-
 To render `HelperErrorText` for the `TextInput` and/or `Select` components,
 pass a string or HTML `helperText` in `textInputProps` and/or `selectProps`. If `isInvalid` is
 true in the same object, `invalidText` renders in place of the `helperText`.
@@ -351,7 +339,24 @@ Each component's state is set separately, so the error state can apply to the
 
 <Canvas of={SearchBarStories.InternalComponentStates} />
 
-The top-level `helperText`:
+<Banner
+  content={
+    <>
+      The <code>helperText, invalidText</code>, and <code>isInvalid</code> props
+      on the <code>SearchBar</code> component are deprecated and will be removed
+      in v5. Pass them in <code>textInputProps</code> and/or{" "}
+      <code>selectProps</code> instead.
+    </>
+  }
+  variant="warning"
+/>
+
+The `helperText`, `invalidText`, and `isInvalid` props can also be
+applied directly to the `SearchBar` component to render global helper
+text that is not specifically tied to the internal form components.
+
+**It is recommended to not use this method for adding helper text to
+the component.**
 
 <Source
   code={`

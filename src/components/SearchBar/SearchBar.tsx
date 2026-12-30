@@ -80,19 +80,19 @@ export interface SearchBarProps
    */
   headingText?: string | JSX.Element;
   /** The text to display below the form in a `HelperErrorText` component.
-   * @deprecated Pass `helperText` in `textInputProps` and/or `selectProps`
-   * instead. Will be removed in v5. */
+   @deprecated `helperText` will be removed in v5. Instead, pass 
+  `helperText` in `textInputProps` and/or `selectProps`. */
   helperText?: HelperErrorTextType;
   /** Optional string to populate the `HelperErrorText` for the error state
    * when `isInvalid` is true.
-   * @deprecated Pass `invalidText` in `textInputProps` and/or `selectProps`
-   * instead. Will be removed in v5. */
+  @deprecated `invalidText` will be removed in v5. Instead, pass 
+  `invalidText` in `textInputProps` and/or `selectProps`. */
   invalidText?: HelperErrorTextType;
   /** Sets children form components in the disabled state. */
   isDisabled?: boolean;
   /** Sets children form components in the error state.
-   * @deprecated Pass `isInvalid` in `textInputProps` and/or `selectProps`
-   * instead. Will be removed in v5. */
+   @deprecated `isInvalid` will be removed in v5. Instead, pass 
+  `isInvalid` in `textInputProps` and/or `selectProps`. */
   isInvalid?: boolean;
   /** Sets children form components in the required state. */
   isRequired?: boolean;
