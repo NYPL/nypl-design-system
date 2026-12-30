@@ -8,6 +8,10 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+### Updates
+
+- Updates dependabot settings [ISW-6410](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6410)
+
 ## 4.6.3 (December 18, 2026)
 
 ### Updates

@@ -1,6 +1,82 @@
 version: 2
+# Routine dependency maintenance is performed monthly.
+# Security updates are handled independently by GitHub.
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+
+    # Reduce supply chain risk by avoiding newly published releases.
+    cooldown:
+      default-days: 7
+      semver-patch-days: 7
+      semver-minor-days: 14
+
+    # Ignorning major version upgrades for now as they require intentional
+    # compatibility evaluation and migration planning.
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-major"
+
+    # Group related dependencies to reduce PR volume and
+    # test updates within the same ecosystem together.
+    groups:
+      storybook:
+        patterns:
+          - "storybook"
+          - "@storybook/*"
+          - "eslint-plugin-storybook"
+
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "react-test-renderer"
+          - "@types/react"
+          - "@types/react-dom"
+
+      chakra:
+        patterns:
+          - "@chakra-ui/*"
+          - "@emotion/*"
+          - "framer-motion"
+
+      vite:
+        patterns:
+          - "vite"
+          - "vite-plugin-*"
+          - "@vitejs/*"
+
+      jest:
+        patterns:
+          - "jest"
+          - "jest-*"
+          - "ts-jest"
+          - "@jest/*"
+          - "@types/jest"
+          - "@types/jest-axe"
+
+      testing-library:
+        patterns:
+          - "@testing-library/*"
+          - "@types/testing-library__*"
+
+      eslint:
+        patterns:
+          - "eslint"
+          - "eslint-*"
+          - "@eslint/*"
+          - "@typescript-eslint/*"
+          - "typescript-eslint"
+
+      rollup:
+        patterns:
+          - "rollup"
+          - "@rollup/*"
+
+      typescript:
+        patterns:
+          - "typescript"
+          - "tslib"
