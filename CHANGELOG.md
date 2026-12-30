@@ -8,6 +8,8 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+## 4.6.3 (December 18, 2026)
+
 ### Updates
 
 - Updates Storybook to v10 [ISW-6140](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6140)

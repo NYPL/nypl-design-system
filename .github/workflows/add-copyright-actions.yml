@@ -1,0 +1,53 @@
+name: Apply copyright headers
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches:
+      - development
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  copyright:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Apply NYPL copyright
+        uses: Coderrob/add-copyright@v2
+        with:
+          name: "The New York Public Library"
+          license: Apache-2.0
+          working-directory: .
+
+      - name: Check for changes
+        id: changes
+        run: |
+          set -euo pipefail
+          echo "checking status"
+          git status --porcelain -- .
+          if [[ -n $(git status --porcelain -- .) ]]; then
+            echo "detected=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "detected=false" >> "$GITHUB_OUTPUT"
+          fi
+          
+
+      - name: Create copyright update pull request
+        id: create-pull-request
+        if: steps.changes.outputs.detected == 'true'
+        uses: peter-evans/create-pull-request@v8 # v8
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: Update copyright headers
+          title: "Update copyright headers"
+          body: "Applies current Apache-2.0 copyright headers to shell sources."
+          branch: automation/copyright-headers
+          delete-branch: true
+          sign-commits: true
