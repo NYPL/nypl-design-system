@@ -8,6 +8,10 @@ Currently, this repo is in Prerelease. When it is released, this project will ad
 
 ## Prerelease
 
+### Adds
+
+- Adds rollback strategy documentation to `README.md` [ISW-6444](https://newyorkpubliclibrary.atlassian.net/browse/ISW-6444)
+
 ## 4.6.3 (December 18, 2026)
 
 ### Updates
