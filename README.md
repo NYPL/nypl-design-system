@@ -19,7 +19,8 @@ Storybook documentation:
 | 3.                | [Accessibility](#accessibility)                                                                 |
 | 4.                | [Contributing](#contributing)                                                                   |
 | 5.                | [Git workflow and releases](#git-workflow-and-releases)                                         |
-| 6.                | [CDN](#cdn)                                                                                     |
+| 6.                | [Rollback strategy](#rollback-strategy)                                                         |
+| 7.                | [CDN](#cdn)                                                                                     |
 
 ## Get started using the Reservoir Design System
 
@@ -308,6 +309,90 @@ If the release candidate version passed QA and is ready for production:
 1. Run `npm install` to install all the dependencies and create a new `package-lock.json` file with the updated version.
 1. Push the changes to Github and create a new pull request from `development` that points to the `release` branch.
 1. Once approved and merged, a Github Action will run that will automatically deploy the static Storybook to Github Pages and publish the new version to npm.
+
+## Rollback strategy
+
+The Reservoir Design System (`@nypl/design-system-react-components`) is consumed across many NYPL applications, so a bad release can break builds or UI in multiple places. Because npm packages are immutable, you cannot overwrite a published version and should avoid unpublishing. Instead, rolling back means redirecting consumers away from the bad version quickly, then publishing a forward-fix patch and investigating.
+
+### The high-level plan
+
+The following is the high-level plan (tactical steps can be found below in [Rollback step-by-step](#rollback-step-by-step)).
+
+> **Important**: Please ensure you are communicating with consumers throughout this
+> process. More information on this can be found in [Rollback communication](#rollback-communication).
+
+1. **Re-tag `latest`** to point back to the last known good version (stops new installs from getting the bad version).
+1. **Deprecate the bad version** (displays a warning in terminals, CI logs, and on npmjs.com for anyone still installing or referencing it).
+1. **Publish a forward-fix patch** by reverting the offending commit(s) and bumping the patch version (for example, `2.1.0` -> `2.1.1`). This ensures consumers using caret ranges (`^2.1.0`) get the fix automatically on their next update.
+
+Do **not** run `npm unpublish` unless a secret was leaked or there is a legal issue. Unpublishing breaks downstream CI pipelines and builds that rely on that version existing.
+
+### When to rollback
+
+Example scenarios when a rollback is needed:
+
+- Build or TypeScript compilation failures in consuming applications
+- Runtime crashes, hydration errors, or unhandled exceptions introduced in a component
+- Severe visual, layout, or accessibility regressions affecting core components
+- Broken CSS/styling exports or missing bundle files
+- Security vulnerability or accidentally leaked secret/file in the published package
+
+These are not all the possible scenarios. Developers need to use their technical judgement and should come to a consensus with the team before executing a rollback.
+
+### Rollback step-by-step
+
+#### 1. Re-tag `latest` and deprecate bad release
+
+Checklist:
+
+- [ ] Confirm the `<last-good-version>` and `<bad-version>` numbers (check `npm view @nypl/design-system-react-components dist-tags` or GitHub Releases)
+- [ ] Point the `latest` dist-tag back to the last known good version:
+      `npm dist-tag add @nypl/design-system-react-components@<last-good-version> latest`
+- [ ] Deprecate the bad version so existing users and CI builds see a warning:
+      `npm deprecate @nypl/design-system-react-components@<bad-version> "Critical bug in <bad-version>. Rolling back latest to <last-good-version>. Please install @nypl/design-system-react-components@<last-good-version> until a patched release is out."`
+- [ ] Verify the dist-tag points to the expected version:
+      `npm dist-tag ls @nypl/design-system-react-components`
+- [ ] Follow up with step 2 once the offending commit(s) can be safely reverted
+
+#### 2. Forward-fix patch release
+
+After step 1 has stopped new installs, publish a forward-fix patch to permanently restore stability for consumers whose lockfiles or version ranges pulled the bad version.
+
+Checklist:
+
+- [ ] Revert the offending commit(s) in Git on a branch off the development branch
+- [ ] Bump the **patch** version forward in `package.json` (never reset to the old version number):
+      `npm version patch`
+- [ ] Update `CHANGELOG.md`:
+  - [ ] Add a new entry for the patch version explaining that it reverts the changes from `<bad-version>`
+  - [ ] Keep the `<bad-version>` entry in place
+- [ ] On approval, merge the updates and publish the new patch release via the normal release workflow (merging to the release branch)
+- [ ] Update the deprecation message on `<bad-version>` to point users to the new patch version:
+      `npm deprecate @nypl/design-system-react-components@<bad-version> "Deprecated due to [brief reason]. Please upgrade to @nypl/design-system-react-components@<new-patch-version>."`
+- [ ] Verify the rollback using the validation checklist below
+
+### Rollback communication
+
+Because `@nypl/design-system-react-components` is used almost entirely by internal NYPL teams, `#design-system` on Slack is the primary channel for coordinating and communicating rollbacks.
+
+1. **Immediate Notification:** Alert consuming teams that a rollback is needed. Include:
+   - The affected `<bad-version>` and the recommended safe version to use
+   - A brief summary of the issue/impact
+   - Whether any **breaking changes** were included in `<bad-version>` (so developers know if they need to revert code changes when downgrading)
+2. **Status Updates:** Post updates in `#design-system` when step 1 (`dist-tag` + `deprecate`) is complete and again when the step 2 patch release is published.
+3. **Post-Incident:** Document the root cause and schedule a 5-whys.
+
+### Rollback validation checklist
+
+After any rollback:
+
+- [ ] `npm dist-tag ls @nypl/design-system-react-components` shows `latest` pointing to the safe version
+- [ ] The bad version shows a deprecation warning on npmjs.com and during `npm install`
+- [ ] A fresh `npm install @nypl/design-system-react-components` resolves to the safe version
+- [ ] Consuming apps build and render cleanly with the safe/patched version
+- [ ] `CHANGELOG.md` and `package.json` reflect the forward-fix patch version (if step 2 was completed)
+- [ ] Consuming teams notified in `#design-system` of the rollback and status
+- [ ] Post-incident team review scheduled
 
 ## CDN
 
