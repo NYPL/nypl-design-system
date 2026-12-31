@@ -191,19 +191,6 @@ export const HelperErrorTextComponentExample: Story = {
 export const ErrorState: Story = {
   render: () => (
     <>
-      <SearchBar
-        helperText="This is the helper text!"
-        id="error-state"
-        invalidText="Could not find the item :("
-        isInvalid
-        labelText="Error example"
-        onSubmit={() => {}}
-        textInputProps={{
-          labelText: "Item Search",
-          name: "textInputName",
-          placeholder: "Item Search",
-        }}
-      />
       <br />
       <SearchBar
         descriptionText="Only TextInput in the error state"
@@ -240,6 +227,26 @@ export const ErrorState: Story = {
         }}
         textInputProps={{
           helperText: "TextInput helper text",
+          labelText: "Item Search",
+          name: "textInputName",
+          placeholder: "Item Search",
+        }}
+      />
+      <br />
+      <SearchBar
+        descriptionText="Using global props"
+        helperText="This is the helper text!"
+        id="error-state"
+        invalidText="Could not find the item :("
+        isInvalid
+        labelText="Error example"
+        selectProps={{
+          labelText: "Select a category",
+          name: "selectName",
+          optionsData: optionsGroup,
+        }}
+        onSubmit={() => {}}
+        textInputProps={{
           labelText: "Item Search",
           name: "textInputName",
           placeholder: "Item Search",
