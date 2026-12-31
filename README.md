@@ -316,16 +316,16 @@ The Reservoir Design System (`@nypl/design-system-react-components`) is consumed
 
 ### The high-level plan
 
-The following is the high-level plan (tactical steps can be found below in [Rollback step-by-step](#rollback-step-by-step)). Please ensure you are communicating with consumers throughout this
-process so they know what the issue is, when to re-install the last safe version, and how to do so.
+The following is the high-level plan (tactical steps can be found below in [Rollback step-by-step](#rollback-step-by-step)).
+
+> **Important**: Please ensure you are communicating with consumers throughout this
+> process. More information on this can be found in [Rollback communication](#rollback-communication).
 
 1. **Re-tag `latest`** to point back to the last known good version (stops new installs from getting the bad version).
 1. **Deprecate the bad version** (displays a warning in terminals, CI logs, and on npmjs.com for anyone still installing or referencing it).
 1. **Publish a forward-fix patch** by reverting the offending commit(s) and bumping the patch version (for example, `2.1.0` -> `2.1.1`). This ensures consumers using caret ranges (`^2.1.0`) get the fix automatically on their next update.
 
 Do **not** run `npm unpublish` unless a secret was leaked or there is a legal issue. Unpublishing breaks downstream CI pipelines and builds that rely on that version existing.
-
-> **Note on breaking changes:** If the bad release introduced a breaking change (such as a renamed prop or otherwise changed API), developers who already updated to it will need to revert their own code changes in order to safely roll back to the previous version or the forward-fix patch.
 
 ### When to rollback
 
@@ -354,7 +354,7 @@ Checklist:
       `npm dist-tag ls @nypl/design-system-react-components`
 - [ ] Follow up with step 2 once the offending commit(s) can be safely reverted
 
-#### 2. Forward-Fix Patch Release (Permanent Rollback)
+#### 2. Forward-fix patch release
 
 After step 1 has stopped new installs, publish a forward-fix patch to permanently restore stability for consumers whose lockfiles or version ranges pulled the bad version.
 
@@ -375,14 +375,14 @@ Checklist:
 
 Because `@nypl/design-system-react-components` is used almost entirely by internal NYPL teams, `#design-system` on Slack is the primary channel for coordinating and communicating rollbacks.
 
-1. **Immediate Notification:** Alert consuming teams in the `#design-system` Slack channel that a rollback is needed. Include:
+1. **Immediate Notification:** Alert consuming teams that a rollback is needed. Include:
    - The affected `<bad-version>` and the recommended safe version to use
    - A brief summary of the issue/impact
    - Whether any **breaking changes** were included in `<bad-version>` (so developers know if they need to revert code changes when downgrading)
 2. **Status Updates:** Post updates in `#design-system` when step 1 (`dist-tag` + `deprecate`) is complete and again when the step 2 patch release is published.
 3. **Post-Incident:** Document the root cause and schedule a 5-whys.
 
-### Rollback Validation Checklist
+### Rollback validation checklist
 
 After any rollback:
 
